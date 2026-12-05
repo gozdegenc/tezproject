@@ -1,6 +1,6 @@
 # İdeasyon görevleri: aday görevler, öneri havuzu ve görev seçimi (v2, 05.12.2026)
 
-Bu depo, ana deneyde kullanılacak dört ideasyon görevini seçmek için yapılan hazırlık çalışmasını içerir: 8 aday görev, üç büyük dil modeli ailesinden toplanan aday öneri havuzu, temizleme, kategori kodlaması, embedding tabanlı uzaklık analizleri ve manipülasyon fizibilitesi. Bölümler, danışman e-postasındaki maddelerle aynı sıradadır.
+Bu depo, ana deneyde kullanılacak dört ideasyon görevini seçmek için yapılan hazırlık çalışmasını içerir: 8 aday görev, üç büyük dil modeli ailesinden toplanan aday öneri havuzu, temizleme, kategori kodlaması, embedding tabanlı uzaklık analizleri ve manipülasyon fizibilitesi.
 
 **Kısa sonuç.** 8 görevin hepsinde homojen ve çeşitli öneri setleri kurulabiliyor. Görev seçimi bu yüzden alan ve yerel bilgi riski ile kategori yapısına göre yapıldı. Önerilen dört görev: **T1 Gıda, T2 Paket, T4 Bekleme, T8 Gürültü.** T3 Enerji, önerilerin %46'sı tek bir çözüm sınıfında (otomasyon) toplandığı için çıkarıldı; T6 yedek olarak tutuldu. Ayrıntı: [`01_gorevler/gorev_degerlendirmesi.md`](01_gorevler/gorev_degerlendirmesi.md), Bölüm 7.
 
