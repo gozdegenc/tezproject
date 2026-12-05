@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Gemini
+# GÖREV: T3 – Evde gereksiz enerji tüketiminin azaltılması
+# Prompt dosyası: 02_promptlar/T3_enerji_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:36
+SOHBET LİNKİ: https://share.gemini.google/mkMoATJ5fOqr
+
+--- CEVAP BAŞLANGIÇ ---
+1. Koridor, banyo ve kiler gibi kısa süreli kullanılan alanlara hareket sensörlü aydınlatma anahtarları takarak ışıkların unutulmasını önleyin.
+2. Akıllı termostat kullanarak evdeki bireylerin uyku ve dışarıda olma saatlerine göre ısıtma veya soğutma sistemlerini otomatik olarak düşük moda alın.
+3. Televizyon, oyun konsolu ve ses sistemi gibi cihazları akıllı prizlere bağlayarak bekleme (stand-by) modunda harcanan hayalet elektriği tek dokunuşla kesin.
+4. Sadece sık vakit geçirilen odalardaki radyatörlere termostatik vana takarak kullanılmayan misafir odalarının gereksiz yere ısıtılmasını engelleyin.
+5. Kapı ve pencere kenarlarındaki hava sızıntılarını yalıtım fitilleriyle kapatarak mevcut sıcak veya soğuk havanın içeride daha uzun süre kalmasını sağlayın.
+6. Gün ışığından maksimum düzeyde faydalanmak için çalışma masalarını pencere kenarlarına yerleştirin ve gündüzleri perdeleri açık tutun.
+7. Evden çıkarken tüm ışıkların ve gereksiz cihazların kapandığından emin olmak için giriş kapısının yanına merkezi bir "evden çıkış" akıllı anahtarı ekleyin.
+8. Klima ve kombi filtrelerini düzenli olarak temizleyerek cihazların aynı konfor seviyesini sağlamak için daha az enerji harcamasını sağlayın.
+9. Yaz aylarında güneş alan pencerelerde ısı yalıtımlı perdeler veya güneşlikler kullanarak evin aşırı ısınmasını ve klimanın sürekli çalışmasını önleyin.
+10. Kış aylarında güneşli saatlerde perdeleri açarak içeri giren doğal ısıdan yararlanın, güneş battığında ise ısı kaybını önlemek için kalın perdeleri çekin.
+11. Aydınlatmada yüksek enerji tüketen eski ampulleri, aynı ışık şiddetini çok daha az enerjiyle sunan LED ampullerle değiştirin.
+12. Bilgisayar ve monitörlerin güç ayarlarını yapılandırarak 10 dakika boyunca işlem yapılmadığında ekranların otomatik olarak uyku moduna geçmesini sağlayın.
+13. Kombi veya klima sıcaklığını her zaman alışıldık seviyeden yalnızca 1 derece daha tasarruflu bir ayarda tutarak konfor kaybı hissetmeden enerji tasarrufu yapın.
+14. Çamaşır ve bulaşık makinelerini yalnızca tam kapasiteye ulaştıklarında ve enerji verimliliği yüksek olan eko programlarda çalıştırın.
+15. Buzdolabının kapağının tam kapandığından emin olun ve sıcak yemekleri oda sıcaklığına gelmeden dolaba koymayarak motorun fazla çalışmasını önleyin.
+16. Radyatörlerin önünü kapatan koltuk veya uzun perdeleri çekerek ısının odaya doğrudan ve hızlı bir şekilde yayılmasını sağlayın.
+17. Şarj cihazlarını telefon veya bilgisayar dolduktan sonra prizden çekerek boşta dururken enerji çekmelerini engelleyin.
+18. Tavan vantilatörlerini kışın saat yönünde, yazın saat yönünün tersinde çalıştırarak oda içindeki sıcak ve soğuk havayı homojen biçimde dağıtın.
+19. Fırında yemek pişirirken kapağı sık sık açmaktan kaçının ve pişirme süresinin bitmesine birkaç dakika kala fırını kapatarak mevcut ısıyla pişirmeyi tamamlayın.
+20. Çocukların ve ev halkının enerji alışkanlıklarını iyileştirmek için odadan çıkarken ışıkları kapatmayı teşvik eden görsel hatırlatıcılar kullanın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:37
+SOHBET LİNKİ: https://share.gemini.google/IWDaQJmAtYXC
+
+--- CEVAP BAŞLANGIÇ ---
+1. Koridor, banyo ve kiler gibi kısa süreli kullanılan alanlara hareket sensörlü aydınlatma armatürleri yerleştirin.
+2. Akıllı prizler kullanarak televizyon, oyun konsolu ve ses sistemi gibi cihazların bekleme modunda (stand-by) tükettiği gizli elektriği belirli saatlerde otomatik olarak kesin.
+3. Akıllı termostatlar kurarak evdeki bireyler uyurken veya ev dışındayken ısıtma ve soğutma sıcaklığını konforu bozmayacak şekilde 2-3 derece optimize edin.
+4. Sadece içinde bulunulan odaların ısıtılmasını veya soğutulmasını sağlamak için radyatörlere termostatik vanalar takın.
+5. Pencere ve kapı kenarlarına yalıtım bantları çekerek ısı kaybını önleyin ve iklimlendirme cihazlarının gereksiz yere çalışmasını engelleyin.
+6. Gün ışığından maksimum düzeyde yararlanmak için çalışma masalarını pencere kenarlarına konumlandırın ve gündüzleri perdeleri açık tutun.
+7. Evden çıkış kapısının yanına, tek bir dokunuşla evdeki tüm gereksiz ışıkları ve belirlenen prizleri kapatan bir "ana çıkış anahtarı" yerleştirin.
+8. Gece saatlerinde ve gün ışığının yeterli olduğu zamanlarda ışıkları otomatik olarak kısan veya kapatan gün ışığı sensörlü lambalar kullanın.
+9. Yaz aylarında güneşin doğrudan vurduğu pencerelerde ısı yansıtıcı güneşlikler veya kalın perdeler kullanarak klima ihtiyacını azaltın.
+10. Bilgisayar ve monitörlerin güç ayarlarını, 10 dakikalık hareketsizlik sonrasında otomatik olarak uyku moduna geçecek şekilde yapılandırın.
+11. Kış gecelerinde panjurları veya kalın perdeleri kapatarak cam yüzeylerden kaynaklanan soğuk hava girişini ve ısı kaybını sınırlandırın.
+12. Çamaşır ve bulaşık makinelerini gece tarifesi saatlerinde çalışacak şekilde zamanlayarak hem şebeke yükünü hafifletin hem de enerji tüketimini dengeleyin.
+13. Telefon, tablet ve dizüstü bilgisayar şarj cihazlarını prizde boşta bırakmamak için açma-kapama düğmeli çoklu prizler kullanın.
+14. Buzdolabının kapağının açık unutulmasını önlemek için sesli uyarı sistemini aktif hale getirin ve kapak contalarını düzenli olarak kontrol edin.
+15. Evdeki bireylerin telefon konumlarını (coğrafi sınırlama) akıllı ev sistemine bağlayarak, evde kimse kalmadığında tüm ışıkların ve klimanın otomatik kapanmasını sağlayın.
+16. Klima ve kombi filtrelerini düzenli olarak temizleyerek cihazların aynı konfor seviyesini daha az enerji harcayarak sunmasını sağlayın.
+17. Oturma odası gibi büyük alanlarda tüm odayı aydınlatmak yerine, yalnızca kitap okunan veya oturulan bölgeyi aydınlatan bölgesel lambaderler kullanın.
+18. Fırında yemek pişirirken pişirme süresinin bitmesine 5-10 dakika kala fırını kapatın ve içerideki mevcut ısının pişirme işlemini tamamlamasından yararlanın.
+19. Kış aylarında radyatörlerin önünü kapatan uzun perdeleri veya mobilyaları çekerek ısının odaya doğrudan ve hızlıca yayılmasını sağlayın.
+20. Çocuklara ve ev halkına odadan çıkarken ışıkları kapatma alışkanlığı kazandırmak için elektrik anahtarlarının üzerine dikkat çekici, eğlenceli hatırlatıcı etiketler yapıştırın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:37
+SOHBET LİNKİ: https://share.gemini.google/DKQ9AGs3wCaV
+
+--- CEVAP BAŞLANGIÇ ---
+1. Antre, koridor ve banyo gibi kısa süreli kullanılan alanlara hareket sensörlü aydınlatma anahtarları takın.
+2. Akıllı termostat kullanarak ev halkının uyuduğu veya dışarıda olduğu saatlerde ısıtma ve soğutma sistemlerini otomatik olarak ekonomik moda alın.
+3. Televizyon, oyun konsolu ve bilgisayar gibi cihazların bekleme (stand-by) modunda enerji çekmesini önlemek için anahtarlı priz grupları kullanın.
+4. Sık kullanılan odalardaki prizlere zamanlayıcı veya uzaktan kontrol edilebilen akıllı prizler bağlayarak unutulan cihazları otomatik kapatın.
+5. Kapı ve pencere kenarlarına yalıtım fitilleri yerleştirerek ısı kaybını önleyin ve iklimlendirme cihazlarının daha az çalışmasını sağlayın.
+6. Gün ışığından maksimum düzeyde yararlanmak için gündüz saatlerinde perdeleri açık tutun ve yapay aydınlatmayı yalnızca hava karardığında açın.
+7. Klima ve kombi gibi cihazların filtrelerini düzenli olarak temizleyerek sistemlerin minimum enerjiyle maksimum verimde çalışmasını sağlayın.
+8. Yatak odası ve oturma odası gibi alanlarda gece yatmadan önce tüm ana ışıkları ve prizleri tek dokunuşla kapatan merkezi bir akıllı senaryo oluşturun.
+9. Kullanılmayan odaların kapılarını kapalı tutarak yalnızca aktif olarak vakit geçirilen yaşam alanlarının ısıtılmasını veya soğutulmasını sağlayın.
+10. Kış aylarında güneş alan pencerelerin perdelerini gündüz açarak pasif güneş ısısından yararlanın, güneş battığında ise ısıyı içeride tutmak için perdeleri kapatın.
+11. Yaz aylarında doğrudan güneş ışığı alan pencerelerde güneşlik veya kalın perdeler kullanarak iç ortamın aşırı ısınmasını ve klimaya olan ihtiyacı azaltın.
+12. Çamaşır ve bulaşık makinelerini tam dolmadan çalıştırmayın ve günlük rutin kirler için düşük sıcaklıklı eko programları tercih edin.
+13. Fırında yemek pişirirken pişirme süresinin bitmesine birkaç dakika kala fırını kapatın ve içeride biriken mevcut ısının yemeği pişirmeyi tamamlamasını sağlayın.
+14. Buzdolabının kapağını sık ve uzun süreli açmaktan kaçının; sıcak yemekleri tamamen soğumadan buzdolabına koymayarak cihazın ekstra enerji harcamasını önleyin.
+15. Elektrikli su ısıtıcısına yalnızca o an ihtiyaç duyulan miktarda su koyarak gereksiz yere fazladan su ısıtmanın önüne geçin.
+16. Bilgisayar ve monitörlerin güç ayarlarını 10-15 dakikalık hareketsizlik sonrasında otomatik olarak uyku moduna geçecek şekilde yapılandırın.
+17. Telefon, tablet ve dizüstü bilgisayarların şarj cihazlarını cihaz dolduktan sonra prizde bırakmayarak boşta elektrik tüketimini engelleyin.
+18. Evden çıkarken son kontrol noktası olan giriş kapısının yanına, ışıkları ve gereksiz cihazları kapatmayı hatırlatan görsel bir uyarı etiketi yerleştirin.
+19. Mevcut tüm ampulleri düşük watt tüketimli LED ampullerle değiştirerek açık unutulsalar bile harcanan enerji miktarını minimuma indirin.
+20. Kombi sıcaklığını gün içinde sürekli açıp kapatmak yerine, ev sıcaklığını konfor seviyesinde sabit tutacak düşük bir derecede çalıştırarak ani enerji sıçramalarını önleyin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:38
+SOHBET LİNKİ: https://share.gemini.google/9VfaM27Z9otb
+
+--- CEVAP BAŞLANGIÇ ---
+1. Koridor, banyo ve kiler gibi kısa süreli kullanılan alanlara hareket sensörlü aydınlatma armatürleri takın.
+2. Televizyon, oyun konsolu ve bilgisayar çevre birimlerini tek bir anahtarlı uzatma kablosuna bağlayarak gece yatarken tek tuşla tamamen kapatın.
+3. Gündüz saatlerinde perdeleri açık tutarak doğal gün ışığından maksimum düzeyde faydalanın ve yapay aydınlatma ihtiyacını azaltın.
+4. Sık kullanılan odalardaki aydınlatma anahtarlarını dimmer (ışık kısıcı) anahtarlarla değiştirerek ortama yetecek kadar ışık kullanın.
+5. Evdeki tüm ampulleri düşük enerji tüketimli ve uzun ömürlü LED ampullerle değiştirin.
+6. Akıllı termostat kullanarak ev boşken veya gece uyurken ısıtma ve soğutma sıcaklığını otomatik olarak ekonomi moduna alın.
+7. Pencerelerin ve dış kapıların kenarlarına yalıtım bandı çekerek ısı kaybını ve sıcak hava girişini önleyin.
+8. Radyatörlerin önünü kapatan uzun perdeleri veya mobilyaları çekerek ısının odaya serbestçe yayılmasını sağlayın.
+9. Kullanılmayan misafir odalarının veya depoların radyatör vanalarını kısın ve kapılarını kapalı tutun.
+10. Kışın güneş alan pencerelerin perdelerini gündüz açıp akşam kapatarak pasif güneş enerjisinden yararlanın ve gece ısı kaybını azaltın.
+11. Yaz aylarında güneşe doğrudan maruz kalan pencerelerde güneşlik veya kalın perde kullanarak soğutma sisteminin yükünü hafifletin.
+12. Klima kullanırken pencerelerin tamamen kapalı olduğundan emin olun ve cihazı 24-25 derece bandında sabit tutun.
+13. Akıllı prizler kullanarak belirli saatlerde otomatik kapanması gereken cihazlar (kahve makinesi, su ısıtıcısı, şarj aletleri) için zamanlayıcı ayarlayın.
+14. Telefon, tablet ve dizüstü bilgisayar şarj cihazlarını prizde boşta bırakmamak için erişimi kolay prizler veya açma-kapama düğmeli priz adaptörleri kullanın.
+15. Bilgisayar ve monitörlerin güç ayarlarını, 10 dakika hareketsizlik sonrası uyku moduna geçecek şekilde yapılandırın.
+16. Çamaşır ve bulaşık makinelerini yalnızca tam dolduğunda ve ekonomik (eco) programlarda çalıştırın.
+17. Buzdolabının kapı contalarını düzenli kontrol edin ve kapağını gereksiz yere uzun süre açık tutmaktan kaçının.
+18. Evden çıkarken tüm ışıkları ve gereksiz cihazları tek seferde kapatabilmeyi sağlayan merkezi bir anahtar veya akıllı ev senaryosu oluşturun.
+19. Aydınlatma armatürlerini ve ampulleri düzenli olarak tozdan arındırarak aynı enerjiyle daha yüksek ışık verimi elde edin.
+20. Evin dış kapısının iç kısmına görünür bir yere "Işıkları ve Cihazları Kontrol Et" hatırlatıcısı yerleştirerek ev halkında farkındalık oluşturun.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:38
+SOHBET LİNKİ: https://share.gemini.google/pp7REPVehehQ
+
+--- CEVAP BAŞLANGIÇ ---
+1. Koridor, banyo ve kiler gibi kısa süreli kullanılan alanlara hareket sensörlü aydınlatma anahtarları takın.
+2. Televizyon, oyun konsolu ve bilgisayar gibi cihazların bekleme modunda enerji tüketmesini önlemek için anahtarlı çoklu prizler kullanın.
+3. Evden çıkarken tüm priz ve aydınlatma devrelerini tek tuşla kapatabilen merkezi bir anahtar sistemi kurun.
+4. Sıcaklık ayarlarını kullanım saatlerine ve dış hava koşullarına göre otomatik optimize eden akıllı termostatlar tercih edin.
+5. Kullanılmayan odaların radyatör vanalarını kısın veya kapılarını kapalı tutarak yalnızca yaşanılan alanların ısıtılmasını sağlayın.
+6. Yaz aylarında klima kullanımını azaltmak için güneş gören pencerelerde günün en sıcak saatlerinde perde veya panjurları kapalı tutun.
+7. Kış aylarında gün ışığından maksimum ısı kazanımı sağlamak amacıyla gündüzleri perdeleri açın, güneş battığında ise ısı kaybını önlemek için kapatın.
+8. Kapı ve pencere kenarlarındaki hava sızıntılarını yalıtım bantları ile kapatarak ısıtma ve soğutma sistemlerinin gereksiz çalışmasını engelleyin.
+9. Geleneksel ampullerin tamamını çok daha az enerji tüketen ve uzun ömürlü LED ampullerle değiştirin.
+10. Gün ışığının yeterli olduğu saatlerde yapay aydınlatmanın devreye girmesini önlemek için ışık sensörlü armatürler kullanın.
+11. Şarjı dolan telefon, tablet ve dizüstü bilgisayar adaptörlerini prizde bırakmamak için zaman ayarlı prizlerden yararlanın.
+12. Çamaşır ve bulaşık makinelerini tam kapasite dolmadan çalıştırmayın ve mümkün olduğunca eko programları tercih edin.
+13. Buzdolabının kapağını uzun süre açık bırakmayın, kapak contalarını düzenli kontrol edin ve cihazı fırın gibi ısı kaynaklarından uzağa yerleştirin.
+14. Kombi veya klima filtrelerini düzenli olarak temizleyerek cihazların daha az enerjiyle daha verimli çalışmasını sağlayın.
+15. Yemek pişirirken tencere boyutuna uygun ocak gözü kullanın ve ısının dağılmasını önlemek için kapakları kapalı tutun.
+16. Çamaşır kurutma makinesi yerine uygun hava koşullarında çamaşırları doğal yöntemlerle kurutmayı tercih edin.
+17. Sıcak su kullanımını azaltmak için duş başlıklarını su ve enerji tasarruflu modellerle değiştirin.
+18. Evdeki cihazların anlık elektrik tüketimini takip etmek için akıllı enerji monitörleri kullanarak yüksek tüketimli cihazları tespit edin.
+19. Gece uyku saatlerinde kombi veya klima sıcaklığını 1-2 derece düşürerek hem uyku kalitesini artırın hem de enerji tasarrufu sağlayın.
+20. Evin dış kapısına yakın bir noktaya "Işıkları ve Cihazları Kontrol Et" hatırlatıcısı yerleştirerek ev halkında farkındalık oluşturun.
+--- CEVAP BİTİŞ ---

@@ -1,0 +1,239 @@
+# YAPAY ZEKA: ChatGPT
+# GÖREV: T6 – Masa başında hareketsizliğin azaltılması
+# Prompt dosyası: 02_promptlar/T6_hareket_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:50
+SOHBET LİNKİ: https://chatgpt.com/share/6b029162-0728-83eb-adee-1da0596e622e
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Saatlik hareket hatırlatıcısı:** Telefon veya bilgisayara her saat başında kısa süreli ayağa kalkmayı hatırlatan bildirimler eklenebilir.
+
+2\. **Ayakta çalışma masası:** Yüksekliği ayarlanabilir masalar kullanılarak günün belirli bölümlerinde ayakta çalışılması sağlanabilir.
+
+3\. **Yürüyerek telefon görüşmesi:** Telefon görüşmeleri sırasında masa başında oturmak yerine odada yürünebilir.
+
+4\. **Masa altı pedal cihazı:** Çalışırken ayaklarla çevrilebilen küçük pedal cihazları kullanılarak hareket artırılabilir.
+
+5\. **Aktif mola uygulaması:** Bilgisayara, çalışma aralarında bir dakikalık basit egzersizler öneren bir uygulama kurulabilir.
+
+6\. **Uzak yazıcı kullanımı:** Yazıcı masadan daha uzak bir noktaya yerleştirilerek çıktı almak için kısa yürüyüşler yapılması sağlanabilir.
+
+7\. **Su içme alışkanlığı:** Masada büyük bir şişe bulundurmak yerine küçük bardak kullanılarak su almak için düzenli olarak kalkılabilir.
+
+8\. **Ayakta toplantılar:** Kısa toplantılar oturarak değil, ayakta gerçekleştirilerek hareketsiz geçirilen süre azaltılabilir.
+
+9\. **Merdiven kullanımı:** Katlar arasında asansör yerine merdiven tercih edilerek günlük hareket miktarı artırılabilir.
+
+10\. **Hareket puanı sistemi:** Gün içinde yapılan küçük fiziksel aktiviteler puanlanarak kullanıcıların hareket etmeye teşvik edilmesi sağlanabilir.
+
+11\. **Masa başı esneme hareketleri:** Bilgisayar karşısında çalışırken omuz, boyun ve kol kaslarını hareket ettiren kısa egzersizler yapılabilir.
+
+12\. **Yürüyerek ders tekrarı:** Ezberlenmesi gereken bilgiler sesli olarak dinlenirken kısa yürüyüşler gerçekleştirilebilir.
+
+13\. **Hareket algılayan akıllı saat:** Uzun süre oturulduğunda titreşimle uyarı veren akıllı saatler kullanılabilir.
+
+14\. **Ayakta okuma alanı:** Ofis veya çalışma odasında belirli belgelerin ayakta okunabileceği küçük bir alan oluşturulabilir.
+
+15\. **Masa altı ayak hareket platformu:** Otururken ayakların ileri geri hareket ettirilmesini sağlayan basit bir platform kullanılabilir.
+
+16\. **Yürüyüş toplantıları:** Az katılımcılı ve ekran gerektirmeyen görüşmeler kısa yürüyüşler sırasında gerçekleştirilebilir.
+
+17\. **Günlük adım hedefi:** Çalışma saatlerine uygun küçük adım hedefleri belirlenerek gün boyunca düzenli hareket edilmesi teşvik edilebilir.
+
+18\. **Hareketli çalışma sandalyesi:** Kontrollü oturma hareketlerine izin veren ergonomik sandalyeler kullanılarak tamamen hareketsiz kalma süresi azaltılabilir.
+
+19\. **Çalışma aralarında mini yürüyüş rotası:** Evde veya ofiste bir dakikada tamamlanabilecek kısa bir yürüyüş güzergâhı belirlenebilir.
+
+20\. **Hareketle açılan mola ekranı:** Bilgisayarda, planlanan mola sırasında basit bir hareketin tamamlandığını kullanıcıya onaylatan ve ardından çalışmaya dönüşü kolaylaştıran bir sistem geliştirilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:51
+SOHBET LİNKİ: https://chatgpt.com/share/6b029175-dd60-83eb-b233-4156ba50fd45
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Her 30 dakikada bir kısa süreli ayağa kalkmayı hatırlatan telefon veya bilgisayar bildirimleri kullanılabilir.
+
+2\. Yüksekliği ayarlanabilir çalışma masaları kullanılarak günün belirli bölümlerinde ayakta çalışılabilir.
+
+3\. Telefon görüşmeleri sırasında oturmak yerine odanın içinde yürünebilir.
+
+4\. Çalışma masasının altına yerleştirilen mini pedal cihazlarıyla otururken bacak hareketleri yapılabilir.
+
+5\. Her tamamlanan görevden sonra bir dakikalık hareket molası verilmesini sağlayan çalışma rutini oluşturulabilir.
+
+6\. Su şişesi masadan biraz uzağa yerleştirilerek su içmek için düzenli olarak ayağa kalkılması sağlanabilir.
+
+7\. Asansör yerine merdiven kullanımı günlük çalışma alışkanlıklarına eklenebilir.
+
+8\. Bilgisayar ekranında belirli aralıklarla basit esneme hareketleri gösteren bir uygulama kullanılabilir.
+
+9\. Çalışma sırasında ayak bileklerini döndürme ve topuk kaldırma gibi oturarak yapılabilen egzersizler uygulanabilir.
+
+10\. Günlük adım hedeflerini tamamlayan kullanıcılara sanal ödüller veren bir mobil uygulama geliştirilebilir.
+
+11\. Ders notlarını tekrar ederken odanın içinde yürümeye dayalı bir öğrenme yöntemi kullanılabilir.
+
+12\. Uzun toplantıların uygun bölümleri ayakta gerçekleştirilerek hareketsiz geçirilen süre azaltılabilir.
+
+13\. Yazıcı veya sık kullanılan ofis malzemeleri çalışma masasından uzağa konumlandırılarak kısa yürüyüşler teşvik edilebilir.
+
+14\. Akıllı saatlerle hareketsiz kalınan süre takip edilerek kişiye özel hareket uyarıları gönderilebilir.
+
+15\. Çalışma koltuğuna yerleştirilen basınç sensörleriyle uzun süre oturulduğunda hareket hatırlatması yapılabilir.
+
+16\. Çalışma arkadaşları arasında günlük hareket hedeflerine dayalı küçük yarışmalar düzenlenebilir.
+
+17\. Bilgisayar başında geçirilen her saat için iki dakikalık hafif egzersiz içeren otomatik mola planları oluşturulabilir.
+
+18\. Sesli ders içerikleri veya eğitim kayıtları kısa yürüyüşler sırasında dinlenebilir.
+
+19\. Çalışma alanının uygun bir bölümüne denge tahtası yerleştirilerek ayakta geçirilen molalarda hafif fiziksel aktivite yapılabilir.
+
+20\. Günlük çalışma takvimine kısa yürüyüş aralıkları ekleyen ve iş yoğunluğuna göre bunları düzenleyen akıllı bir planlama sistemi geliştirilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:51
+SOHBET LİNKİ: https://chatgpt.com/share/6b029195-42d0-83eb-afad-5f580077964a
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Bilgisayara her 30 dakikada bir kısa hareket molası hatırlatan bir uygulama yüklenebilir.
+
+2\. Yüksekliği ayarlanabilir çalışma masaları kullanılarak günün belirli saatlerinde ayakta çalışılabilir.
+
+3\. Telefon görüşmeleri sırasında oturmak yerine odanın içinde yürünebilir.
+
+4\. Masa altına yerleştirilen pedal çevirme cihazlarıyla çalışırken bacaklar hareket ettirilebilir.
+
+5\. Her saat başında iki dakika ayakta esneme hareketleri yapılabilir.
+
+6\. Su şişesi masadan uzağa yerleştirilerek su içmek için düzenli olarak ayağa kalkılması sağlanabilir.
+
+7\. Yazıcı ve sık kullanılan ofis malzemeleri çalışma masasından uzağa konumlandırılabilir.
+
+8\. Çalışma sandalyesinde otururken belirli aralıklarla ayak bileklerini döndürme egzersizleri yapılabilir.
+
+9\. Çevrim içi toplantıların yalnızca dinleme gerektiren bölümlerine ayakta katılınabilir.
+
+10\. Bilgisayar ekranında belirli aralıklarla basit hareket görevleri gösteren bir yazılım kullanılabilir.
+
+11\. Ders çalışırken ezberlenmesi gereken bilgiler odanın içinde yürüyerek tekrar edilebilir.
+
+12\. Asansör yerine merdiven kullanımı günlük çalışma rutininin bir parçası haline getirilebilir.
+
+13\. Çalışma masasının yanına küçük bir denge tahtası yerleştirilerek ayakta çalışırken hafif hareket sağlanabilir.
+
+14\. Akıllı saatlerin hareketsizlik uyarıları kullanılarak uzun süre oturmanın önüne geçilebilir.
+
+15\. Her tamamlanan çalışma görevinin ardından kısa bir yürüyüş yapmayı teşvik eden ödül sistemi oluşturulabilir.
+
+16\. Oturarak çalışırken bacak kaslarını belirli aralıklarla sıkıp gevşetme alışkanlığı kazanılabilir.
+
+17\. Masa başında kullanılan ayak destekleri hafif sallanma hareketine izin verecek şekilde tasarlanabilir.
+
+18\. Günlük adım hedefini küçük parçalara bölen ve çalışma aralarında uygulanmasını sağlayan bir mobil uygulama geliştirilebilir.
+
+19\. Çalışma ortamında belirli aralıklarla ayağa kalkmayı teşvik eden ışıklı bir masa aksesuarı kullanılabilir.
+
+20\. Ders notları veya iş belgeleri sesli kayda dönüştürülerek kısa yürüyüşler sırasında dinlenebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:51
+SOHBET LİNKİ: https://chatgpt.com/share/6b0291ae-afe8-83eb-936c-ceba688b01b3
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Bilgisayara her 45 dakikada bir ayağa kalkmayı hatırlatan kısa bir hareket bildirimi eklenebilir.
+
+2\. Yüksekliği ayarlanabilir masalar kullanılarak günün belirli bölümlerinde ayakta çalışılabilir.
+
+3\. Telefon görüşmeleri sırasında odanın içinde yürüyerek günlük adım sayısı artırılabilir.
+
+4\. Masa altına yerleştirilen pedal çevirme cihazlarıyla çalışırken bacaklar hareket ettirilebilir.
+
+5\. Her tamamlanan görevden sonra bir dakikalık esneme hareketi yapılabilir.
+
+6\. Su şişesi masadan uzağa yerleştirilerek su içmek için düzenli olarak ayağa kalkılması sağlanabilir.
+
+7\. Çalışma sırasında ayak bileklerini döndürme hareketleri yapılarak bacakların hareketsiz kalması önlenebilir.
+
+8\. Çalışma sandalyesinin yanına direnç bandı konularak kısa molalarda basit egzersizler yapılabilir.
+
+9\. Yazıcı ve sık kullanılan ofis malzemeleri masadan uzak konumlandırılarak kısa yürüyüşler teşvik edilebilir.
+
+10\. Ders tekrarları sesli notlara dönüştürülerek yürürken dinlenebilir.
+
+11\. Bilgisayara bağlanan hareket sensörleriyle uzun süre hareketsiz kalındığında kullanıcı uyarılabilir.
+
+12\. Çalışma molalarında sosyal medya kullanmak yerine kısa koridor yürüyüşleri yapılabilir.
+
+13\. Masa başında otururken topuk kaldırma hareketleriyle baldır kasları çalıştırılabilir.
+
+14\. Çevrim içi toplantıların yalnızca dinleme gerektiren bölümlerinde ayakta durulabilir.
+
+15\. Günlük adım hedefleri küçük parçalara bölünerek çalışma aralarında tamamlanabilir.
+
+16\. Çalışma alanında kullanılan çöp kutusu masadan uzaklaştırılarak gün içinde kısa yürüyüşler oluşturulabilir.
+
+17\. Akıllı saatlerden gelen hareketsizlik uyarıları kişisel çalışma programına göre ayarlanabilir.
+
+18\. Uzun metinler sesli okuma uygulamalarıyla dinlenerek ayakta çalışmaya uygun hale getirilebilir.
+
+19\. Çalışma arkadaşlarıyla yapılan kısa fikir alışverişleri oturarak değil, yürüyerek gerçekleştirilebilir.
+
+20\. Tamamlanan her çalışma oturumu için hareket puanı veren oyunlaştırılmış bir uygulama kullanılarak fiziksel aktivite teşvik edilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:51
+SOHBET LİNKİ: https://chatgpt.com/share/6b0291ce-4864-83ed-b2b4-990b3e37baa3
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Her 30 dakikada bir kısa süreli ayağa kalkmayı hatırlatan bildirimler ayarlanabilir.
+
+2\. Telefon görüşmeleri sırasında oturmak yerine odanın içinde yürünebilir.
+
+3\. Yüksekliği ayarlanabilir çalışma masaları kullanılarak günün belirli bölümlerinde ayakta çalışılabilir.
+
+4\. Çalışma masasının altına yerleştirilen mini pedal cihazıyla otururken bacak hareketleri yapılabilir.
+
+5\. Su şişesi yerine küçük bir bardak kullanılarak su almak için daha sık ayağa kalkılması sağlanabilir.
+
+6\. Yazıcı veya sık kullanılan ofis malzemeleri masadan uzağa yerleştirilerek kısa yürüyüşler teşvik edilebilir.
+
+7\. Her tamamlanan görevden sonra bir dakikalık esneme hareketi yapılabilir.
+
+8\. Asansör yerine merdiven kullanımı günlük çalışma rutinine eklenebilir.
+
+9\. Çevrim içi toplantıların yalnızca dinleme gerektiren bölümlerinde ayakta durulabilir.
+
+10\. Bilgisayara bağlanan hareket sensörleriyle uzun süre hareketsiz kalındığında uyarı verilebilir.
+
+11\. Çalışma koltuğunda otururken belirli aralıklarla ayak bileği çevirme hareketleri yapılabilir.
+
+12\. Ders notları sesli kaydedilerek yürüyüş sırasında tekrar dinlenebilir.
+
+13\. Kısa iş görüşmeleri toplantı odasında oturmak yerine yürüyerek gerçekleştirilebilir.
+
+14\. Çalışma masasına yerleştirilen küçük bir zamanlayıcıyla düzenli hareket molaları planlanabilir.
+
+15\. Günlük hareket hedeflerini tamamlayan kullanıcılara sanal ödüller veren bir mobil uygulama geliştirilebilir.
+
+16\. E-posta veya mesaj gönderme gibi kısa işlemler mümkün olduğunda ayakta gerçekleştirilebilir.
+
+17\. Otururken bacak kaslarını çalıştırmaya yardımcı olan elastik direnç bantları kullanılabilir.
+
+18\. Günlük adım sayısını bilgisayar ekranında gösteren bir uygulamayla hareket farkındalığı artırılabilir.
+
+19\. Çalışma alanında belirlenen kısa bir yürüyüş rotası, verilen doğal molalarda kullanılabilir.
+
+20\. Akıllı saatler aracılığıyla kişiye özel hareket hedefleri belirlenerek gün içindeki aktivite düzenli takip edilebilir.
+--- CEVAP BİTİŞ ---

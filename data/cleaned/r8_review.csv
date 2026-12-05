@@ -1,0 +1,906 @@
+﻿group,suggestion_id,decision,representative,text
+G1,T1_gida__ChatGPT__d1__01,tut (temsilci),T1_gida__ChatGPT__d1__01,Yiyeceklerin son tüketim tarihlerini takip eden ve yaklaşan tarihlerde kullanıcıya bildirim gönderen bir mobil uygulama geliştirilebilir.
+G1,T1_gida__ChatGPT__d3__01,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__01,Buzdolabındaki yiyeceklerin son tüketim tarihlerini takip eden ve yaklaşan tarihler için bildirim gönderen bir mobil uygulama geliştirilebilir.
+G2,T1_gida__ChatGPT__d1__03,tut (temsilci),T1_gida__ChatGPT__d1__03,Buzdolabında kısa sürede tüketilmesi gereken yiyecekler için özel bir raf oluşturulabilir.
+G2,T1_gida__ChatGPT__d2__02,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__03,Buzdolabında kısa sürede tüketilmesi gereken yiyecekler için özel bir raf ayrılabilir.
+G2,T1_gida__ChatGPT__d4__03,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__03,Buzdolabında son tüketim tarihi yaklaşan yiyecekler için özel bir raf oluşturulabilir.
+G2,T1_gida__ChatGPT__d5__02,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__03,Buzdolabında son tüketim tarihi yaklaşan ürünler için özel bir raf oluşturularak bu yiyeceklerin öncelikle tüketilmesi sağlanabilir.
+G3,T1_gida__ChatGPT__d1__04,tut (temsilci),T1_gida__ChatGPT__d1__04,Evde bulunan malzemeleri kullanarak hazırlanabilecek yemek tariflerini öneren bir yapay zekâ sistemi geliştirilebilir.
+G3,T1_gida__ChatGPT__d2__11,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__04,Kullanıcıların evdeki malzemelerini girdiği ve bu malzemelere uygun yemek tarifleri sunan bir yapay zekâ uygulaması geliştirilebilir.
+G3,T1_gida__ChatGPT__d3__12,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__04,Evde bulunan malzemelere göre hazırlanabilecek yemekleri öneren yapay zekâ destekli bir sistem kullanılabilir.
+G3,T1_gida__ChatGPT__d5__13,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__04,Evde bulunan ve tüketim tarihi yaklaşan malzemeleri önceliklendirerek yemek tarifleri öneren yapay zekâ destekli bir sistem geliştirilebilir.
+G4,T1_gida__ChatGPT__d1__05,tut (temsilci),T1_gida__ChatGPT__d1__05,Evdeki mevcut yiyecekleri dikkate alarak haftalık yemek planı hazırlayan bir uygulama oluşturulabilir.
+G4,T1_gida__ChatGPT__d4__05,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__05,Evdeki mevcut yiyecekleri dikkate alarak haftalık yemek programı oluşturan bir sistem kullanılabilir.
+G5,T1_gida__ChatGPT__d1__07,tut (temsilci),T1_gida__ChatGPT__d1__07,"Yiyeceklerin üzerine tüketim önceliğine göre yeşil, sarı ve kırmızı renkli etiketler yapıştırılabilir."
+G5,T1_gida__ChatGPT__d2__07,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__07,"Yiyecekler tüketim önceliklerine göre yeşil, sarı ve kırmızı etiketlerle işaretlenebilir."
+G6,T1_gida__ChatGPT__d1__09,tut (temsilci),T1_gida__ChatGPT__d1__09,Evde yaşayan kişi sayısına göre yemeklerde kullanılacak malzeme miktarlarını hesaplayan bir uygulama geliştirilebilir.
+G6,T1_gida__ChatGPT__d2__08,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__09,Evdeki kişi sayısına göre hazırlanması gereken yemek miktarını hesaplayan bir uygulama geliştirilebilir.
+G6,T1_gida__ChatGPT__d3__07,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__09,Evde yaşayan kişi sayısına göre hazırlanması gereken yemek miktarını hesaplayan bir uygulama tasarlanabilir.
+G6,T1_gida__ChatGPT__d4__09,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__09,Evdeki kişi sayısına göre yemeklerde kullanılması gereken malzeme miktarını hesaplayan bir uygulama geliştirilebilir.
+G7,T1_gida__ChatGPT__d1__13,tut (temsilci),T1_gida__ChatGPT__d1__13,Kullanıcıların çöpe atmadıkları yiyecekleri kaydederek puan kazandığı oyunlaştırılmış bir uygulama geliştirilebilir.
+G7,T1_gida__ChatGPT__d2__17,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__13,Kullanıcıların çöpe atmadıkları yiyecekler üzerinden puan kazandıkları oyunlaştırılmış bir uygulama geliştirilebilir.
+G7,T1_gida__ChatGPT__d3__16,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__13,Kullanıcıların israf etmeden tükettikleri yiyecekler üzerinden puan kazandıkları bir oyunlaştırma uygulaması geliştirilebilir.
+G7,T1_gida__ChatGPT__d4__15,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__13,İsraf edilmeyen her yiyecek için kullanıcılara puan kazandıran oyunlaştırılmış bir uygulama geliştirilebilir.
+G8,T1_gida__ChatGPT__d1__19,tut (temsilci),T1_gida__ChatGPT__d1__19,Her sabah öncelikli olarak tüketilmesi gereken yiyecekleri gösteren otomatik bir bildirim sistemi hazırlanabilir.
+G8,T1_gida__ChatGPT__d5__08,çıkar (anlamsal kopya),T1_gida__ChatGPT__d1__19,Her sabah tüketilmesi gereken yiyecekleri hatırlatan otomatik bildirim sistemi kurulabilir.
+G9,T1_gida__ChatGPT__d2__04,tut (temsilci),T1_gida__ChatGPT__d2__04,Evdeki mevcut yiyecekleri dikkate alarak yalnızca ihtiyaç duyulan ürünleri listeleyen bir uygulama kullanılabilir.
+G9,T1_gida__ChatGPT__d5__04,çıkar (anlamsal kopya),T1_gida__ChatGPT__d2__04,Evdeki mevcut yiyecekleri dikkate alarak yalnızca ihtiyaç duyulan ürünleri listeleyen bir sistem oluşturulabilir.
+G10,T1_gida__ChatGPT__d2__05,tut (temsilci),T1_gida__ChatGPT__d2__05,Satın alınan yiyecekler barkodları okutularak dijital bir envanter sistemine eklenebilir.
+G10,T1_gida__ChatGPT__d5__06,çıkar (anlamsal kopya),T1_gida__ChatGPT__d2__05,Satın alınan ürünlerin barkodları okutularak dijital bir mutfak envanteri oluşturulabilir.
+G11,T1_gida__ChatGPT__d2__06,tut (temsilci),T1_gida__ChatGPT__d2__06,Önceki öğünlerden kalan yiyeceklerle hazırlanabilecek yeni tarifler öneren bir sistem oluşturulabilir.
+G11,T1_gida__ChatGPT__d3__05,çıkar (anlamsal kopya),T1_gida__ChatGPT__d2__06,Önceki öğünlerden kalan yemekleri yeni tariflere dönüştüren bir tarif öneri sistemi geliştirilebilir.
+G12,T1_gida__ChatGPT__d2__14,tut (temsilci),T1_gida__ChatGPT__d2__14,İçerisindeki yiyeceğin saklama tarihini gösteren dijital ekranlı saklama kapları kullanılabilir.
+G12,T1_gida__ChatGPT__d3__11,çıkar (anlamsal kopya),T1_gida__ChatGPT__d2__14,İçerisindeki yiyeceğin saklanma süresini takip eden dijital göstergeli saklama kapları geliştirilebilir.
+G12,T1_gida__ChatGPT__d4__13,çıkar (anlamsal kopya),T1_gida__ChatGPT__d2__14,İçerisindeki yiyeceğin saklanma tarihini gösteren dijital ekranlı saklama kapları tasarlanabilir.
+G13,T1_gida__ChatGPT__d2__18,tut (temsilci),T1_gida__ChatGPT__d2__18,Buzdolabının içerisini görüntüleyen bir kamera sayesinde kullanıcılar alışveriş sırasında mevcut yiyecekleri kontrol edebilir.
+G13,T1_gida__ChatGPT__d3__09,çıkar (anlamsal kopya),T1_gida__ChatGPT__d2__18,Buzdolabının içini görüntüleyerek alışveriş sırasında mevcut ürünlerin kontrol edilmesini sağlayan bir kamera sistemi kurulabilir.
+G13,T1_gida__ChatGPT__d5__12,çıkar (anlamsal kopya),T1_gida__ChatGPT__d2__18,Buzdolabının içini uzaktan görüntülemeyi sağlayan bir kamera kullanılarak alışveriş sırasında mevcut ürünler kontrol edilebilir.
+G14,T1_gida__ChatGPT__d3__03,tut (temsilci),T1_gida__ChatGPT__d3__03,Evde bulunan malzemeler dikkate alınarak haftalık yemek listeleri hazırlanabilir.
+G14,T1_gida__Claude__d2__04,çıkar (anlamsal kopya),T1_gida__ChatGPT__d3__03,"Haftalık yemek planını, evde bulunan ve tüketilmesi gereken malzemelere göre yapın."
+G14,T1_gida__Claude__d4__04,çıkar (anlamsal kopya),T1_gida__ChatGPT__d3__03,"Haftalık yemek planını, evde var olan malzemelere göre hazırlayın."
+G15,T1_gida__ChatGPT__d3__19,tut (temsilci),T1_gida__ChatGPT__d3__19,Hangi yiyeceklerin sıklıkla çöpe atıldığını analiz ederek gelecekteki alışveriş miktarlarını öneren bir sistem geliştirilebilir.
+G15,T1_gida__ChatGPT__d5__17,çıkar (anlamsal kopya),T1_gida__ChatGPT__d3__19,Kullanıcının en sık çöpe attığı yiyecekleri analiz ederek gelecekteki alışveriş miktarlarını azaltmasını öneren bir sistem geliştirilebilir.
+G16,T2_paket__ChatGPT__d1__01,tut (temsilci),T2_paket__ChatGPT__d1__01,Apartman girişine şifreli bir kargo dolabı yerleştirilerek paketlerin güvenli biçimde bırakılması sağlanabilir.
+G16,T2_paket__ChatGPT__d2__01,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__01,Apartman girişlerine şifreli kargo dolapları yerleştirilerek paketlerin alıcı tarafından istenilen zamanda teslim alınması sağlanabilir.
+G16,T2_paket__ChatGPT__d5__01,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__01,Apartman girişlerine yalnızca alıcının şifresiyle açılabilen güvenli kargo dolapları yerleştirilebilir.
+G17,T2_paket__ChatGPT__d1__03,tut (temsilci),T2_paket__ChatGPT__d1__03,Kullanıcının önceden onayladığı bir komşuya paket teslim edilerek teslimat sorunu çözülebilir.
+G17,T2_paket__ChatGPT__d2__04,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__03,Alıcının önceden onayladığı komşuya paket teslim edilerek teslimatın başarısız olması önlenebilir.
+G18,T2_paket__ChatGPT__d1__04,tut (temsilci),T2_paket__ChatGPT__d1__04,"Kurye, tek kullanımlık dijital erişim izniyle kapının arkasındaki güvenli teslimat bölmesine ulaşabilir."
+G18,T2_paket__ChatGPT__d2__13,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__04,"Kurye, tek kullanımlık dijital erişim izniyle yalnızca belirlenen teslimat bölmesine ulaşabilir."
+G18,T2_paket__ChatGPT__d3__03,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__04,Kuryeye tek kullanımlık dijital erişim izni verilerek paketin evin güvenli bir bölümüne bırakılması sağlanabilir.
+G18,T2_paket__ChatGPT__d4__06,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__04,"Kurye, tek kullanımlık dijital erişim izniyle paketi evin girişindeki güvenli bir alana bırakabilir."
+G19,T2_paket__ChatGPT__d1__05,tut (temsilci),T2_paket__ChatGPT__d1__05,"Market, eczane veya kırtasiye gibi işletmeler paket teslim alma noktası olarak kullanılabilir."
+G19,T2_paket__ChatGPT__d3__04,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__05,"Market, eczane ve kırtasiye gibi işletmeler paket teslim alma noktalarına dönüştürülebilir."
+G20,T2_paket__ChatGPT__d1__06,tut (temsilci),T2_paket__ChatGPT__d1__06,Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+G20,T2_paket__ChatGPT__d3__05,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__06,Müşterilerin sipariş sırasında evde bulunabilecekleri saat aralığını seçebilecekleri bir sistem geliştirilebilir.
+G20,T2_paket__ChatGPT__d5__07,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__06,"Kullanıcı, sipariş sırasında evde bulunabileceği belirli bir saat aralığını seçebilir."
+G21,T2_paket__ChatGPT__d1__07,tut (temsilci),T2_paket__ChatGPT__d1__07,"Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir."
+G21,T2_paket__ChatGPT__d3__06,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__07,Alıcıya kuryenin konumunu gerçek zamanlı gösteren bir uygulama sunularak teslimat zamanına hazırlanması sağlanabilir.
+G22,T2_paket__ChatGPT__d1__08,tut (temsilci),T2_paket__ChatGPT__d1__08,Akıllı kapı kamerası aracılığıyla kurye ile iletişim kurularak paket güvenli bir noktaya yönlendirilebilir.
+G22,T2_paket__ChatGPT__d2__10,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__08,"Alıcı, kapı kamerası üzerinden kuryeyi canlı izleyerek paketin güvenli bir noktaya bırakılmasını onaylayabilir."
+G22,T2_paket__ChatGPT__d4__18,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__08,"Alıcı, akıllı kapı kamerası üzerinden kuryeyle iletişim kurarak paketin güvenli bırakılacağı noktayı belirleyebilir."
+G22,T2_paket__ChatGPT__d5__16,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__08,Kurye kapıya geldiğinde alıcıyla görüntülü bağlantı kurarak paketin belirlenmiş güvenli alana bırakılmasını sağlayabilir.
+G22,T2_paket__Gemini__d4__11,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__08,Kurye kapıya geldiğinde alıcıyla görüntülü görüşme başlatarak paketin bırakılacağı güvenli noktayı canlı olarak belirlemesini sağlayan bir uygulama özelliği eklenebilir.
+G23a,T2_paket__ChatGPT__d1__16,tut (temsilci),T2_paket__ChatGPT__d1__16,Kurye gelmeden önce kullanıcıya bildirim gönderilerek alternatif teslimat noktası seçmesi sağlanabilir.
+G23b,T2_paket__ChatGPT__d3__09,tut (temsilci),T2_paket__ChatGPT__d3__09,Kurye gelmeden belirli bir süre önce müşteriye bildirim gönderilerek teslimatın yeniden planlanmasına olanak tanınabilir.
+G24,T2_paket__ChatGPT__d1__19,tut (temsilci),T2_paket__ChatGPT__d1__19,"Kurye, paketi kullanıcının belirlediği güvenli noktaya bıraktığında fotoğraflı teslimat kanıtı oluşturabilir."
+G24,T2_paket__Claude__d3__10,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__19,"Kurye, paketi alıcının belirttiği güvenli bir yere bırakıp teslimatın fotoğrafını alıcıya göndersin."
+G24,T2_paket__Claude__d4__09,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__19,"Kurye, alıcının izniyle paketi belirlenen güvenli bir noktaya bırakıp fotoğrafını ve konumunu anında alıcıya göndersin."
+G24,T2_paket__Claude__d5__09,çıkar (anlamsal kopya),T2_paket__ChatGPT__d1__19,"Alıcı onay verirse kurye paketi kapıya bıraksın, bıraktığı yerin fotoğrafını ve konumunu alıcıya anında göndersin."
+G25,T2_paket__ChatGPT__d2__02,tut (temsilci),T2_paket__ChatGPT__d2__02,"Alıcı, belirlediği güvenilir bir kişiye tek kullanımlık şifre göndererek paketini teslim almasını sağlayabilir."
+G25,T2_paket__ChatGPT__d3__18,çıkar (anlamsal kopya),T2_paket__ChatGPT__d2__02,Alıcının belirlediği üçüncü bir kişiye geçici teslimat şifresi gönderilerek paketi güvenli biçimde teslim alması sağlanabilir.
+G26,T2_paket__ChatGPT__d2__06,tut (temsilci),T2_paket__ChatGPT__d2__06,Evde bulunulmayan saatlerde paketlerin otomatik olarak alıcının iş yerine gönderilmesi sağlanabilir.
+G26,T2_paket__ChatGPT__d3__08,çıkar (anlamsal kopya),T2_paket__ChatGPT__d2__06,Alıcı evde bulunmadığında paketin otomatik olarak önceden belirlenen iş yeri veya başka bir adrese yönlendirilmesi sağlanabilir.
+G26,T2_paket__ChatGPT__d4__09,çıkar (anlamsal kopya),T2_paket__ChatGPT__d2__06,"Alıcı evde bulunmadığında paket, önceden kaydedilmiş iş yeri adresine yönlendirilebilir."
+G26,T2_paket__ChatGPT__d5__09,çıkar (anlamsal kopya),T2_paket__ChatGPT__d2__06,"Evde bulunmayan alıcının paketi, önceden tanımladığı iş yeri adresine yönlendirilebilir."
+G27,T2_paket__ChatGPT__d2__09,tut (temsilci),T2_paket__ChatGPT__d2__09,"Kurye, paketi güvenli bir noktaya bıraktıktan sonra alıcıya özel QR kod oluşturarak yalnızca yetkili kişinin paketi almasını sağlayabilir."
+G27,T2_paket__ChatGPT__d3__11,çıkar (anlamsal kopya),T2_paket__ChatGPT__d2__09,Paketler güvenli bir teslimat noktasına bırakılarak alıcının kişisel QR koduyla teslim alması sağlanabilir.
+G28,T2_paket__ChatGPT__d2__16,tut (temsilci),T2_paket__ChatGPT__d2__16,Gündüz evde bulunamayan kişiler için güvenli ve randevulu gece teslimat hizmeti sunulabilir.
+G28,T2_paket__ChatGPT__d3__12,çıkar (anlamsal kopya),T2_paket__ChatGPT__d2__16,Gündüz evde bulunamayan kişiler için akşam ve gece saatlerinde teslimat hizmeti sunulabilir.
+G29,T2_paket__ChatGPT__d3__02,tut (temsilci),T2_paket__ChatGPT__d3__02,Alıcının önceden belirlediği ve onayını aldığı güvenilir bir komşuya paket teslim edilebilir.
+G29,T2_paket__ChatGPT__d5__04,çıkar (anlamsal kopya),T2_paket__ChatGPT__d3__02,"Alıcının önceden onayladığı bir komşu, paketi onun adına teslim alabilir."
+G29,T2_paket__Claude__d3__07,çıkar (anlamsal kopya),T2_paket__ChatGPT__d3__02,"Alıcı, kendi yerine paketi teslim alabilecek bir komşuyu ya da yakınını önceden yetkili kişi olarak tanımlayabilsin."
+G29,T2_paket__Claude__d4__06,çıkar (anlamsal kopya),T2_paket__ChatGPT__d3__02,"Alıcı, paketin teslim edilebileceği bir komşuyu ya da kapıcıyı önceden yetkili kişi olarak tanımlasın."
+G30,T2_paket__ChatGPT__d3__10,tut (temsilci),T2_paket__ChatGPT__d3__10,Alıcının izniyle paketlerin apartman görevlisine teslim edilmesini sağlayan dijital bir yetkilendirme sistemi oluşturulabilir.
+G30,T2_paket__ChatGPT__d5__12,çıkar (anlamsal kopya),T2_paket__ChatGPT__d3__10,"Apartman görevlisi, dijital sistem üzerinden yetkilendirilerek paketleri güvenli biçimde teslim alabilir."
+G31,T2_paket__ChatGPT__d3__13,tut (temsilci),T2_paket__ChatGPT__d3__13,Belirli saatlerde mahallelerde bekleyen mobil kargo araçlarından paketlerin teslim alınması sağlanabilir.
+G31,T2_paket__ChatGPT__d4__20,çıkar (anlamsal kopya),T2_paket__ChatGPT__d3__13,"Kargo şirketleri, belirli mahallelerde geçici olarak konumlanan güvenli mobil depolar sayesinde alıcıların paketlerini kendilerine uygun saatlerde teslim almasını sağlayabilir."
+G32,T2_paket__ChatGPT__d3__14,tut (temsilci),T2_paket__ChatGPT__d3__14,Yapay zekâ kullanılarak müşterinin geçmiş teslimat tercihlerine göre evde bulunma olasılığının yüksek olduğu saatler önerilebilir.
+G32,T2_paket__ChatGPT__d4__14,çıkar (anlamsal kopya),T2_paket__ChatGPT__d3__14,"Yapay zekâ, alıcının izin verdiği takvim ve geçmiş teslimat bilgilerini analiz ederek evde bulunma olasılığının yüksek olduğu saatleri önerebilir."
+G32,T2_paket__Gemini__d2__11,çıkar (anlamsal kopya),T2_paket__ChatGPT__d3__14,"Müşterilerin geçmiş teslimat verilerini analiz eden yapay zeka algoritmaları, alıcının evde olma ihtimalinin en yüksek olduğu saat dilimini tahmin ederek kurye rotasını buna göre planlayabilir."
+G32,T2_paket__Gemini__d4__17,çıkar (anlamsal kopya),T2_paket__ChatGPT__d3__14,Yapay zeka destekli algoritmalar aracılığıyla kullanıcının geçmiş teslimat verileri analiz edilerek evde olma ihtimalinin en yüksek olduğu saatlere otomatik teslimat planlaması yapılabilir.
+G33,T2_paket__ChatGPT__d4__05,tut (temsilci),T2_paket__ChatGPT__d4__05,"Paketler, alıcının seçtiği anlaşmalı market, eczane veya kırtasiyeye bırakılabilir."
+G33,T2_paket__ChatGPT__d5__02,çıkar (anlamsal kopya),T2_paket__ChatGPT__d4__05,"Paketler, alıcının daha sonra teslim alabileceği anlaşmalı market veya kırtasiyelere bırakılabilir."
+G34,T2_paket__ChatGPT__d4__08,tut (temsilci),T2_paket__ChatGPT__d4__08,"Kurye, geçici dijital erişim koduyla paketi alıcının park halindeki aracının bagajına bırakabilir."
+G34,T2_paket__ChatGPT__d5__08,çıkar (anlamsal kopya),T2_paket__ChatGPT__d4__08,"Kurye, alıcının izniyle aracın bagajını geçici dijital erişim kullanarak açıp paketi bırakabilir."
+G35,T2_paket__ChatGPT__d4__10,tut (temsilci),T2_paket__ChatGPT__d4__10,"Otonom teslimat robotları, paketleri alıcının belirlediği güvenli teslimat noktasına ulaştırabilir."
+G35,T2_paket__Gemini__d5__17,çıkar (anlamsal kopya),T2_paket__ChatGPT__d4__10,Kargo firmalarının otonom teslimat robotları kullanarak alıcının belirlediği akşam saatlerinde kapıya kadar güvenli teslimat yapması sağlanabilir.
+G36,T2_paket__ChatGPT__d4__13,tut (temsilci),T2_paket__ChatGPT__d4__13,Drone'lar paketleri evlerin balkonlarında veya bahçelerinde oluşturulan kilitli teslimat istasyonlarına bırakabilir.
+G36,T2_paket__ChatGPT__d5__10,çıkar (anlamsal kopya),T2_paket__ChatGPT__d4__13,"Drone, paketi evin balkonundaki veya bahçesindeki özel kilitli teslimat bölmesine bırakabilir."
+G37,T3_enerji__ChatGPT__d1__04,tut (temsilci),T3_enerji__ChatGPT__d1__04,"Geleneksel ampuller, aynı aydınlatma seviyesini daha düşük enerji tüketimiyle sağlayan LED ampullerle değiştirilebilir."
+G37,T3_enerji__ChatGPT__d2__07,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__04,Geleneksel ampuller enerji tasarruflu LED ampullerle değiştirilerek aynı aydınlatma düzeyinde daha az elektrik tüketilebilir.
+G37,T3_enerji__ChatGPT__d3__04,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__04,Geleneksel ampuller enerji verimli LED ampullerle değiştirilerek aynı aydınlatma kalitesi daha az elektrikle sağlanabilir.
+G37,T3_enerji__ChatGPT__d4__05,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__04,Geleneksel ampuller enerji verimliliği yüksek LED ampullerle değiştirilerek aynı aydınlatma düzeyinde daha az elektrik tüketilebilir.
+G37,T3_enerji__ChatGPT__d5__02,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__04,Geleneksel ampuller LED ampullerle değiştirilerek aynı aydınlatma düzeyi daha az elektrik tüketimiyle elde edilebilir.
+G37,T3_enerji__Gemini__d1__11,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__04,"Aydınlatmada yüksek enerji tüketen eski ampulleri, aynı ışık şiddetini çok daha az enerjiyle sunan LED ampullerle değiştirin."
+G38,T3_enerji__ChatGPT__d1__05,tut (temsilci),T3_enerji__ChatGPT__d1__05,Ortamın doğal ışık seviyesini algılayan sistemlerle gündüz saatlerinde yapay aydınlatma otomatik olarak azaltılabilir.
+G38,T3_enerji__ChatGPT__d3__06,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__05,Işık sensörleri kullanılarak yeterli doğal aydınlatma bulunduğunda lambaların parlaklığı otomatik azaltılabilir.
+G38,T3_enerji__ChatGPT__d4__06,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__05,Gün ışığı sensörleri kullanılarak doğal aydınlatmanın yeterli olduğu saatlerde lambaların parlaklığı otomatik olarak azaltılabilir.
+G38,T3_enerji__ChatGPT__d5__07,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__05,Gün ışığı sensörleri kullanılarak doğal aydınlatmanın yeterli olduğu saatlerde yapay aydınlatma otomatik olarak azaltılabilir.
+G39,T3_enerji__ChatGPT__d1__12,tut (temsilci),T3_enerji__ChatGPT__d1__12,Evden çıkarken tek komutla gereksiz ışıkları ve cihazları kapatan otomasyon sistemi oluşturulabilir.
+G39,T3_enerji__ChatGPT__d2__09,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__12,Evden çıkarken tek bir düğmeyle gereksiz ışıkları ve seçili elektrikli cihazları kapatan akıllı ev sistemi kurulabilir.
+G39,T3_enerji__ChatGPT__d4__08,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__12,Evden çıkıldığında tek komutla gereksiz ışıkları ve cihazları kapatan bir akıllı ev senaryosu oluşturulabilir.
+G40,T3_enerji__ChatGPT__d1__19,tut (temsilci),T3_enerji__ChatGPT__d1__19,Kapı ve pencere kenarlarındaki hava sızıntıları giderilerek ısıtma ve soğutma ihtiyacı azaltılabilir.
+G40,T3_enerji__ChatGPT__d2__16,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Kapı ve pencere kenarlarındaki hava sızıntıları giderilerek ısıtma ve soğutma sistemlerinin daha az çalışması sağlanabilir.
+G40,T3_enerji__ChatGPT__d4__17,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Kapı ve pencere kenarlarındaki hava sızıntıları yalıtım bantlarıyla giderilerek ısıtma ve soğutma kayıpları azaltılabilir.
+G40,T3_enerji__ChatGPT__d5__14,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Kapı ve pencere kenarlarındaki hava sızıntıları yalıtım malzemeleriyle kapatılarak ısıtma ve soğutma ihtiyacı azaltılabilir.
+G40,T3_enerji__Claude__d1__12,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Kapı ve pencere kenarlarındaki hava sızıntılarını fitil ve sızdırmazlık bantlarıyla kapatın; ısıtma ve soğutma daha az zorlansın.
+G40,T3_enerji__Claude__d2__08,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Kapı ve pencere kenarlarındaki hava kaçaklarını sızdırmazlık bantlarıyla kapatarak ısıtma ve soğutma kaybını azaltın.
+G40,T3_enerji__Claude__d3__07,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Pencere ve kapı aralıklarındaki hava sızıntılarını fitil ve sızdırmazlık bantlarıyla kapatın.
+G40,T3_enerji__Claude__d4__08,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Pencere ve kapı kenarlarındaki hava sızıntılarını fitil ve sızdırmazlık bantlarıyla kapatarak ısıtma ve soğutma kaybını azaltın.
+G40,T3_enerji__Claude__d5__12,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Kapı ve pencere kenarlarındaki hava sızıntılarını fitil ve bantla kapatarak ısı kaybını azaltın.
+G40,T3_enerji__Gemini__d5__08,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d1__19,Kapı ve pencere kenarlarındaki hava sızıntılarını yalıtım bantları ile kapatarak ısıtma ve soğutma sistemlerinin gereksiz çalışmasını engelleyin.
+G41,T3_enerji__ChatGPT__d2__03,tut (temsilci),T3_enerji__ChatGPT__d2__03,"Isıtma ve soğutma sistemleri, ev sakinlerinin günlük rutinlerine göre programlanarak gereksiz enerji tüketimi önlenebilir."
+G41,T3_enerji__ChatGPT__d3__03,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d2__03,Isıtma ve soğutma sistemleri günlük yaşam alışkanlıklarına göre programlanarak ev boşken gereksiz enerji tüketimi azaltılabilir.
+G42,T3_enerji__ChatGPT__d2__05,tut (temsilci),T3_enerji__ChatGPT__d2__05,Her odanın sıcaklığı ayrı ayrı kontrol edilerek kullanılmayan odaların gereksiz yere ısıtılması veya soğutulması engellenebilir.
+G42,T3_enerji__ChatGPT__d4__10,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d2__05,Odaların sıcaklıkları bağımsız olarak kontrol edilerek kullanılmayan odaların gereksiz yere ısıtılması önlenebilir.
+G43,T3_enerji__ChatGPT__d2__15,tut (temsilci),T3_enerji__ChatGPT__d2__15,Radyatörlere termostatik vanalar takılarak odalar istenilen sıcaklığa ulaştığında gereksiz ısıtma önlenebilir.
+G43,T3_enerji__Claude__d1__06,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d2__15,Radyatörlere termostatik vana takarak kullanılmayan odaların ısıtmasını ayrı ayrı azaltın.
+G43,T3_enerji__Claude__d2__07,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d2__15,Her odadaki radyatörlere termostatik vana takarak kullanılmayan odaları daha düşük sıcaklıkta tutun.
+G43,T3_enerji__Claude__d4__07,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d2__15,Radyatörlere oda bazında sıcaklık ayarı sağlayan termostatik vanalar takarak kullanılmayan odaların gereksiz ısınmasını önleyin.
+G43,T3_enerji__Claude__d5__08,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d2__15,Radyatörlere termostatik vanalar takarak kullanılmayan odaların ayrı ayrı daha düşük sıcaklıkta tutulmasını sağlayın.
+G44,T3_enerji__ChatGPT__d2__20,tut (temsilci),T3_enerji__ChatGPT__d2__20,"Belirlenen uyku saatlerinde gereksiz ışıkları ve elektronik cihazları otomatik kapatan, konfor için gerekli sistemleri açık tutan bir gece modu oluşturulabilir."
+G44,T3_enerji__ChatGPT__d4__19,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d2__20,Kullanıcıların uyku saatlerine göre yatak odası dışındaki gereksiz aydınlatmaları otomatik kapatan bir gece modu oluşturulabilir.
+G45,T3_enerji__ChatGPT__d3__02,tut (temsilci),T3_enerji__ChatGPT__d3__02,"Televizyon, bilgisayar ve diğer elektronik cihazlar akıllı prizlerle kontrol edilerek kullanılmadıklarında elektrik tüketmeleri önlenebilir."
+G45,T3_enerji__ChatGPT__d4__02,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d3__02,"Akıllı prizler kullanılarak televizyon, bilgisayar ve diğer elektronik cihazların kullanılmadıkları saatlerde elektrik tüketmeleri önlenebilir."
+G46,T3_enerji__ChatGPT__d3__11,tut (temsilci),T3_enerji__ChatGPT__d3__11,Pencere sensörleri sayesinde pencere açıldığında klima otomatik durdurularak gereksiz soğutma veya ısıtma önlenebilir.
+G46,T3_enerji__Claude__d1__13,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d3__11,Pencere açıldığında kombiyi veya kliması otomatik durduran kapı-pencere sensörleri kullanın.
+G46,T3_enerji__Claude__d2__10,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d3__11,Pencere açıldığında ısıtma veya soğutmayı otomatik olarak durduran pencere sensörleri kullanın.
+G46,T3_enerji__Claude__d5__09,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d3__11,Pencere açıldığında ısıtma veya klimayı otomatik olarak durduran kapı ve pencere sensörleri kullanın.
+G47,T3_enerji__ChatGPT__d3__20,tut (temsilci),T3_enerji__ChatGPT__d3__20,Telefonların konum bilgileri kullanılarak evde kimse kalmadığında gereksiz ışıklar ve cihazlar otomatik kapatılabilir.
+G47,T3_enerji__ChatGPT__d5__12,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d3__20,Telefonun konumuna bağlı otomasyon kullanılarak evde kimse kalmadığında gereksiz ışıklar ve uygun cihazlar otomatik kapatılabilir.
+G48,T3_enerji__ChatGPT__d4__03,tut (temsilci),T3_enerji__ChatGPT__d4__03,Programlanabilir akıllı termostatlar sayesinde evin sıcaklığı günlük yaşam alışkanlıklarına göre otomatik olarak ayarlanabilir.
+G48,T3_enerji__ChatGPT__d5__04,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d4__03,Akıllı termostatlar sayesinde evin sıcaklığı günlük yaşam alışkanlıklarına göre otomatik ayarlanabilir.
+G49,T3_enerji__ChatGPT__d4__09,tut (temsilci),T3_enerji__ChatGPT__d4__09,Televizyon ve oyun konsollarında otomatik uyku modu etkinleştirilerek uzun süre işlem yapılmadığında enerji tüketimi azaltılabilir.
+G49,T3_enerji__ChatGPT__d5__13,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d4__09,Televizyon ve oyun konsollarının otomatik uyku modları etkinleştirilerek uzun süre kullanılmadıklarında enerji tüketimleri azaltılabilir.
+G50,T3_enerji__ChatGPT__d5__11,tut (temsilci),T3_enerji__ChatGPT__d5__11,Evdeki cihazların elektrik tüketimini ölçen akıllı enerji izleme sistemi kurularak yüksek tüketim yapan cihazlar belirlenebilir.
+G50,T3_enerji__Gemini__d5__18,çıkar (anlamsal kopya),T3_enerji__ChatGPT__d5__11,Evdeki cihazların anlık elektrik tüketimini takip etmek için akıllı enerji monitörleri kullanarak yüksek tüketimli cihazları tespit edin.
+G51,T4_bekleme__ChatGPT__d1__01,tut (temsilci),T4_bekleme__ChatGPT__d1__01,Müşterilerin sıra numaralarını cep telefonlarından takip edebilecekleri bir sistem oluşturulabilir.
+G51,T4_bekleme__ChatGPT__d3__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__01,Bekleyen kişilerin sıra numaralarını ve tahmini bekleme sürelerini telefonlarından anlık olarak takip etmelerini sağlayan bir sistem kurulabilir.
+G51,T4_bekleme__ChatGPT__d4__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__01,Bekleyen kişilerin sıra numaralarını ve tahmini bekleme sürelerini telefonlarından takip edebilmelerini sağlayan bir sistem oluşturulabilir.
+G52,T4_bekleme__ChatGPT__d1__05,tut (temsilci),T4_bekleme__ChatGPT__d1__05,Bekleme alanlarına rahat koltuklar yerleştirilerek müşterilerin fiziksel yorgunluğu azaltılabilir.
+G52,T4_bekleme__ChatGPT__d2__03,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__05,Bekleme alanlarına rahat koltuklar yerleştirilerek fiziksel konfor artırılabilir.
+G52,T4_bekleme__ChatGPT__d4__05,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__05,Bekleyen kişilerin rahat edebilmesi için ergonomik koltuklar ve uygun dinlenme alanları oluşturulabilir.
+G52,T4_bekleme__ChatGPT__d5__04,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__05,Bekleme alanına ergonomik oturma grupları yerleştirilebilir.
+G53a,T4_bekleme__ChatGPT__d1__06,tut (temsilci),T4_bekleme__ChatGPT__d1__06,Bekleyen müşterilere ücretsiz Wi-Fi sunularak zamanlarını verimli geçirmeleri sağlanabilir.
+G53a,T4_bekleme__ChatGPT__d2__05,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__06,Bekleme alanlarında ücretsiz Wi-Fi hizmeti sunularak insanların zamanlarını verimli değerlendirmeleri sağlanabilir.
+G53a,T4_bekleme__ChatGPT__d3__07,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__06,Bekleyen kişilere ücretsiz Wi-Fi sunularak zamanlarını kişisel işleriyle değerlendirmeleri sağlanabilir.
+G53a,T4_bekleme__Gemini__d1__04,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__06,Bekleme salonunda yüksek hızlı ve şifresiz kablosuz internet (Wi-Fi) hizmeti sunarak müşterilerin kendi cihazlarıyla vakit geçirmesini kolaylaştırın.
+G53a,T4_bekleme__Gemini__d5__06,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__06,Hizmet noktasında ücretsiz ve hızlı kablosuz internet (Wi-Fi) erişimi sunarak ziyaretçilerin bekleme süresini verimli veya eğlenceli geçirmesine olanak tanıyın.
+G53b,T4_bekleme__Claude__d1__08,tut (temsilci),T4_bekleme__Claude__d1__08,Ücretsiz Wi-Fi ve telefon şarj istasyonları sunun.
+G53b,T4_bekleme__Claude__d3__09,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__08,Ücretsiz Wi-Fi ve telefon şarj istasyonları sunun; bekleyenler zamanlarını verimli kullanabilir.
+G53b,T4_bekleme__Gemini__d2__04,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__08,Bekleme salonunda ücretsiz ve yüksek hızlı Wi-Fi ile birlikte her koltuğa yakın şarj istasyonları sunun.
+G53b,T4_bekleme__Gemini__d3__03,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__08,Bekleme alanına ücretsiz ve yüksek hızlı Wi-Fi erişimi ile cihaz şarj istasyonları yerleştirin.
+G53b,T4_bekleme__Gemini__d4__04,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__08,"Bekleme salonuna ücretsiz, hızlı ve şifresiz bağlanılabilen bir Wi-Fi ağı ile çok sayıda telefon şarj istasyonu yerleştirin."
+G53c,T4_bekleme__Claude__d2__07,tut (temsilci),T4_bekleme__Claude__d2__07,"Bekleme alanına rahat oturma yerleri, priz ve ücretsiz Wi-Fi koyun."
+G53c,T4_bekleme__Claude__d4__08,çıkar (anlamsal kopya),T4_bekleme__Claude__d2__07,"Bekleme alanına rahat oturma yerleri, priz, ücretsiz Wi-Fi ve su koyarak fiziksel konforu artırın."
+G53c,T4_bekleme__Claude__d5__09,çıkar (anlamsal kopya),T4_bekleme__Claude__d2__07,"Bekleme alanında rahat oturma yerleri, şarj istasyonları ve ücretsiz Wi-Fi sunmak."
+G54,T4_bekleme__ChatGPT__d1__13,tut (temsilci),T4_bekleme__ChatGPT__d1__13,Gürültüden rahatsız olan müşteriler için daha sakin bir bekleme alanı düzenlenebilir.
+G54,T4_bekleme__ChatGPT__d3__15,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__13,Gürültüden rahatsız olan kişiler için mevcut alanın bir kısmı sessiz bekleme bölgesi olarak düzenlenebilir.
+G55,T4_bekleme__ChatGPT__d1__14,tut (temsilci),T4_bekleme__ChatGPT__d1__14,Çocuklarıyla gelen müşterilerin bekleme sürecini kolaylaştırmak için küçük bir oyun alanı oluşturulabilir.
+G55,T4_bekleme__ChatGPT__d4__16,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Çocuklarıyla bekleyen ailelerin deneyimini kolaylaştırmak amacıyla küçük bir oyun ve etkinlik alanı oluşturulabilir.
+G55,T4_bekleme__ChatGPT__d5__10,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Çocuklu aileler için küçük oyun alanları hazırlanabilir.
+G55,T4_bekleme__Claude__d3__17,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Çocuklu aileler için bekleme alanında küçük bir oyun köşesi ayırın.
+G55,T4_bekleme__Claude__d4__15,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Çocuklu aileler için bekleme alanında küçük bir oyun köşesi oluşturun.
+G55,T4_bekleme__Claude__d5__15,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Bekleme alanında çocuklar için küçük bir oyun köşesi oluşturmak.
+G55,T4_bekleme__Gemini__d1__11,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Çocuklu ailelerin bekleme sürecini rahatlatmak amacıyla bekleme alanının bir köşesinde güvenli ve ses yalıtımlı mini bir oyun alanı oluşturun.
+G55,T4_bekleme__Gemini__d2__10,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Çocuklu aileler için güvenli ve sessiz bir oyun alanı kurarak ebeveynlerin bekleme sırasındaki kaygısını en aza indirin.
+G55,T4_bekleme__Gemini__d3__11,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Çocuklu aileler için bekleme alanının bir köşesinde güvenli ve eğitici bir oyun alanı oluşturun.
+G55,T4_bekleme__Gemini__d4__11,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d1__14,Çocuklu ailelerin bekleme sürecini kolaylaştırmak için alanın bir köşesine güvenli ve sessiz bir çocuk oyun alanı kurun.
+G56,T4_bekleme__ChatGPT__d2__02,tut (temsilci),T4_bekleme__ChatGPT__d2__02,Mobil sıra takip sistemiyle insanların sıralarını telefonlarından izlemeleri sağlanabilir.
+G56,T4_bekleme__ChatGPT__d5__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__02,Dijital sıra takip sistemi kurularak insanların bulundukları sırayı telefonlarından takip etmeleri sağlanabilir.
+G57,T4_bekleme__ChatGPT__d2__04,tut (temsilci),T4_bekleme__ChatGPT__d2__04,Sırası yaklaşan kişilere SMS bildirimi gönderilerek bekleme alanında sürekli bulunma zorunluluğu kaldırılabilir.
+G57,T4_bekleme__ChatGPT__d4__04,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__04,Sırası yaklaşan kişilere otomatik kısa mesaj gönderilerek bekleme alanında sürekli bulunma zorunluluğu kaldırılabilir.
+G57,T4_bekleme__Claude__d1__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__04,Bekleyenlere sıra numarası verip SMS veya uygulama ile sıraları yaklaşınca haber verin; böylece beklerken başka işlerini halledebilirler.
+G57,T4_bekleme__Claude__d2__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__04,Sırayı fiziksel olarak beklemek yerine SMS veya uygulama üzerinden numara alıp sıra yaklaşınca bildirim almayı sağlayan sanal sıra sistemi kurun.
+G57,T4_bekleme__Claude__d4__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__04,Sıra numarası verildikten sonra kişinin bekleme alanından ayrılabilmesi için sırası yaklaşınca SMS veya uygulama bildirimi gönderin.
+G57,T4_bekleme__Claude__d5__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__04,Müşterilere sıra numarası verip tahmini bekleme süresini SMS veya uygulama üzerinden bildirerek beklerken mekândan ayrılabilmelerini sağlamak.
+G57,T4_bekleme__Gemini__d1__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__04,Mobil uygulama veya SMS üzerinden sanal sıra numarası alarak müşterilerin fiziksel olarak kuyrukta beklemeden kendi sıraları yaklaştığında bildirim almalarını sağlayın.
+G57,T4_bekleme__Gemini__d3__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__04,Müşterilerin fiziksel olarak mekânda beklemek yerine mobil uygulama veya SMS üzerinden sanal sıra alıp sıraları yaklaştığında gelmelerini sağlayın.
+G57,T4_bekleme__Gemini__d4__02,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__04,Müşterilerin fiziksel olarak kuyrukta durmak yerine çevreyle ilgilenebilmesi için sırası yaklaştığında telefonlarına SMS veya mobil uygulama bildirimi gönderin.
+G58,T4_bekleme__ChatGPT__d2__07,tut (temsilci),T4_bekleme__ChatGPT__d2__07,Bekleyen kişilerin kullanabileceği telefon şarj istasyonları kurulabilir.
+G58,T4_bekleme__ChatGPT__d5__12,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__07,İnsanların elektronik cihazlarını şarj edebilecekleri istasyonlar kurulabilir.
+G59,T4_bekleme__ChatGPT__d2__08,tut (temsilci),T4_bekleme__ChatGPT__d2__08,Bekleme alanlarına kitap ve dergilerden oluşan küçük okuma köşeleri eklenebilir.
+G59,T4_bekleme__ChatGPT__d5__11,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__08,Bekleme alanına kitap ve dergilerin bulunduğu okuma köşeleri yerleştirilebilir.
+G59,T4_bekleme__Gemini__d4__10,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__08,"Bekleme alanına güncel dergiler, günlük gazeteler ve kısa öykü kitaplarından oluşan küçük bir okuma köşesi ekleyin."
+G60,T4_bekleme__ChatGPT__d2__11,tut (temsilci),T4_bekleme__ChatGPT__d2__11,İnsanların işlemleri için gerekli belgeleri önceden kontrol edebilecekleri dijital kontrol listeleri sunulabilir.
+G60,T4_bekleme__ChatGPT__d3__11,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__11,Kullanıcılara beklerken gerekli belgelerini kontrol edebilecekleri dijital listeler sunulabilir.
+G61,T4_bekleme__ChatGPT__d2__14,tut (temsilci),T4_bekleme__ChatGPT__d2__14,Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.
+G61,T4_bekleme__ChatGPT__d5__15,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__14,Bekleme alanının sıcaklığı ve havalandırması konforlu seviyede tutulabilir.
+G62,T4_bekleme__ChatGPT__d2__16,tut (temsilci),T4_bekleme__ChatGPT__d2__16,Bekleme alanlarına bitkiler ve doğal dekorasyon unsurları eklenerek daha huzurlu bir atmosfer oluşturulabilir.
+G62,T4_bekleme__ChatGPT__d5__17,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d2__16,Bekleme alanının dekorasyonu bitkiler ve doğal renklerle daha huzurlu hale getirilebilir.
+G63,T4_bekleme__ChatGPT__d3__02,tut (temsilci),T4_bekleme__ChatGPT__d3__02,İnsanların fiziksel olarak sırada durmadan uzaktan sıra numarası alabilmeleri sağlanabilir.
+G63,T4_bekleme__ChatGPT__d4__02,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__02,İnsanların fiziksel olarak sırada durmak yerine uzaktan sıra alarak kendilerine yaklaşan işlem zamanını takip etmeleri sağlanabilir.
+G64,T4_bekleme__ChatGPT__d3__03,tut (temsilci),T4_bekleme__ChatGPT__d3__03,Hizmet noktasındaki ekranlarda tahmini bekleme süresi gösterilerek belirsizlik azaltılabilir.
+G64,T4_bekleme__ChatGPT__d4__03,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__03,Hizmet noktasına yerleştirilen ekranlarda güncel bekleme süreleri gösterilerek belirsizlik azaltılabilir.
+G64,T4_bekleme__ChatGPT__d5__02,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__03,Tahmini bekleme süresi ekranlarda gösterilerek belirsizlik azaltılabilir.
+G64,T4_bekleme__Gemini__d3__02,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__03,Bekleme ekranlarında gerçek zamanlı ve doğru tahmini bekleme sürelerini göstererek belirsizlik kaynaklı stresi azaltın.
+G64,T4_bekleme__Gemini__d5__01,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__03,Bekleme alanındaki ekranlarda tahmini bekleme süresini ve önde kaç kişi kaldığını şeffaf bir şekilde göstererek belirsizlik kaynaklı stresi azaltın.
+G65,T4_bekleme__ChatGPT__d3__08,tut (temsilci),T4_bekleme__ChatGPT__d3__08,"Bekleme alanındaki ekranlarda kısa videolar, ilginç bilgiler ve eğitici içerikler gösterilebilir."
+G65,T4_bekleme__ChatGPT__d4__07,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__08,"Bekleme alanlarına bilgilendirici, eğitici veya eğlenceli içerikler yayınlayan ekranlar yerleştirilebilir."
+G66,T4_bekleme__ChatGPT__d3__09,tut (temsilci),T4_bekleme__ChatGPT__d3__09,Bekleyen kişilerin katılabileceği kısa ve eğlenceli mobil oyunlar sunularak zaman algısı iyileştirilebilir.
+G66,T4_bekleme__ChatGPT__d4__08,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__09,Bekleyen kişilerin katılabileceği kısa ve eğlenceli mobil oyunlar geliştirilerek zaman algısı olumlu yönde değiştirilebilir.
+G67,T4_bekleme__ChatGPT__d3__12,tut (temsilci),T4_bekleme__ChatGPT__d3__12,Geçmiş işlem verileri analiz edilerek daha sakin saatler kullanıcılara önerilebilir.
+G67,T4_bekleme__ChatGPT__d4__10,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__12,Geçmiş yoğunluk verileri analiz edilerek kullanıcılara daha sakin zaman dilimleri önerilebilir.
+G68,T4_bekleme__ChatGPT__d3__18,tut (temsilci),T4_bekleme__ChatGPT__d3__18,Düşük ses seviyesinde rahatlatıcı müzik çalınarak bekleme ortamının daha huzurlu olması sağlanabilir.
+G68,T4_bekleme__ChatGPT__d4__14,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__18,"Ortamın özelliklerine uygun, düşük sesli ve rahatlatıcı müziklerle bekleme deneyimi iyileştirilebilir."
+G68,T4_bekleme__ChatGPT__d5__14,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d3__18,Ortamda düşük ses seviyesinde rahatlatıcı müzik yayınlanabilir.
+G69,T4_bekleme__ChatGPT__d4__09,tut (temsilci),T4_bekleme__ChatGPT__d4__09,"Bekleme alanındaki QR kodlar aracılığıyla ücretsiz dergi, kitap ve makalelere erişim sağlanabilir."
+G69,T4_bekleme__Gemini__d2__09,çıkar (anlamsal kopya),T4_bekleme__ChatGPT__d4__09,"Bekleme alanında güncel dergiler, kitaplar veya ücretsiz dijital e-kitap/sesli kitap erişimi sağlayan QR kodlu bir okuma köşesi oluşturun."
+G70,T5_kayip_esya__ChatGPT__d1__01,tut (temsilci),T5_kayip_esya__ChatGPT__d1__01,"Anahtar, cüzdan ve kulaklık gibi eşyalara Bluetooth takip cihazları takılarak telefon üzerinden konumları belirlenebilir."
+G70,T5_kayip_esya__ChatGPT__d2__01,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__01,"Anahtar, cüzdan ve kulaklık gibi eşyalara Bluetooth takip cihazları takılarak telefon üzerinden konumlarının bulunması sağlanabilir."
+G70,T5_kayip_esya__ChatGPT__d3__01,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__01,"Anahtar, cüzdan ve kulaklık gibi eşyalara Bluetooth takip cihazları takılarak telefon üzerinden konumları görüntülenebilir."
+G70,T5_kayip_esya__Claude__d1__01,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__01,"Anahtar, cüzdan ve kulaklığa takılan Bluetooth takip cihazlarıyla eşyaların konumu telefondan anlık görülebilir."
+G70,T5_kayip_esya__Claude__d2__01,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__01,"Anahtarlığa, cüzdana ve kulaklık kutusuna Bluetooth takip cihazı (AirTag, Galaxy SmartTag gibi) takarak telefondan konumlarını görün."
+G70,T5_kayip_esya__Claude__d3__01,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__01,"Anahtarlık, cüzdan ve kulaklık kutusuna Bluetooth takip cihazı (ör. AirTag, Tile) takarak eşyaların yerini telefondan görün."
+G70,T5_kayip_esya__Claude__d5__01,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__01,"Anahtar, cüzdan ve kulaklığa Bluetooth takip cihazı (AirTag, Tile gibi) takın; eşyayı telefondan haritada görün ya da çaldırarak bulun."
+G70,T5_kayip_esya__Gemini__d4__02,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__01,Cüzdan ve kulaklık kutularının içine ince Bluetooth takip cihazları yerleştirerek eşyaların konumunu telefon uygulaması üzerinden haritada takip edin.
+G71,T5_kayip_esya__ChatGPT__d1__02,tut (temsilci),T5_kayip_esya__ChatGPT__d1__02,Ev girişine günlük kullanılan eşyalar için özel bir yerleştirme kutusu konulabilir.
+G71,T5_kayip_esya__ChatGPT__d2__02,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__02,"Ev girişine anahtar, cüzdan ve diğer günlük eşyalar için özel bölmeleri olan bir düzenleyici yerleştirilebilir."
+G71,T5_kayip_esya__ChatGPT__d5__02,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__02,Evin girişine günlük eşyalar için özel bölmeleri bulunan bir düzenleyici yerleştirilebilir.
+G72,T5_kayip_esya__ChatGPT__d1__04,tut (temsilci),T5_kayip_esya__ChatGPT__d1__04,Telefon ile eşya arasındaki mesafe belirli bir sınırı aştığında otomatik uyarı veren sistemler kullanılabilir.
+G72,T5_kayip_esya__ChatGPT__d2__08,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__04,Eşya sahibinden belirli bir mesafeden fazla uzaklaştığında telefonuna uyarı gönderen bir sistem kullanılabilir.
+G73,T5_kayip_esya__ChatGPT__d1__06,tut (temsilci),T5_kayip_esya__ChatGPT__d1__06,Günlük eşyaların üzerine QR kodlu etiketler yapıştırılarak bulan kişilerin sahiplerine ulaşması kolaylaştırılabilir.
+G73,T5_kayip_esya__ChatGPT__d2__06,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,Cüzdan ve anahtar gibi eşyalara QR kodlu etiketler eklenerek bulan kişilerin sahiplerine ulaşması sağlanabilir.
+G73,T5_kayip_esya__ChatGPT__d3__07,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,Sık kullanılan eşyaların üzerine QR kodlar eklenerek bulan kişilerin sahibine güvenli biçimde ulaşması sağlanabilir.
+G73,T5_kayip_esya__ChatGPT__d4__07,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,Sık kaybolan eşyaların üzerine QR kodlu etiketler yapıştırılarak bulan kişinin sahibine ulaşması sağlanabilir.
+G73,T5_kayip_esya__ChatGPT__d5__05,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,Günlük eşyaların üzerine yapıştırılan QR kodlar sayesinde bulan kişilerin sahiplerine ulaşması sağlanabilir.
+G73,T5_kayip_esya__Claude__d1__10,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,"Eşyaya yapıştırılan QR kodlu etiket, bulan kişinin sahibine telefon numarasını görmeden mesaj atmasını sağlar."
+G73,T5_kayip_esya__Claude__d2__11,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,"Eşyalara telefon numaranızı ya da QR kodlu bir ""bulunursa iletişime geçin"" etiketi yapıştırarak bulan kişinin size ulaşmasını kolaylaştırın."
+G73,T5_kayip_esya__Claude__d3__11,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,Eşyalara iletişim bilgisi içeren bir etiket veya QR kod ekleyerek bulan kişinin size ulaşmasını sağlayın.
+G73,T5_kayip_esya__Claude__d4__08,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,"Cüzdana, bulan kişinin size ulaşabileceği bir QR kod veya iletişim kartı koyun."
+G73,T5_kayip_esya__Claude__d5__08,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,"Cüzdanın içine, iletişim bilgilerinizi taşıyan bir QR kod kartı koyun; bulan kişi size kolayca ulaşabilsin."
+G73,T5_kayip_esya__Gemini__d3__09,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__06,"Eşyaların üzerine, bulan kişinin size kolayca ulaşabilmesi için telefon numaranızın veya e-posta adresinizin yazılı olduğu QR kodlu etiketler yapıştırın."
+G74,T5_kayip_esya__ChatGPT__d1__07,tut (temsilci),T5_kayip_esya__ChatGPT__d1__07,Evde eşyaların bırakıldığı alanları izleyen akıllı kameralar sayesinde son konumları tespit edilebilir.
+G74,T5_kayip_esya__ChatGPT__d3__09,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__07,"Evdeki kameralarla çalışan yapay zekâ sistemi, eşyaların en son nerede görüldüğünü belirleyebilir."
+G74,T5_kayip_esya__Claude__d1__17,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__07,"Ev içi kameralarla çalışan bir yapay zekâ, eşyanın en son görüldüğü yeri kayıttan bulup gösterebilir."
+G75a,T5_kayip_esya__ChatGPT__d1__08,tut (temsilci),T5_kayip_esya__ChatGPT__d1__08,Cüzdan ve anahtarlar için kablosuz takip özelliği bulunan akıllı saklama bölmeleri tasarlanabilir.
+G75b,T5_kayip_esya__ChatGPT__d2__12,tut (temsilci),T5_kayip_esya__ChatGPT__d2__12,Anahtar ve cüzdan için kablosuz bağlantıyla doluluk durumunu algılayan akıllı bir saklama kutusu tasarlanabilir.
+G75c,T5_kayip_esya__ChatGPT__d3__10,tut (temsilci),T5_kayip_esya__ChatGPT__d3__10,Anahtar ve cüzdanlar için kablosuz şarj özellikli akıllı saklama kutuları tasarlanabilir.
+G76a,T5_kayip_esya__ChatGPT__d1__09,tut (temsilci),T5_kayip_esya__ChatGPT__d1__09,Eşyaların son bırakıldığı yerin fotoğrafını kaydeden bir mobil uygulama geliştirilebilir.
+G76a,T5_kayip_esya__ChatGPT__d4__04,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__09,Telefon kamerasıyla eşyaların son bırakıldığı yerleri kaydeden yapay zekâ destekli bir uygulama geliştirilebilir.
+G76a,T5_kayip_esya__ChatGPT__d5__04,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__09,Telefon kamerasıyla eşyaların en son bırakıldığı yerin fotoğrafını kaydeden bir uygulama geliştirilebilir.
+G76b,T5_kayip_esya__ChatGPT__d2__05,tut (temsilci),T5_kayip_esya__ChatGPT__d2__05,Günlük eşyaların son bırakıldığı konumu otomatik kaydeden bir mobil uygulama tasarlanabilir.
+G76b,T5_kayip_esya__ChatGPT__d5__08,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d2__05,Eşyaların son görüldüğü konumu otomatik kaydeden yapay zekâ destekli bir mobil uygulama geliştirilebilir.
+G76c,T5_kayip_esya__ChatGPT__d3__05,tut (temsilci),T5_kayip_esya__ChatGPT__d3__05,Eşyaların son bırakıldığı yerleri kaydeden sesli komut destekli bir mobil uygulama geliştirilebilir.
+G76c,T5_kayip_esya__ChatGPT__d4__12,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d3__05,Kullanıcıların eşyalarını bıraktıkları yerleri sesli not olarak kaydedebilecekleri bir mobil uygulama geliştirilebilir.
+G76d,T5_kayip_esya__ChatGPT__d2__13,tut (temsilci),T5_kayip_esya__ChatGPT__d2__13,Telefon kamerasıyla evdeki eşyaları tanıyıp konumlarını kaydeden yapay zekâ destekli bir uygulama geliştirilebilir.
+G77,T5_kayip_esya__ChatGPT__d1__17,tut (temsilci),T5_kayip_esya__ChatGPT__d1__17,Cüzdanlara ince yapılı GPS veya uygun başka bir konum takip teknolojisi içeren kartlar yerleştirilebilir.
+G77,T5_kayip_esya__Gemini__d3__05,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__17,"Cüzdanın içine kredi kartı boyutunda, ultra ince ve GPS destekli takip kartları yerleştirin."
+G78,T5_kayip_esya__ChatGPT__d1__20,tut (temsilci),T5_kayip_esya__ChatGPT__d1__20,Ortak kullanım alanlarında kaybolan eşyaların sahipleriyle eşleştirilmesini sağlayan dijital kayıp eşya platformu oluşturulabilir.
+G78,T5_kayip_esya__ChatGPT__d4__19,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d1__20,Kaybolan eşyaları bulan kişilerin anonim biçimde sahiplerine haber verebildiği mahalle tabanlı bir dijital eşya bulma platformu kurulabilir.
+G79,T5_kayip_esya__ChatGPT__d2__03,tut (temsilci),T5_kayip_esya__ChatGPT__d2__03,"Eşyaların üzerine yerleştirilen küçük sesli alarmlar, telefon uygulamasından etkinleştirilerek kayıp eşyaların bulunmasını kolaylaştırabilir."
+G79,T5_kayip_esya__ChatGPT__d3__03,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d2__03,"Eşyaların üzerine takılan küçük sesli alıcılar, telefon uygulamasından gönderilen komutla alarm çalarak bulunmalarını sağlayabilir."
+G79,T5_kayip_esya__ChatGPT__d4__03,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d2__03,Eşyaların üzerine sesli komutla çalışan küçük alarm cihazları takılarak kaybolduklarında ses çıkarmaları sağlanabilir.
+G79,T5_kayip_esya__ChatGPT__d5__07,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d2__03,Sesli komutlarla etkinleştirilen küçük alarmlar sayesinde kaybolan eşyaların ses çıkararak bulunması sağlanabilir.
+G80,T5_kayip_esya__ChatGPT__d2__04,tut (temsilci),T5_kayip_esya__ChatGPT__d2__04,Evden çıkarken gerekli eşyaları hatırlatan akıllı bir kapı sensörü geliştirilebilir.
+G80,T5_kayip_esya__ChatGPT__d3__04,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d2__04,"Kapı girişine yerleştirilen akıllı sensörler, evden çıkarken önemli eşyaların eksik olduğunu kullanıcıya bildirebilir."
+G80,T5_kayip_esya__ChatGPT__d4__05,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d2__04,Evden çıkarken gerekli eşyaların yanınızda olup olmadığını kontrol eden akıllı kapı sensörleri kullanılabilir.
+G81,T5_kayip_esya__ChatGPT__d2__11,tut (temsilci),T5_kayip_esya__ChatGPT__d2__11,Eşyaların üzerine yapıştırılan NFC etiketleriyle saklama konumlarının telefon üzerinden kaydedilmesi sağlanabilir.
+G81,T5_kayip_esya__ChatGPT__d5__20,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d2__11,Eşyaların üzerine yerleştirilen NFC etiketleri sayesinde kullanıcıların telefonlarını dokundurarak eşyanın bırakıldığı konumu kaydetmeleri sağlanabilir.
+G82,T5_kayip_esya__ChatGPT__d2__16,tut (temsilci),T5_kayip_esya__ChatGPT__d2__16,Kaybolan eşyaların yakındaki kullanıcıların cihazları aracılığıyla anonim olarak tespit edilmesini sağlayan ortak bir takip ağı oluşturulabilir.
+G82,T5_kayip_esya__Claude__d1__11,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d2__16,"Topluluk tabanlı bir takip ağı, kaybolan eşyanın yakınından geçen başka kullanıcıların telefonları aracılığıyla konum bildirebilir."
+G83,T5_kayip_esya__ChatGPT__d3__08,tut (temsilci),T5_kayip_esya__ChatGPT__d3__08,"Akıllı saatler, kullanıcının önemli eşyalarından belirli bir mesafeden fazla uzaklaşması durumunda titreşimle uyarı verebilir."
+G83,T5_kayip_esya__ChatGPT__d5__16,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d3__08,Akıllı saat ile eşleştirilen eşyalar belirli bir mesafeden uzaklaştığında titreşimli uyarı gönderilebilir.
+G84,T5_kayip_esya__ChatGPT__d3__11,tut (temsilci),T5_kayip_esya__ChatGPT__d3__11,Eşyaların üzerine karanlıkta parlayan fosforlu etiketler yapıştırılarak gece kolayca bulunmaları sağlanabilir.
+G84,T5_kayip_esya__ChatGPT__d4__10,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d3__11,Eşyaların yerini karanlıkta kolayca bulmak için ışıklı anahtarlıklar ve fosforlu etiketler kullanılabilir.
+G84,T5_kayip_esya__Claude__d1__08,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d3__11,"Parlak renkli ya da fosforlu kılıf ve anahtarlıklar, eşyaların karanlıkta veya dağınık ortamda kolayca görülmesini sağlar."
+G84,T5_kayip_esya__Gemini__d3__13,çıkar (anlamsal kopya),T5_kayip_esya__ChatGPT__d3__11,Karanlık ortamlarda ve çanta diplerinde eşyaların kolayca görünmesini sağlayan fosforlu veya karanlıkta parlayan kaplamalar kullanın.
+G85,T6_hareket__ChatGPT__d1__01,tut (temsilci),T6_hareket__ChatGPT__d1__01,Telefon veya bilgisayara her saat başında kısa süreli ayağa kalkmayı hatırlatan bildirimler eklenebilir.
+G85,T6_hareket__ChatGPT__d2__01,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__01,Her 30 dakikada bir kısa süreli ayağa kalkmayı hatırlatan telefon veya bilgisayar bildirimleri kullanılabilir.
+G85,T6_hareket__ChatGPT__d5__01,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__01,Her 30 dakikada bir kısa süreli ayağa kalkmayı hatırlatan bildirimler ayarlanabilir.
+G86,T6_hareket__ChatGPT__d1__02,tut (temsilci),T6_hareket__ChatGPT__d1__02,Yüksekliği ayarlanabilir masalar kullanılarak günün belirli bölümlerinde ayakta çalışılması sağlanabilir.
+G86,T6_hareket__ChatGPT__d2__02,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__02,Yüksekliği ayarlanabilir çalışma masaları kullanılarak günün belirli bölümlerinde ayakta çalışılabilir.
+G86,T6_hareket__ChatGPT__d3__02,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__02,Yüksekliği ayarlanabilir çalışma masaları kullanılarak günün belirli saatlerinde ayakta çalışılabilir.
+G86,T6_hareket__Gemini__d2__04,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__02,Çalışma masanızın yüksekliğini ayarlayabiliyorsanız günün belirli saatlerinde işlerinizi ayakta yapın.
+G86,T6_hareket__Gemini__d3__01,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__02,Çalışma masanızın yüksekliğini ayarlayarak veya ayakta çalışmaya uygun bir stand kullanarak günün belirli saatlerini ayakta geçirin.
+G86,T6_hareket__Gemini__d4__03,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__02,Çalışma masanızın yüksekliğini ayarlayarak günün belirli saatlerinde ayakta çalışmaya geçin.
+G86,T6_hareket__Gemini__d5__06,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__02,Gün içinde belirli saatlerde ayakta çalışabilmek için yüksekliği ayarlanabilir bir masa veya masa yükseltici aparat edinin.
+G87,T6_hareket__ChatGPT__d1__03,tut (temsilci),T6_hareket__ChatGPT__d1__03,Telefon görüşmeleri sırasında masa başında oturmak yerine odada yürünebilir.
+G87,T6_hareket__ChatGPT__d2__03,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__03,Telefon görüşmeleri sırasında oturmak yerine odanın içinde yürünebilir.
+G87,T6_hareket__Claude__d1__05,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__03,Telefon görüşmelerini ve sesli toplantıları ayakta veya yürüyerek yapın.
+G87,T6_hareket__Claude__d2__02,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__03,Telefon görüşmelerini ve çevrimiçi toplantıları ayakta ya da yürüyerek yapın.
+G87,T6_hareket__Claude__d5__02,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__03,Telefonla yaptığınız görüşmeleri ayakta ya da odada yürüyerek yapın.
+G87,T6_hareket__Gemini__d1__01,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__03,Telefon görüşmelerinizi ve sesli toplantılarınızı koltukta oturmak yerine oda veya ofis içinde yürüyerek yapın.
+G87,T6_hareket__Gemini__d2__02,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__03,Telefon görüşmelerinizi ve sesli toplantılarınızı mutlaka odanın içinde yürüyerek gerçekleştirin.
+G87,T6_hareket__Gemini__d4__01,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__03,Telefon görüşmelerini oturarak yapmak yerine oda içinde yürüyerek gerçekleştirin.
+G88,T6_hareket__ChatGPT__d1__07,tut (temsilci),T6_hareket__ChatGPT__d1__07,Masada büyük bir şişe bulundurmak yerine küçük bardak kullanılarak su almak için düzenli olarak kalkılabilir.
+G88,T6_hareket__ChatGPT__d5__05,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__07,Su şişesi yerine küçük bir bardak kullanılarak su almak için daha sık ayağa kalkılması sağlanabilir.
+G88,T6_hareket__Gemini__d2__03,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__07,Su şişenizi büyük bir sürahi yerine küçük bir bardakla değiştirerek su almak için daha sık ayağa kalkmak zorunda kalın.
+G88,T6_hareket__Gemini__d3__03,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__07,Su ihtiyacınızı büyük bir sürahi yerine küçük bir bardakla karşılayarak su doldurmak için sık sık kalkın.
+G89,T6_hareket__ChatGPT__d1__08,tut (temsilci),T6_hareket__ChatGPT__d1__08,"Kısa toplantılar oturarak değil, ayakta gerçekleştirilerek hareketsiz geçirilen süre azaltılabilir."
+G89,T6_hareket__ChatGPT__d2__12,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d1__08,Uzun toplantıların uygun bölümleri ayakta gerçekleştirilerek hareketsiz geçirilen süre azaltılabilir.
+G90,T6_hareket__ChatGPT__d2__04,tut (temsilci),T6_hareket__ChatGPT__d2__04,Çalışma masasının altına yerleştirilen mini pedal cihazlarıyla otururken bacak hareketleri yapılabilir.
+G90,T6_hareket__ChatGPT__d3__04,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d2__04,Masa altına yerleştirilen pedal çevirme cihazlarıyla çalışırken bacaklar hareket ettirilebilir.
+G91,T6_hareket__ChatGPT__d2__07,tut (temsilci),T6_hareket__ChatGPT__d2__07,Asansör yerine merdiven kullanımı günlük çalışma alışkanlıklarına eklenebilir.
+G91,T6_hareket__ChatGPT__d3__12,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d2__07,Asansör yerine merdiven kullanımı günlük çalışma rutininin bir parçası haline getirilebilir.
+G91,T6_hareket__ChatGPT__d5__08,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d2__07,Asansör yerine merdiven kullanımı günlük çalışma rutinine eklenebilir.
+G92,T6_hareket__ChatGPT__d2__08,tut (temsilci),T6_hareket__ChatGPT__d2__08,Bilgisayar ekranında belirli aralıklarla basit esneme hareketleri gösteren bir uygulama kullanılabilir.
+G92,T6_hareket__ChatGPT__d3__10,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d2__08,Bilgisayar ekranında belirli aralıklarla basit hareket görevleri gösteren bir yazılım kullanılabilir.
+G93,T6_hareket__ChatGPT__d2__09,tut (temsilci),T6_hareket__ChatGPT__d2__09,Çalışma sırasında ayak bileklerini döndürme ve topuk kaldırma gibi oturarak yapılabilen egzersizler uygulanabilir.
+G93,T6_hareket__ChatGPT__d3__08,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d2__09,Çalışma sandalyesinde otururken belirli aralıklarla ayak bileklerini döndürme egzersizleri yapılabilir.
+G94,T6_hareket__ChatGPT__d2__13,tut (temsilci),T6_hareket__ChatGPT__d2__13,Yazıcı veya sık kullanılan ofis malzemeleri çalışma masasından uzağa konumlandırılarak kısa yürüyüşler teşvik edilebilir.
+G94,T6_hareket__ChatGPT__d5__06,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d2__13,Yazıcı veya sık kullanılan ofis malzemeleri masadan uzağa yerleştirilerek kısa yürüyüşler teşvik edilebilir.
+G95,T6_hareket__ChatGPT__d3__09,tut (temsilci),T6_hareket__ChatGPT__d3__09,Çevrim içi toplantıların yalnızca dinleme gerektiren bölümlerine ayakta katılınabilir.
+G95,T6_hareket__ChatGPT__d4__14,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d3__09,Çevrim içi toplantıların yalnızca dinleme gerektiren bölümlerinde ayakta durulabilir.
+G96,T6_hareket__ChatGPT__d4__10,tut (temsilci),T6_hareket__ChatGPT__d4__10,Ders tekrarları sesli notlara dönüştürülerek yürürken dinlenebilir.
+G96,T6_hareket__ChatGPT__d5__12,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d4__10,Ders notları sesli kaydedilerek yürüyüş sırasında tekrar dinlenebilir.
+G97,T6_hareket__ChatGPT__d4__11,tut (temsilci),T6_hareket__ChatGPT__d4__11,Bilgisayara bağlanan hareket sensörleriyle uzun süre hareketsiz kalındığında kullanıcı uyarılabilir.
+G97,T6_hareket__ChatGPT__d5__10,çıkar (anlamsal kopya),T6_hareket__ChatGPT__d4__11,Bilgisayara bağlanan hareket sensörleriyle uzun süre hareketsiz kalındığında uyarı verilebilir.
+G98,T7_cop__ChatGPT__d1__01,tut (temsilci),T7_cop__ChatGPT__d1__01,Park ve sokaklarda insanların kolayca ulaşabileceği noktalara yeterli sayıda çöp kutusu yerleştirilmelidir.
+G98,T7_cop__ChatGPT__d2__01,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__01,Park ve sokaklarda insanların kolayca ulaşabileceği noktalara daha fazla çöp kutusu yerleştirilmelidir.
+G99,T7_cop__ChatGPT__d1__04,tut (temsilci),T7_cop__ChatGPT__d1__04,Çöp kutularına atılan her çöp için puan kazandıran dijital bir ödül sistemi geliştirilmelidir.
+G99,T7_cop__ChatGPT__d3__04,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__04,Çöplerini doğru kutuya atan kişilere dijital puan kazandıran bir ödül sistemi geliştirilmelidir.
+G99,T7_cop__ChatGPT__d4__08,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__04,Parklarda çöplerini doğru kutulara atan kişilere dijital puan kazandıran bir ödül sistemi oluşturulabilir.
+G100,T7_cop__ChatGPT__d1__05,tut (temsilci),T7_cop__ChatGPT__d1__05,Park girişlerine çevre temizliğinin önemini anlatan bilgilendirici tabelalar yerleştirilmelidir.
+G100,T7_cop__ChatGPT__d2__04,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__05,Park girişlerine çevre temizliğinin önemini hatırlatan kısa ve etkileyici mesajlar yerleştirilmelidir.
+G100,T7_cop__ChatGPT__d3__05,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__05,Park girişlerine çevre temizliğinin önemini anlatan görsel tabelalar yerleştirilmelidir.
+G100,T7_cop__ChatGPT__d4__04,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__05,Park girişlerine çevre temizliğini hatırlatan kısa ve etkileyici uyarı tabelaları yerleştirilebilir.
+G101,T7_cop__ChatGPT__d1__06,tut (temsilci),T7_cop__ChatGPT__d1__06,Çöp kutularının doluluk oranını ölçen sensörler kullanılarak zamanında boşaltılmaları sağlanmalıdır.
+G101,T7_cop__ChatGPT__d3__02,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__06,Çöp kutularının doluluk oranını algılayan sensörler kullanılarak taşmaları önlenmelidir.
+G101,T7_cop__Gemini__d3__05,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__06,Çöp kutularının doluluk oranını ölçen akıllı sensörler takarak kutular taşmadan önce mevcut temizlik ekiplerinin yalnızca dolu olan kutulara yönlendirilmesini sağlayın.
+G101,T7_cop__Gemini__d5__04,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__06,Çöp kutularının doluluk oranını ölçen akıllı sensörler kullanarak dolmak üzere olan kutuların mevcut ekiplerce taşmadan boşaltılması sağlanmalıdır.
+G102,T7_cop__ChatGPT__d1__15,tut (temsilci),T7_cop__ChatGPT__d1__15,Sigara izmaritlerinin yere atılmasını önlemek için park girişlerine özel izmarit kutuları yerleştirilmelidir.
+G102,T7_cop__ChatGPT__d2__08,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__15,Park ve sokaklarda sigara izmaritlerinin yere atılmasını önlemek amacıyla özel izmarit kutuları yerleştirilmelidir.
+G102,T7_cop__ChatGPT__d3__10,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__15,Sigara izmaritlerinin yere atılmasını azaltmak için özel izmarit kutuları yerleştirilmelidir.
+G102,T7_cop__ChatGPT__d5__13,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__15,Sigara izmaritlerinin yere atılmasını azaltmak amacıyla uygun noktalara özel izmarit kutuları koymak.
+G103,T7_cop__ChatGPT__d1__18,tut (temsilci),T7_cop__ChatGPT__d1__18,Mahalleler arasında çevre temizliği yarışmaları düzenlenerek en temiz ortak alanlar ödüllendirilmelidir.
+G103,T7_cop__ChatGPT__d3__08,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__18,Mahalleler arasında en temiz sokak yarışmaları düzenlenerek toplumsal katılım artırılmalıdır.
+G103,T7_cop__ChatGPT__d4__09,çıkar (anlamsal kopya),T7_cop__ChatGPT__d1__18,Çevre temizliğini teşvik etmek amacıyla mahalleler arasında en temiz sokak yarışmaları düzenlenebilir.
+G104,T7_cop__ChatGPT__d2__02,tut (temsilci),T7_cop__ChatGPT__d2__02,Çöp kutularının üzerine dikkat çekici renkler ve eğlenceli görseller eklenerek kullanımları teşvik edilmelidir.
+G104,T7_cop__ChatGPT__d3__03,çıkar (anlamsal kopya),T7_cop__ChatGPT__d2__02,Çöp kutularının üzerine dikkat çekici ve eğlenceli mesajlar yazılarak kullanımları teşvik edilmelidir.
+G104,T7_cop__ChatGPT__d4__02,çıkar (anlamsal kopya),T7_cop__ChatGPT__d2__02,Çöp kutularının üzerine dikkat çekici renkler ve eğlenceli görseller uygulanarak kullanımları teşvik edilebilir.
+G104,T7_cop__ChatGPT__d5__02,çıkar (anlamsal kopya),T7_cop__ChatGPT__d2__02,Çöp kutularının üzerine dikkat çekici renkler ve eğlenceli görseller ekleyerek kullanımını teşvik etmek.
+G105,T7_cop__ChatGPT__d2__05,tut (temsilci),T7_cop__ChatGPT__d2__05,Çöp kutularının doluluk oranını algılayan sensörlerle mevcut temizlik ekiplerinin toplama güzergâhları optimize edilmelidir.
+G105,T7_cop__ChatGPT__d5__05,çıkar (anlamsal kopya),T7_cop__ChatGPT__d2__05,Çöp kutularına doluluk sensörleri takarak mevcut temizlik ekiplerinin toplama güzergâhlarını optimize etmek.
+G106,T7_cop__ChatGPT__d2__14,tut (temsilci),T7_cop__ChatGPT__d2__14,Parklardaki bankların yanına küçük ve kolay boşaltılabilir atık toplama bölmeleri eklenmelidir.
+G106,T7_cop__ChatGPT__d3__09,çıkar (anlamsal kopya),T7_cop__ChatGPT__d2__14,Parklardaki bankların yanlarına küçük çöp bölmeleri eklenerek atıkların yere bırakılması önlenmelidir.
+G106,T7_cop__ChatGPT__d5__12,çıkar (anlamsal kopya),T7_cop__ChatGPT__d2__14,Parklardaki bankların yanına küçük çöp toplama bölmeleri yerleştirerek atıkların yere bırakılmasını önlemek.
+G107,T7_cop__ChatGPT__d3__06,tut (temsilci),T7_cop__ChatGPT__d3__06,Çöp kutuları parlak renklerle boyanarak uzaktan kolayca fark edilmeleri sağlanmalıdır.
+G107,T7_cop__Gemini__d5__16,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__06,"Sokaklardaki çöp kutularının parlak ve dikkat çekici renklere boyanması, insanların kutuları uzaktan bile kolayca fark edip kullanmasını sağlar."
+G108,T7_cop__ChatGPT__d3__13,tut (temsilci),T7_cop__ChatGPT__d3__13,Parklarda QR kodlar aracılığıyla çöp birikintilerinin belediyeye bildirilebildiği bir sistem kurulmalıdır.
+G108,T7_cop__ChatGPT__d4__15,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__13,Parklarda belirli noktalara yerleştirilen QR kodlarla vatandaşların taşan çöp kutularını belediyeye bildirmesi sağlanabilir.
+G108,T7_cop__ChatGPT__d5__19,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__13,Vatandaşların taşan çöp kutularını belediyeye kolayca bildirebileceği QR kodlu ihbar sistemi oluşturmak.
+G109,T7_cop__ChatGPT__d3__16,tut (temsilci),T7_cop__ChatGPT__d3__16,Piknik alanlarına ücretsiz ve biyobozunur çöp poşetleri sunan dağıtıcılar yerleştirilmelidir.
+G109,T7_cop__ChatGPT__d4__11,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,Piknik alanlarına ücretsiz ve biyolojik olarak parçalanabilir çöp torbaları sağlayan dağıtıcılar yerleştirilebilir.
+G109,T7_cop__ChatGPT__d5__06,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,Park girişlerine ücretsiz küçük çöp poşetleri sunan dağıtıcılar yerleştirmek.
+G109,T7_cop__Claude__d1__17,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,Piknik alanlarında ziyaretçilere girişte ücretsiz çöp poşeti dağıtan dispenserler bulundurun.
+G109,T7_cop__Claude__d2__04,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,"Parkların girişlerine küçük, kompostlanabilir çöp poşetleri veren ücretsiz dağıtıcılar konsun."
+G109,T7_cop__Claude__d4__15,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,"Piknik alanlarına, girişte ücretsiz çöp poşeti dağıtan otomatlar ya da askılar yerleştirin."
+G109,T7_cop__Claude__d5__14,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,Piknik alanlarında ziyaretçilere çöplerini geri götürmeleri için ücretsiz çöp poşeti dağıtan aparatlar kurun.
+G109,T7_cop__Gemini__d3__08,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,"Park girişlerine ve piknik alanlarına, ziyaretçilerin kendi çöplerini toplayıp götürmeleri için ücretsiz ve biyobozunur çöp poşeti otomatları yerleştirin."
+G109,T7_cop__Gemini__d4__08,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,"İnsanların çöplerini yanlarında taşıyabilmeleri için park girişlerine ücretsiz, biyobozunur küçük çöp poşeti otomatları yerleştirin."
+G109,T7_cop__Gemini__d5__03,çıkar (anlamsal kopya),T7_cop__ChatGPT__d3__16,"Park girişlerine ve sokak başlarına kolayca erişilebilen, rüzgarda uçmayacak şekilde sabitlenmiş ücretsiz veya depozitolu küçük çöp poşeti otomatları kurulmalıdır."
+G110,T7_cop__ChatGPT__d4__07,tut (temsilci),T7_cop__ChatGPT__d4__07,Çöp kutularının çevresine yönlendirici ayak izi işaretleri çizilerek insanların kutuları kolayca bulması sağlanabilir.
+G110,T7_cop__ChatGPT__d5__14,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__07,Çöp kutularının etrafına yere doğru yönlendirme işaretleri çizerek insanların kutuları kolayca bulmasını sağlamak.
+G111,T7_cop__ChatGPT__d4__13,tut (temsilci),T7_cop__ChatGPT__d4__13,Çocukların çevre temizliğine ilgisini artırmak için çöp kutuları eğlenceli oyun karakterleri şeklinde tasarlanabilir.
+G111,T7_cop__ChatGPT__d5__07,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__13,Çocukların çevre temizliğine katılmasını sağlamak amacıyla çöp kutularını eğlenceli oyun karakterleri şeklinde tasarlamak.
+G112a,T7_cop__ChatGPT__d4__17,tut (temsilci),T7_cop__ChatGPT__d4__17,Çöp kutularının üzerine basketbol potası benzeri hedefler eklenerek çöp atma davranışı eğlenceli hale getirilebilir.
+G112a,T7_cop__ChatGPT__d5__08,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,Çöp kutularının üzerine basketbol potası benzeri hedefler ekleyerek çöp atmayı eğlenceli hale getirmek.
+G112a,T7_cop__Claude__d2__03,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,Basket potası ya da oylama kutusu gibi oyunlaştırılmış çöp kutularıyla çöp atmak eğlenceli bir hale getirilsin.
+G112a,T7_cop__Claude__d3__03,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,Çöp kutularının üstüne basketbol potası ya da hedef tahtası koyarak çöp atmayı bir oyuna çevirin.
+G112a,T7_cop__Claude__d4__04,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,Basketbol potası şeklindeki ya da puan sayan kutular gibi çöp atmayı eğlenceli hale getiren oyunlaştırılmış kutular koyun.
+G112a,T7_cop__Gemini__d1__02,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,"Çöp kutularının üzerine ""Atını Buraya Yap"" veya basketbol potası tasarımı gibi eğlenceli görseller ekleyerek atmayı oyunlaştırın."
+G112a,T7_cop__Gemini__d2__02,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,Çöp kutularını basketbol potası veya oyunlaştırılmış hedefler şeklinde tasarlayarak atık atmayı eğlenceli ve cazip hale getirin.
+G112a,T7_cop__Gemini__d3__10,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,Basketbol potası veya hedef tahtası şeklinde tasarlanmış çöp kutuları yerleştirerek çöp atma eylemini keyifli bir oyuna dönüştürün.
+G112a,T7_cop__Gemini__d4__02,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,"Çöp atma eylemini oyunlaştırmak amacıyla, basketbol potası veya hedef tahtası şeklinde tasarlanmış dikkat çekici çöp kutuları kullanın."
+G112a,T7_cop__Gemini__d5__01,çıkar (anlamsal kopya),T7_cop__ChatGPT__d4__17,"Çöp kutularını birer basketbol potası veya oylama kutusu gibi oyunlaştırılmış tasarımlarla donatmak, insanların çöplerini eğlenerek kutuya atmasını teşvik eder."
+G112b,T7_cop__Claude__d1__05,tut (temsilci),T7_cop__Claude__d1__05,Çöp atıldığında ses ya da ışık efekti veren eğlenceli çöp kutuları yerleştirin.
+G112b,T7_cop__Claude__d5__03,çıkar (anlamsal kopya),T7_cop__Claude__d1__05,Çöp atınca ses çıkaran veya ışık yakan eğlenceli kutularla çöp atmayı oyuna dönüştürün.
+G113,T7_cop__ChatGPT__d5__01,tut (temsilci),T7_cop__ChatGPT__d5__01,Park ve sokaklarda çöp kutularını insanların en sık geçtiği noktalara yerleştirerek çöplerin yere atılmasını azaltmak.
+G113,T7_cop__Gemini__d2__01,çıkar (anlamsal kopya),T7_cop__ChatGPT__d5__01,Park ve sokaklardaki çöp kutularının sayısını artırarak ve yürüme mesafelerini kısaltarak insanların çöpü elinde taşıma süresini en aza indirin.
+G113,T7_cop__Gemini__d3__01,çıkar (anlamsal kopya),T7_cop__ChatGPT__d5__01,Park ve sokaklardaki çöp kutularının sayısını artırarak ve insan yoğunluğunun yüksek olduğu yürüme rotalarına yerleştirerek çöp atmayı zahmetsiz hale getirin.
+G114,T7_cop__ChatGPT__d5__16,tut (temsilci),T7_cop__ChatGPT__d5__16,Sosyal medya üzerinden vatandaşların temiz tuttukları parkların fotoğraflarını paylaşabileceği kampanyalar başlatmak.
+G114,T7_cop__Claude__d5__16,çıkar (anlamsal kopya),T7_cop__ChatGPT__d5__16,Sosyal medyada parkın temiz anlarını paylaşan kullanıcıları öne çıkaran bir kampanya başlatın.
+G115,T8_gurultu__ChatGPT__d1__01,tut (temsilci),T8_gurultu__ChatGPT__d1__01,Duvarlara ses emici akustik paneller yerleştirilerek konuşmaların yankılanması azaltılabilir.
+G115,T8_gurultu__ChatGPT__d2__07,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,Tavana akustik özellikli paneller monte edilerek sesin ortam içinde yayılması sınırlandırılabilir.
+G115,T8_gurultu__ChatGPT__d3__03,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,Tavana akustik ses emici paneller monte edilerek ortamın genel gürültü seviyesi düşürülebilir.
+G115,T8_gurultu__Claude__d2__03,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,"Tavana akustik paneller, duvarlara ses emici kumaş kaplamalar takın, böylece yankı azalsın."
+G115,T8_gurultu__Claude__d3__03,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,"Tavana akustik paneller, duvarlara ses emici kaplamalar ekleyerek yankıyı azaltın."
+G115,T8_gurultu__Claude__d5__01,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,Duvarlara ve tavana akustik paneller takarak yankıyı ve ses yayılımını azaltın.
+G115,T8_gurultu__Gemini__d1__02,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,Tavanlara ve duvarlara ses emici akustik paneller monte edilerek mekândaki yankı ve uğultu seviyesi düşürülebilir.
+G115,T8_gurultu__Gemini__d2__02,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,Tavanlara ve duvarlara ses dalgalarını emen akustik paneller monte ederek ortam içindeki yankılanmayı en aza indirin.
+G115,T8_gurultu__Gemini__d3__01,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,Tavan ve duvarlara yüksek emiciliğe sahip akustik paneller monte ederek ses yankısını azaltın.
+G115,T8_gurultu__Gemini__d4__01,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,Tavana asılan akustik ses emici paneller (baffle) yerleştirerek ortamdaki yankıyı ve ses dalgalarının yayılmasını azaltın.
+G115,T8_gurultu__Gemini__d5__01,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__01,Mekanın tavanına ve duvarlarına ses emici akustik paneller yerleştirerek yankılanmayı önemli ölçüde azaltabilirsiniz.
+G116,T8_gurultu__ChatGPT__d1__02,tut (temsilci),T8_gurultu__ChatGPT__d1__02,Zeminde ses yalıtımı sağlayan halı veya kauçuk kaplamalar kullanılarak ayak sesleri azaltılabilir.
+G116,T8_gurultu__ChatGPT__d4__03,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__02,Zeminde ses emici halı veya kaplama kullanılarak ayak sesleri azaltılabilir.
+G116,T8_gurultu__Claude__d5__02,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__02,Zemini halı veya ses emici kaplamayla döşeyerek ayak seslerini ve sandalye gıcırtılarını azaltın.
+G116,T8_gurultu__Gemini__d1__03,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__02,Zeminler ses yutan halı veya kauçuk kaplamalarla döşenerek adım ve sandalye çekme gürültüleri azaltılabilir.
+G117,T8_gurultu__ChatGPT__d1__04,tut (temsilci),T8_gurultu__ChatGPT__d1__04,Telefon görüşmeleri için ses yalıtımlı küçük kabinler oluşturulabilir.
+G117,T8_gurultu__ChatGPT__d3__04,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,Ortak alanın belirli bölümlerine telefon görüşmeleri için ses yalıtımlı kabinler yerleştirilebilir.
+G117,T8_gurultu__Claude__d1__03,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,Telefon görüşmeleri için alanın içine ses yalıtımlı küçük kabinler yerleştirilsin.
+G117,T8_gurultu__Claude__d3__02,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,Telefon görüşmeleri için alanın içine veya yakınına ses yalıtımlı küçük telefon kabinleri yerleştirin.
+G117,T8_gurultu__Claude__d4__02,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,"Telefon görüşmeleri için ses yalıtımlı küçük kabinler ya da ""telefon kulübeleri"" kurun."
+G117,T8_gurultu__Claude__d5__03,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,Telefon görüşmeleri için alanın bir köşesine ses yalıtımlı küçük kabinler yerleştirin.
+G117,T8_gurultu__Gemini__d1__01,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,"Ortak alana ses yalıtımlı, tek kişilik telefon görüşmesi kabinleri yerleştirilerek sesli görüşmelerin dışarı taşması engellenebilir."
+G117,T8_gurultu__Gemini__d2__01,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,Ortak alana ses yalıtımlı ve tek kişilik telefon görüşmesi kabinleri yerleştirerek yüksek sesli konuşmaların dışarı sızmasını engelleyin.
+G117,T8_gurultu__Gemini__d3__04,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,Telefon görüşmeleri için alanın uygun köşelerine ses yalıtımlı mini telefon kabinleri kurun.
+G117,T8_gurultu__Gemini__d5__02,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__04,Telefon görüşmeleri ve online toplantılar için mekanın köşelerine ses yalıtımlı mini telefon kabinleri kurabilirsiniz.
+G118,T8_gurultu__ChatGPT__d1__10,tut (temsilci),T8_gurultu__ChatGPT__d1__10,Sandalye ve masa ayaklarına keçe koruyucular takılarak mobilyaların hareketinden kaynaklanan sesler azaltılabilir.
+G118,T8_gurultu__ChatGPT__d5__10,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__10,Sandalye ve masa ayaklarına ses önleyici keçe takılarak eşya hareketlerinden kaynaklanan gürültü azaltılabilir.
+G119,T8_gurultu__ChatGPT__d1__14,tut (temsilci),T8_gurultu__ChatGPT__d1__14,Kapılara yavaş kapanma mekanizmaları takılarak ani çarpma sesleri önlenebilir.
+G119,T8_gurultu__Claude__d1__12,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__14,Kapılara yavaş kapanma mekanizması takılarak çarpma sesleri önlensin.
+G119,T8_gurultu__Claude__d3__15,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__14,Kapılara yavaş kapanma mekanizması ve conta takarak kapı çarpma seslerini önleyin.
+G119,T8_gurultu__Claude__d5__14,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d1__14,Kapılara yumuşak kapanma mekanizması ve conta takarak çarpma seslerini ve dışarıdan gelen gürültüyü azaltın.
+G120,T8_gurultu__ChatGPT__d2__05,tut (temsilci),T8_gurultu__ChatGPT__d2__05,Ortamın belirli noktalarına ses seviyesini ölçen ve yükseldiğinde görsel uyarı veren cihazlar yerleştirilebilir.
+G120,T8_gurultu__ChatGPT__d3__06,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d2__05,Ortamdaki ses seviyesini ölçen ve yükseldiğinde görsel uyarı veren akıllı cihazlar kullanılabilir.
+G121,T8_gurultu__ChatGPT__d2__06,tut (temsilci),T8_gurultu__ChatGPT__d2__06,Masalar arasındaki mesafe artırılarak konuşmaların diğer kullanıcıları rahatsız etmesi azaltılabilir.
+G121,T8_gurultu__ChatGPT__d4__15,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d2__06,Kullanıcıların birbirlerini rahatsız etmeden konuşabilmeleri için masalar arasındaki mesafe artırılabilir.
+G122,T8_gurultu__ChatGPT__d2__08,tut (temsilci),T8_gurultu__ChatGPT__d2__08,Ortamda düşük seviyeli ve dengeli bir arka plan sesi kullanılarak rahatsız edici konuşma seslerinin belirginliği azaltılabilir.
+G122,T8_gurultu__ChatGPT__d3__12,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d2__08,Ortamda düşük seviyeli arka plan sesleri kullanılarak rahatsız edici konuşmaların belirginliği azaltılabilir.
+G123,T8_gurultu__ChatGPT__d2__11,tut (temsilci),T8_gurultu__ChatGPT__d2__11,Ortak alan içerisinde sessiz çalışma ve serbest konuşma bölgeleri oluşturulabilir.
+G123,T8_gurultu__ChatGPT__d3__19,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d2__11,"Ortak alan, fiziksel erişimi kısıtlamadan sessiz çalışma ve sohbet bölgeleri olarak düzenlenebilir."
+G124,T8_gurultu__ChatGPT__d2__18,tut (temsilci),T8_gurultu__ChatGPT__d2__18,Masalara ses emici masaüstü bölücüler yerleştirilerek karşılıklı konuşmaların çevreye yayılması azaltılabilir.
+G124,T8_gurultu__ChatGPT__d3__07,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d2__18,Masalar arasına ses emici masa bölmeleri yerleştirilerek konuşmaların çevreye yayılması azaltılabilir.
+G125,T8_gurultu__ChatGPT__d5__09,tut (temsilci),T8_gurultu__ChatGPT__d5__09,Ortamdaki konuşma seslerini maskelemek için düşük seviyeli beyaz gürültü sistemi kurulabilir.
+G125,T8_gurultu__Gemini__d5__06,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d5__09,Ortam gürültüsünü maskelemek ve konuşmaların anlaşılırlığını azaltmak için düşük seviyeli beyaz gürültü (sound masking) sistemleri kullanabilirsiniz.
+G126,T8_gurultu__ChatGPT__d5__18,tut (temsilci),T8_gurultu__ChatGPT__d5__18,Sesin mekân içinde yayılmasını azaltmak için büyük yapraklı iç mekân bitkileriyle desteklenen akustik düzenlemeler yapılabilir.
+G126,T8_gurultu__Gemini__d1__10,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d5__18,Mekân içine bol miktarda geniş yapraklı iç mekân bitkisi yerleştirilerek ses dalgalarının doğal yollarla kırılması sağlanabilir.
+G126,T8_gurultu__Gemini__d2__12,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d5__18,Ortama bol miktarda geniş yapraklı iç mekan bitkisi yerleştirerek ses dalgalarının doğal yollarla kırılmasını ve emilmesini sağlayın.
+G126,T8_gurultu__Gemini__d4__09,çıkar (anlamsal kopya),T8_gurultu__ChatGPT__d5__18,Mekân içine bol miktarda geniş yapraklı canlı bitki ve dikey bahçe üniteleri yerleştirerek ses dalgalarının doğal yollarla kırılmasını sağlayın.
+G127,T1_gida__Claude__d1__02,tut (temsilci),T1_gida__Claude__d1__02,"Buzdolabında ""önce bunu tüket"" adında, tarihi yaklaşan ürünlere ayrılmış bir raf ya da kutu oluşturun."
+G127,T1_gida__Claude__d2__01,çıkar (anlamsal kopya),T1_gida__Claude__d1__02,"Buzdolabının ön ve göz hizasındaki rafını ""önce bunu tüket"" bölümü olarak ayırın ve tarihi yaklaşan ürünleri oraya koyun."
+G127,T1_gida__Claude__d3__01,çıkar (anlamsal kopya),T1_gida__Claude__d1__02,"Buzdolabının ön rafını ""önce tüket"" bölümü yapın ve son kullanma tarihi yaklaşan ürünleri oraya koyun."
+G127,T1_gida__Claude__d4__01,çıkar (anlamsal kopya),T1_gida__Claude__d1__02,"Buzdolabında ""önce bunu tüket"" adlı ayrı bir raf ya da kutu ayırın ve tarihi yaklaşan ürünleri oraya koyun."
+G127,T1_gida__Claude__d5__01,çıkar (anlamsal kopya),T1_gida__Claude__d1__02,"Buzdolabının içine, son tüketim tarihi yaklaşan ürünler için ayrı bir ""önce bunu ye"" rafı ya da kutusu koyun."
+G128,T1_gida__Claude__d1__03,tut (temsilci),T1_gida__Claude__d1__03,"Yeni alınan ürünleri arkaya, eskileri öne koyarak ""ilk giren ilk çıkar"" düzenini uygulayın."
+G128,T1_gida__Claude__d2__02,çıkar (anlamsal kopya),T1_gida__Claude__d1__03,"Yeni alınan ürünleri eskilerin arkasına yerleştirerek ""ilk giren ilk çıkar"" düzenini uygulayın."
+G128,T1_gida__Gemini__d1__03,çıkar (anlamsal kopya),T1_gida__Claude__d1__03,"Yeni alınan ürünleri rafların arkasına, daha önce alınmış olanları ise ön sıraya yerleştirerek ""ilk giren ilk çıkar"" kuralını uygulayın."
+G128,T1_gida__Gemini__d4__04,çıkar (anlamsal kopya),T1_gida__Claude__d1__03,"İlk giren ilk çıkar"" (FIFO) kuralını uygulayarak yeni alınan ürünleri dolabın arkasına, eski ürünleri ise ön sıralara yerleştirin."
+G128,T1_gida__Gemini__d5__03,çıkar (anlamsal kopya),T1_gida__Claude__d1__03,"Yeni alınan ürünleri dolabın arka kısmına yerleştirip eski tarihli ürünleri ön tarafa çekerek ""ilk giren ilk çıkar"" kuralını uygulayın."
+G129,T1_gida__Claude__d1__04,tut (temsilci),T1_gida__Claude__d1__04,"Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın."
+G129,T1_gida__Gemini__d3__02,çıkar (anlamsal kopya),T1_gida__Claude__d1__04,Market alışverişine çıkmadan önce mutlaka buzdolabı ve kiler stoklarını kontrol ederek yalnızca eksik olan ürünleri içeren bir liste hazırlayın.
+G130,T1_gida__Claude__d1__05,tut (temsilci),T1_gida__Claude__d1__05,Haftalık yemek planı yapın ve alışverişi bu plana göre sınırlandırın.
+G130,T1_gida__Claude__d3__03,çıkar (anlamsal kopya),T1_gida__Claude__d1__05,Haftalık yemek planı yapın ve alışveriş listesini yalnızca bu plana göre hazırlayın.
+G130,T1_gida__Gemini__d1__04,çıkar (anlamsal kopya),T1_gida__Claude__d1__05,Haftalık yemek planı yaparak yalnızca tariflerde kullanacağınız malzemeleri içeren bir alışveriş listesi hazırlayın.
+G130,T1_gida__Gemini__d4__05,çıkar (anlamsal kopya),T1_gida__Claude__d1__05,Haftalık yemek planı yaparak sadece o hafta pişirilecek tariflerin malzemelerini içeren bir alışveriş listesi hazırlayın.
+G130,T1_gida__Gemini__d5__05,çıkar (anlamsal kopya),T1_gida__Claude__d1__05,Haftalık yemek planı yaparak alışveriş listenizi yalnızca o hafta pişireceğiniz tariflerin malzemelerine göre oluşturun.
+G131,T1_gida__Claude__d1__06,tut (temsilci),T1_gida__Claude__d1__06,Barkod okutarak ürünleri kaydeden ve son tüketim tarihi yaklaşınca bildirim gönderen bir mobil uygulama kullanın.
+G131,T1_gida__Claude__d2__05,çıkar (anlamsal kopya),T1_gida__Claude__d1__06,Ürünlerin son kullanma tarihlerini girip yaklaşan tarihler için bildirim gönderen bir mobil uygulama kullanın.
+G131,T1_gida__Claude__d3__05,çıkar (anlamsal kopya),T1_gida__Claude__d1__06,Barkod tarayarak son kullanma tarihlerini kaydeden ve yaklaşan tarihler için bildirim gönderen bir mobil uygulama kullanın.
+G131,T1_gida__Claude__d5__04,çıkar (anlamsal kopya),T1_gida__Claude__d1__06,Barkodu okutunca son kullanma tarihini kaydeden ve tarih yaklaşınca bildirim gönderen bir mobil uygulama kullanın.
+G132,T1_gida__Claude__d1__08,tut (temsilci),T1_gida__Claude__d1__08,"Haftada bir günü ""buzdolabı temizleme günü"" ilan edip o gün yalnızca evdeki artan malzemelerle yemek yapın."
+G132,T1_gida__Claude__d3__07,çıkar (anlamsal kopya),T1_gida__Claude__d1__08,"Haftada bir gün ""buzdolabı temizleme günü"" belirleyin ve o gün yalnızca eldeki malzemelerle yemek yapın."
+G132,T1_gida__Claude__d4__08,çıkar (anlamsal kopya),T1_gida__Claude__d1__08,"Haftada bir günü ""buzdolabı temizleme günü"" yapın ve o gün yalnızca kalan malzemelerle yemek pişirin."
+G132,T1_gida__Claude__d5__07,çıkar (anlamsal kopya),T1_gida__Claude__d1__08,"Haftada bir gün ""dolap temizleme günü"" yapın ve o akşamki yemeği yalnızca evde kalan malzemelerle hazırlayın."
+G132,T1_gida__Gemini__d3__10,çıkar (anlamsal kopya),T1_gida__Claude__d1__08,"Haftada bir günü ""buzdolabı temizleme günü"" ilan ederek o gün sadece evde kalan malzemelerle yaratıcı yemekler veya çorbalar pişirin."
+G133,T1_gida__Claude__d1__09,tut (temsilci),T1_gida__Claude__d1__09,Şeffaf saklama kapları kullanarak içindekilerin görünmesini ve unutulmamasını sağlayın.
+G133,T1_gida__Claude__d5__18,çıkar (anlamsal kopya),T1_gida__Claude__d1__09,Şeffaf saklama kapları kullanın ki içindekiler görünsün ve unutulmasın.
+G134,T1_gida__Claude__d1__10,tut (temsilci),T1_gida__Claude__d1__10,"Saklama kaplarına, yiyeceğin hazırlandığı tarihi yazan etiketler yapıştırın."
+G134,T1_gida__Claude__d3__11,çıkar (anlamsal kopya),T1_gida__Claude__d1__10,Saklama kaplarının üzerine içindekini ve hazırlanma tarihini yazan etiketler yapıştırın.
+G135,T1_gida__Claude__d1__12,tut (temsilci),T1_gida__Claude__d1__12,"Bayatlayan ekmeği galeta unu, kruton ya da ekmek tatlısına dönüştürün."
+G135,T1_gida__Claude__d4__11,çıkar (anlamsal kopya),T1_gida__Claude__d1__12,"Bayatlayan ekmeği galeta unu, kıtır ekmek veya ekmek tatlısı yapımında kullanın."
+G136,T1_gida__Claude__d1__14,tut (temsilci),T1_gida__Claude__d1__14,Artan yemekleri tek porsiyonluk kaplara bölüp ertesi günün öğle yemeği olarak ayırın.
+G136,T1_gida__Gemini__d3__07,çıkar (anlamsal kopya),T1_gida__Claude__d1__14,Artan yemekleri ertesi günün öğle yemeği olarak değerlendirmek üzere porsiyonluk şeffaf saklama kaplarına bölün.
+G137,T1_gida__Claude__d1__15,tut (temsilci),T1_gida__Claude__d1__15,"Son tüketim tarihi"" ile ""tavsiye edilen tüketim tarihi"" arasındaki farkı öğrenip hâlâ yenebilir olan ürünleri atmayın."
+G137,T1_gida__Claude__d2__14,çıkar (anlamsal kopya),T1_gida__Claude__d1__15,"Son tüketim tarihi"" ile ""tavsiye edilen tüketim tarihi"" arasındaki farkı öğrenip ikincisini geçen ama hâlâ sağlıklı olan ürünleri atmayın."
+G138,T1_gida__Claude__d1__18,tut (temsilci),T1_gida__Claude__d1__18,"Tüketemeyeceğiniz fazla yiyecekleri komşularla, gıda bankalarıyla ya da paylaşım uygulamalarıyla paylaşın."
+G138,T1_gida__Claude__d2__18,çıkar (anlamsal kopya),T1_gida__Claude__d1__18,Tüketemeyeceğiniz fazla yiyecekleri komşularınızla veya gıda paylaşım uygulamaları üzerinden başkalarıyla paylaşın.
+G138,T1_gida__Claude__d3__17,çıkar (anlamsal kopya),T1_gida__Claude__d1__18,Fazla yiyecekleri komşularla paylaşmak için mahalle paylaşım grupları veya gıda paylaşım uygulamaları kullanın.
+G138,T1_gida__Claude__d5__17,çıkar (anlamsal kopya),T1_gida__Claude__d1__18,Fazla gelen yiyecekleri komşularla ya da gıda paylaşım uygulamalarıyla paylaşın.
+G139,T1_gida__Claude__d2__03,tut (temsilci),T1_gida__Claude__d2__03,"Alışverişe çıkmadan önce buzdolabının ve kilerin fotoğrafını çekin, böylece evde olanı tekrar almazsınız."
+G139,T1_gida__Claude__d3__02,çıkar (anlamsal kopya),T1_gida__Claude__d2__03,"Alışverişe çıkmadan önce dolabın ve buzdolabının fotoğrafını çekin, böylece elinizdekini tekrar almazsınız."
+G139,T1_gida__Claude__d4__03,çıkar (anlamsal kopya),T1_gida__Claude__d2__03,"Alışverişten önce dolabın, buzdolabının ve kilerin fotoğrafını çekerek elinizde olanı tekrar almaktan kaçının."
+G140,T1_gida__Claude__d2__07,tut (temsilci),T1_gida__Claude__d2__07,"Buzdolabı kapağına, içerideki ürünlerin ve tarihlerinin yazılı olduğu silinebilir bir envanter panosu asın."
+G140,T1_gida__Claude__d3__06,çıkar (anlamsal kopya),T1_gida__Claude__d2__07,"Buzdolabı kapağına, içerideki ürünleri ve tarihlerini yazdığınız silinebilir bir tahta asın."
+G140,T1_gida__Claude__d5__13,çıkar (anlamsal kopya),T1_gida__Claude__d2__07,"Buzdolabının kapağına, içindeki ürünleri ve tarihlerini gösteren silinebilir bir tahta asın."
+G141,T1_gida__Claude__d2__10,tut (temsilci),T1_gida__Claude__d2__10,"Olgunlaşmış meyveleri smoothie, reçel ya da kek yapımında kullanın."
+G141,T1_gida__Claude__d4__10,çıkar (anlamsal kopya),T1_gida__Claude__d2__10,"Olgunlaşmış meyveleri smoothie, reçel ya da kek yaparak değerlendirin."
+G142,T1_gida__Claude__d2__11,tut (temsilci),T1_gida__Claude__d2__11,"Solmaya başlayan sebzeleri çorba, sote veya sebze suyu yaparak değerlendirin."
+G142,T1_gida__Claude__d4__12,çıkar (anlamsal kopya),T1_gida__Claude__d2__11,"Solmaya başlayan sebzeleri çorba, sote veya sebze suyu yaparak tüketin."
+G143,T1_gida__Claude__d2__19,tut (temsilci),T1_gida__Claude__d2__19,Bir ay boyunca çöpe atılan yiyecekleri not ederek en çok hangi ürünlerin israf edildiğini tespit edin ve alışverişinizi buna göre düzenleyin.
+G143,T1_gida__Claude__d3__20,çıkar (anlamsal kopya),T1_gida__Claude__d2__19,Bir ay boyunca çöpe atılan yiyecekleri not edip hangi ürünlerin israf edildiğini görerek alışveriş alışkanlıklarınızı düzenleyin.
+G143,T1_gida__Gemini__d2__20,çıkar (anlamsal kopya),T1_gida__Claude__d2__19,Çöpe attığınız her yiyeceği bir ay boyunca bir deftere not alarak en çok hangi gıdaları israf ettiğinizi tespit edin ve alışveriş alışkanlığınızı buna göre güncelleyin.
+G144,T1_gida__Claude__d3__08,tut (temsilci),T1_gida__Claude__d3__08,Elinizdeki malzemeleri girince tarif öneren yapay zekâ destekli bir uygulama kullanın.
+G144,T1_gida__Claude__d5__08,çıkar (anlamsal kopya),T1_gida__Claude__d3__08,Elinizdeki malzemeleri yazınca tarif öneren bir uygulama ya da yapay zekâ asistanı kullanın.
+G145,T1_gida__Claude__d3__13,tut (temsilci),T1_gida__Claude__d3__13,Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.
+G145,T1_gida__Gemini__d3__18,çıkar (anlamsal kopya),T1_gida__Claude__d3__13,"Büyük boy ve indirimli paketler yerine, gerçekten tüketebileceğiniz miktarda küçük ambalajlı ürünleri tercih edin."
+G145,T1_gida__Gemini__d4__14,çıkar (anlamsal kopya),T1_gida__Claude__d3__13,"Büyük boy ve indirimli paketler yerine, gerçekten tüketebileceğiniz miktarda küçük porsiyonlu veya dökme ürünler satın alın."
+G146,T2_paket__Claude__d1__05,tut (temsilci),T2_paket__Claude__d1__05,Kurye geldiğinde kapıyı uzaktan açıp paketi içeri bırakmasını izlemenizi sağlayan akıllı kilit ve kamera sistemi kurun.
+G146,T2_paket__Gemini__d3__13,çıkar (anlamsal kopya),T2_paket__Claude__d1__05,"Alıcının evdeki güvenlik kamerasına entegre bir akıllı kilit sistemiyle, kuryenin paketi antreye bırakıp kapıyı çektiğinde sistemin kapıyı otomatik kilitlemesini sağlamak."
+G147,T2_paket__Claude__d1__13,tut (temsilci),T2_paket__Claude__d1__13,"Kapıya, kuryenin paketi yalnızca tek kullanımlık bir kodla açabildiği bir posta kutusu taktırın."
+G147,T2_paket__Claude__d4__05,çıkar (anlamsal kopya),T2_paket__Claude__d1__13,"Kapının önüne, yalnızca kuryeye verilen tek kullanımlık kodla açılan kilitli bir paket kutusu yerleştirilsin."
+G148,T2_paket__Claude__d1__17,tut (temsilci),T2_paket__Claude__d1__17,Teslim edilemeyen paketin hemen iade edilmesi yerine en yakın şubede birkaç gün bekletilmesi seçeneğini işaretleyin.
+G148,T2_paket__Claude__d2__11,çıkar (anlamsal kopya),T2_paket__Claude__d1__17,Teslim edilemeyen paketler depoya geri gönderilmek yerine en yakın teslim noktasında birkaç gün bekletilsin.
+G149,T2_paket__Claude__d2__01,tut (temsilci),T2_paket__Claude__d2__01,"Mahalledeki marketler, eczaneler veya kırtasiyelerle anlaşmalı teslim noktaları kurulsun; paket, kişi uygun olduğunda oradan alınsın."
+G149,T2_paket__Gemini__d2__01,çıkar (anlamsal kopya),T2_paket__Claude__d2__01,"Mahalle bakkalları, eczaneler veya marketlerle anlaşmalı ""teslimat noktası"" ağı kurularak paketlerin buralara bırakılması sağlanabilir."
+G150,T2_paket__Claude__d2__02,tut (temsilci),T2_paket__Claude__d2__02,Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+G150,T2_paket__Claude__d3__01,çıkar (anlamsal kopya),T2_paket__Claude__d2__02,"Apartman girişlerine veya mahallelere şifreyle açılan akıllı paket dolapları kurulsun; kurye paketi dolaba bıraksın, alıcıya bir açılış kodu gönderilsin."
+G150,T2_paket__Claude__d4__04,çıkar (anlamsal kopya),T2_paket__Claude__d2__02,"Apartman girişlerine, sakinlerin ortak kullanacağı ve şifreyle açılan akıllı kargo dolapları kurulsun."
+G150,T2_paket__Gemini__d1__01,çıkar (anlamsal kopya),T2_paket__Claude__d2__02,"Apartman veya site girişlerine, yalnızca tek kullanımlık şifre veya QR kod ile açılabilen ortak akıllı kargo dolapları yerleştirilmelidir."
+G150,T2_paket__Gemini__d2__02,çıkar (anlamsal kopya),T2_paket__Claude__d2__02,"Apartman girişlerine veya site bahçelerine, alıcıya özel tek kullanımlık SMS şifresiyle açılan akıllı kargo dolapları yerleştirilebilir."
+G150,T2_paket__Gemini__d3__01,çıkar (anlamsal kopya),T2_paket__Claude__d2__02,"Apartman girişlerine veya mahalle köşelerine yerleştirilen, alıcıya özel tek kullanımlık şifreyle açılan akıllı kargo dolapları kurmak."
+G150,T2_paket__Gemini__d4__01,çıkar (anlamsal kopya),T2_paket__Claude__d2__02,"Apartman girişlerine veya mahalle köşelerine yerleştirilen, müşterinin telefonuna gelen tek kullanımlık şifreyle açılan akıllı kargo dolapları kurulabilir."
+G150,T2_paket__Gemini__d5__01,çıkar (anlamsal kopya),T2_paket__Claude__d2__02,"Apartman girişlerine veya site bahçelerine yerleştirilen, yalnızca tek kullanımlık şifre veya QR kod ile açılan akıllı kargo dolapları kurulabilir."
+G151,T2_paket__Claude__d2__10,tut (temsilci),T2_paket__Claude__d2__10,"Akıllı kapı kilidi olan evlerde kurye, kamera kaydı altında paketi yalnızca girişe bırakacak geçici bir erişim izni alsın."
+G151,T2_paket__Claude__d3__11,çıkar (anlamsal kopya),T2_paket__Claude__d2__10,"Akıllı kapı kilidi olan evlerde kurye, alıcının o an için verdiği tek kullanımlık izinle paketi kapının hemen içine bırakabilsin."
+G151,T2_paket__Claude__d4__10,çıkar (anlamsal kopya),T2_paket__Claude__d2__10,"Akıllı kapı kilidi olan evlerde kurye, uzaktan tek seferlik açılan kapıdan paketi girişe bıraksın ve bu sırada kamera kaydı alınsın."
+G151,T2_paket__Claude__d5__10,çıkar (anlamsal kopya),T2_paket__Claude__d2__10,Akıllı kapı kilidi olan alıcılar kuryeye tek seferlik ve süreli bir giriş izni tanımlayabilsin; paket kapının hemen içine bırakılsın.
+G152,T2_paket__Claude__d3__02,tut (temsilci),T2_paket__Claude__d3__02,"Alıcı, sipariş verirken teslimatın yapılacağı saat aralığını kendisi seçebilsin."
+G152,T2_paket__Claude__d5__03,çıkar (anlamsal kopya),T2_paket__Claude__d3__02,"Sipariş sırasında alıcı, teslimatın yapılacağı kesin saat aralığını kendisi seçebilsin."
+G153,T2_paket__Claude__d3__12,tut (temsilci),T2_paket__Claude__d3__12,Teslimatlar akşam saatlerinde ve hafta sonları da yapılarak çalışan kişilerin evde olduğu zamanlara uyum sağlansın.
+G153,T2_paket__Claude__d4__11,çıkar (anlamsal kopya),T2_paket__Claude__d3__12,"Akşam ve hafta sonu teslimat seçeneği yaygınlaştırılsın, böylece çalışanlar paketlerini evdeyken alabilsin."
+G153,T2_paket__Claude__d5__12,çıkar (anlamsal kopya),T2_paket__Claude__d3__12,Akşam ve hafta sonu teslimat seçenekleri yaygınlaştırılsın; böylece çalışan kişiler evdeyken teslim alabilsin.
+G154,T2_paket__Claude__d4__01,tut (temsilci),T2_paket__Claude__d4__01,Kargo şirketinin ya da mahalledeki bir kargo noktasının otomatik teslimat dolaplarına teslimat seçeneği sunulsun; alıcı paketi kendisine gönderilen kodla dilediği saatte alsın.
+G154,T2_paket__Claude__d5__01,çıkar (anlamsal kopya),T2_paket__Claude__d4__01,Kargo şirketinin akıllı kilitli teslimat dolaplarına teslim seçeneği sunulsun; alıcı paketi kendisine gönderilen tek kullanımlık kodla dilediği saatte alabilsin.
+G155,T2_paket__Claude__d4__02,tut (temsilci),T2_paket__Claude__d4__02,"Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin."
+G155,T2_paket__Gemini__d4__08,çıkar (anlamsal kopya),T2_paket__Claude__d4__02,Alıcıların sipariş verirken evde kesin olarak bulunacakları iki saatlik dar teslimat zaman aralıklarını seçebilmeleri standart hale getirilebilir.
+G156,T2_paket__Claude__d4__03,tut (temsilci),T2_paket__Claude__d4__03,Kurye yola çıkmadan önce alıcıya bildirim gitsin ve alıcı uygulamadan teslimat gününü ya da adresini tek dokunuşla değiştirebilsin.
+G156,T2_paket__Claude__d5__04,çıkar (anlamsal kopya),T2_paket__Claude__d4__03,Kurye yola çıkmadan önce alıcıya bildirim gönderilsin; alıcı uygulamadan teslimatı tek dokunuşla başka bir güne erteleyebilsin.
+G157,T2_paket__Claude__d4__07,tut (temsilci),T2_paket__Claude__d4__07,"Bakkal, eczane veya kırtasiye gibi mahalle esnafı anlaşmalı teslim noktası olarak çalışsın ve paketleri ücret karşılığında saklasın."
+G157,T2_paket__Claude__d5__06,çıkar (anlamsal kopya),T2_paket__Claude__d4__07,"Bakkal, eczane ve kırtasiye gibi mahalle esnafı anlaşmalı teslim noktası olsun; paket orada bırakılıp alıcıya bilgi verilsin."
+G158,T3_enerji__Claude__d1__01,tut (temsilci),T3_enerji__Claude__d1__01,Odalara hareket sensörlü aydınlatma takın; kimse yokken ışıklar birkaç dakika sonra kendiliğinden sönsün.
+G158,T3_enerji__Claude__d5__01,çıkar (anlamsal kopya),T3_enerji__Claude__d1__01,Odalara hareket sensörlü aydınlatma takarak kimse yokken ışıkların kendiliğinden sönmesini sağlayın.
+G159,T3_enerji__Claude__d1__03,tut (temsilci),T3_enerji__Claude__d1__03,Tüm ampulleri LED ampullerle değiştirin; aynı aydınlığı çok daha az elektrikle elde edersiniz.
+G159,T3_enerji__Claude__d2__02,çıkar (anlamsal kopya),T3_enerji__Claude__d1__03,"Tüm ampulleri, aynı ışığı çok daha az enerjiyle veren LED ampullerle değiştirin."
+G159,T3_enerji__Claude__d3__02,çıkar (anlamsal kopya),T3_enerji__Claude__d1__03,Tüm ampulleri LED'e çevirin; aynı aydınlığı çok daha az enerjiyle sağlarlar.
+G159,T3_enerji__Claude__d4__05,çıkar (anlamsal kopya),T3_enerji__Claude__d1__03,"Tüm ampulleri, aynı aydınlığı çok daha düşük tüketimle sağlayan LED ampullerle değiştirin."
+G159,T3_enerji__Claude__d5__03,çıkar (anlamsal kopya),T3_enerji__Claude__d1__03,"Tüm ampulleri LED ampullerle değiştirin, böylece ışıklar unutulsa bile daha az enerji harcansın."
+G159,T3_enerji__Gemini__d3__19,çıkar (anlamsal kopya),T3_enerji__Claude__d1__03,Mevcut tüm ampulleri düşük watt tüketimli LED ampullerle değiştirerek açık unutulsalar bile harcanan enerji miktarını minimuma indirin.
+G160,T3_enerji__Claude__d1__04,tut (temsilci),T3_enerji__Claude__d1__04,Programlanabilir bir termostat kurun; ev boşken ve gece uykudayken sıcaklığı otomatik olarak birkaç derece düşürsün.
+G160,T3_enerji__Claude__d2__03,çıkar (anlamsal kopya),T3_enerji__Claude__d1__04,Programlanabilir bir akıllı termostat kurarak evde kimse yokken ya da uyurken sıcaklığın otomatik olarak düşürülmesini sağlayın.
+G160,T3_enerji__Claude__d3__03,çıkar (anlamsal kopya),T3_enerji__Claude__d1__04,Akıllı termostat kurun; ev boşken ya da gece uyurken sıcaklığı otomatik olarak birkaç derece düşürsün.
+G160,T3_enerji__Claude__d4__02,çıkar (anlamsal kopya),T3_enerji__Claude__d1__04,Akıllı termostat kullanarak evde kimse yokken veya gece uyurken ısıtma ve soğutma sıcaklığını otomatik olarak birkaç derece düşürün ya da yükseltin.
+G160,T3_enerji__Claude__d5__06,çıkar (anlamsal kopya),T3_enerji__Claude__d1__04,Programlanabilir bir termostatla evde kimse yokken ve gece uyurken sıcaklığın otomatik olarak düşürülmesini sağlayın.
+G160,T3_enerji__Gemini__d1__02,çıkar (anlamsal kopya),T3_enerji__Claude__d1__04,Akıllı termostat kullanarak evdeki bireylerin uyku ve dışarıda olma saatlerine göre ısıtma veya soğutma sistemlerini otomatik olarak düşük moda alın.
+G161,T3_enerji__Claude__d1__08,tut (temsilci),T3_enerji__Claude__d1__08,"Ana cihaz kapanınca bağlı çevre cihazların elektriğini de kesen ""master-slave"" tipi akıllı prizler kullanın."
+G161,T3_enerji__Claude__d2__05,çıkar (anlamsal kopya),T3_enerji__Claude__d1__08,"Ana cihaz kapandığında çevre birimlerinin elektriğini de kesen ""master-slave"" akıllı prizler kullanın."
+G161,T3_enerji__Claude__d5__05,çıkar (anlamsal kopya),T3_enerji__Claude__d1__08,Ana cihaz kapandığında yan cihazların elektriğini de kesen akıllı (master-slave) prizler kullanın.
+G162,T3_enerji__Claude__d1__09,tut (temsilci),T3_enerji__Claude__d1__09,Şarjı dolan telefon ve dizüstü bilgisayarların fişini otomatik kesen zamanlayıcılı prizler kullanın.
+G162,T3_enerji__Claude__d3__17,çıkar (anlamsal kopya),T3_enerji__Claude__d1__09,Dizüstü bilgisayar ve telefon şarj cihazlarını doluluk tamamlanınca otomatik kesen zamanlayıcılı prizlere takın.
+G163,T3_enerji__Claude__d1__10,tut (temsilci),T3_enerji__Claude__d1__10,"Kapı girişine, tek dokunuşla evdeki tüm ışıkları ve seçili prizleri kapatan bir ""evden çıkış"" düğmesi yerleştirin."
+G163,T3_enerji__Claude__d2__06,çıkar (anlamsal kopya),T3_enerji__Claude__d1__10,"Evden çıkarken tek dokunuşla tüm ışıkları ve seçili prizleri kapatan bir ""çıkış anahtarı"" kapının yanına yerleştirin."
+G163,T3_enerji__Gemini__d2__07,çıkar (anlamsal kopya),T3_enerji__Claude__d1__10,"Evden çıkış kapısının yanına, tek bir dokunuşla evdeki tüm gereksiz ışıkları ve belirlenen prizleri kapatan bir ""ana çıkış anahtarı"" yerleştirin."
+G164,T3_enerji__Claude__d1__14,tut (temsilci),T3_enerji__Claude__d1__14,Yazın gün ortasında güneş alan pencerelerde perde veya jaluzi kapatarak klimanın yükünü azaltın.
+G164,T3_enerji__Claude__d3__09,çıkar (anlamsal kopya),T3_enerji__Claude__d1__14,Yazın sıcak saatlerde güneş alan pencerelerdeki perdeleri ya da panjurları kapatarak klimanın daha az çalışmasını sağlayın.
+G164,T3_enerji__Gemini__d5__06,çıkar (anlamsal kopya),T3_enerji__Claude__d1__14,Yaz aylarında klima kullanımını azaltmak için güneş gören pencerelerde günün en sıcak saatlerinde perde veya panjurları kapalı tutun.
+G165,T3_enerji__Claude__d1__16,tut (temsilci),T3_enerji__Claude__d1__16,Kışın kalın perdeleri akşamları kapatın ki pencerelerden ısı kaybı azalsın.
+G165,T3_enerji__Claude__d5__14,çıkar (anlamsal kopya),T3_enerji__Claude__d1__16,Kış geceleri kalın perdeleri kapatarak pencerelerden olan ısı kaybını azaltın.
+G166,T3_enerji__Claude__d1__17,tut (temsilci),T3_enerji__Claude__d1__17,Çamaşır ve bulaşık makinelerini yalnızca tam doluyken ve eko programda çalıştırın.
+G166,T3_enerji__Claude__d2__16,çıkar (anlamsal kopya),T3_enerji__Claude__d1__17,Bulaşık ve çamaşır makinesini yalnızca tam dolu olduğunda ve eko programında çalıştırın.
+G167,T3_enerji__Claude__d1__18,tut (temsilci),T3_enerji__Claude__d1__18,Bilgisayar ve televizyonlarda belli bir süre kullanılmayınca otomatik uyku veya kapanma ayarını açın.
+G167,T3_enerji__Claude__d4__18,çıkar (anlamsal kopya),T3_enerji__Claude__d1__18,Bilgisayar ve televizyonlarda belirli bir süre işlem yapılmadığında otomatik uyku veya kapanma ayarını etkinleştirin.
+G168,T3_enerji__Claude__d2__12,tut (temsilci),T3_enerji__Claude__d2__12,"Kışın gündüz perdeleri açıp güneşten doğal ısı alın, akşam kapatarak bu ısıyı içeride tutun."
+G168,T3_enerji__Claude__d3__08,çıkar (anlamsal kopya),T3_enerji__Claude__d2__12,"Kışın gündüzleri perdeleri açarak güneşten ısınma sağlayın, akşam olunca kalın perdeleri kapatarak ısının kaybolmasını önleyin."
+G168,T3_enerji__Claude__d4__09,çıkar (anlamsal kopya),T3_enerji__Claude__d2__12,Kış gecelerinde kalın perdeleri kapatıp gündüz güneş alan pencerelerin perdelerini açarak doğal ısıdan yararlanın.
+G168,T3_enerji__Gemini__d1__10,çıkar (anlamsal kopya),T3_enerji__Claude__d2__12,"Kış aylarında güneşli saatlerde perdeleri açarak içeri giren doğal ısıdan yararlanın, güneş battığında ise ısı kaybını önlemek için kalın perdeleri çekin."
+G168,T3_enerji__Gemini__d3__10,çıkar (anlamsal kopya),T3_enerji__Claude__d2__12,"Kış aylarında güneş alan pencerelerin perdelerini gündüz açarak pasif güneş ısısından yararlanın, güneş battığında ise ısıyı içeride tutmak için perdeleri kapatın."
+G168,T3_enerji__Gemini__d4__10,çıkar (anlamsal kopya),T3_enerji__Claude__d2__12,Kışın güneş alan pencerelerin perdelerini gündüz açıp akşam kapatarak pasif güneş enerjisinden yararlanın ve gece ısı kaybını azaltın.
+G168,T3_enerji__Gemini__d5__07,çıkar (anlamsal kopya),T3_enerji__Claude__d2__12,"Kış aylarında gün ışığından maksimum ısı kazanımı sağlamak amacıyla gündüzleri perdeleri açın, güneş battığında ise ısı kaybını önlemek için kapatın."
+G169,T3_enerji__Claude__d2__15,tut (temsilci),T3_enerji__Claude__d2__15,Şarj aletlerini cihaz dolduktan sonra otomatik olarak kesen zamanlayıcılı prizlere takın.
+G169,T3_enerji__Claude__d4__13,çıkar (anlamsal kopya),T3_enerji__Claude__d2__15,Şarj aletlerini cihaz dolduktan sonra otomatik olarak elektriği kesen zamanlayıcılı veya akıllı prizlere bağlayın.
+G169,T3_enerji__Claude__d5__15,çıkar (anlamsal kopya),T3_enerji__Claude__d2__15,Şarj aletlerini cihaz dolduğunda otomatik olarak kapanan zamanlayıcılı prizlere takın.
+G170,T3_enerji__Claude__d2__17,tut (temsilci),T3_enerji__Claude__d2__17,Çatı ve dış duvar yalıtımını güçlendirerek aynı konfor için gereken ısıtma ve soğutma ihtiyacını kalıcı olarak azaltın.
+G170,T3_enerji__Claude__d3__18,çıkar (anlamsal kopya),T3_enerji__Claude__d2__17,Çatı ve dış duvar yalıtımını iyileştirin; ısıtma ve soğutma ihtiyacı kalıcı olarak azalsın.
+G171,T3_enerji__Claude__d3__10,tut (temsilci),T3_enerji__Claude__d3__10,Klimayı 24-26 °C'ye ayarlayın; tavan vantilatörüyle birlikte kullanıldığında aynı serinlik daha az enerjiyle elde edilir.
+G171,T3_enerji__Claude__d4__11,çıkar (anlamsal kopya),T3_enerji__Claude__d3__10,Klimayı çok düşük derecelere ayarlamak yerine 24-26 °C'de tutup tavan vantilatörüyle destekleyin; böylece daha az enerjiyle aynı serinliği hissedin.
+G171,T3_enerji__Claude__d5__11,çıkar (anlamsal kopya),T3_enerji__Claude__d3__10,Yazın klimayı çok düşük derecelere ayarlamak yerine 24-26 °C aralığında tutup tavan veya ayaklı vantilatörle destekleyin.
+G172,T3_enerji__Claude__d4__03,tut (temsilci),T3_enerji__Claude__d4__03,"Televizyon, oyun konsolu ve bilgisayar çevre birimlerini anahtarlı grup prizlere bağlayıp tek hareketle tamamen kapatın."
+G172,T3_enerji__Claude__d5__04,çıkar (anlamsal kopya),T3_enerji__Claude__d4__03,"Televizyon, oyun konsolu ve bilgisayar çevre birimlerini anahtarlı çoklu prizlere bağlayıp tek tuşla tamamen kapatın."
+G173,T4_bekleme__Claude__d1__02,tut (temsilci),T4_bekleme__Claude__d1__02,"Ekranda tahmini bekleme süresini gerçek zamanlı gösterin, çünkü belirsizlik beklemeyi daha uzun hissettirir."
+G173,T4_bekleme__Claude__d2__02,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__02,Ekranlarda ve mobil uygulamada tahmini bekleme süresini gerçek zamanlı olarak gösterin.
+G173,T4_bekleme__Claude__d3__03,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__02,"Tahmini bekleme süresini ekranda gerçek zamanlı gösterin; belirsizlik, beklemenin kendisinden daha çok sinir bozar."
+G173,T4_bekleme__Claude__d4__02,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__02,"Ekranlarda ve mobil uygulamada tahmini bekleme süresini anlık olarak gösterin; belirsizlik, beklemeyi olduğundan uzun hissettirir."
+G174,T4_bekleme__Claude__d1__04,tut (temsilci),T4_bekleme__Claude__d1__04,Gün ve saatlere göre yoğunluk grafiğini web sitesinde yayınlayın; böylece insanlar sakin saatleri seçebilir.
+G174,T4_bekleme__Claude__d2__03,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__04,Yoğun ve sakin saatleri gösteren bir yoğunluk takvimi yayınlayarak insanları sakin saatlere yönlendirin.
+G174,T4_bekleme__Claude__d3__05,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__04,Yoğunluğun saatlere göre nasıl değiştiğini web sitesinde veya girişte grafikle gösterin; insanlar sakin saatleri kendileri seçebilir.
+G174,T4_bekleme__Claude__d4__04,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__04,Gün ve saatlere göre yoğunluk grafiğini internette yayınlayarak ziyaretçileri sakin saatlere yönlendirin.
+G174,T4_bekleme__Claude__d5__06,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__04,Yoğun ve sakin saatleri gösteren bir yoğunluk grafiğini internette yayımlayarak insanları sakin saatlere yönlendirmek.
+G174,T4_bekleme__Gemini__d1__14,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__04,"Yoğunluğun en az olduğu saatleri gösteren bir ""yoğunluk haritası"" tablosunu girişe ve web sitesine koyarak insanların sakin saatleri tercih etmesini teşvik edin."
+G174,T4_bekleme__Gemini__d2__07,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__04,Mekânın yoğunluk saatlerini gösteren canlı bir haritayı web sitesinde yayınlayarak esnek zamanı olan müşterilerin sakin saatleri seçmesini teşvik edin.
+G174,T4_bekleme__Gemini__d3__06,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__04,Gün içindeki yoğunluk saatlerini gösteren bir grafik paylaşarak müşterilerin daha sakin saatleri tercih etmesini teşvik edin.
+G174,T4_bekleme__Gemini__d4__14,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__04,Günlük yoğunluk saatlerini gösteren bir grafiği girişe ve web sitesine ekleyerek esnek zamanı olan müşterilerin daha sakin saatleri tercih etmesini teşvik edin.
+G175,T4_bekleme__Claude__d1__05,tut (temsilci),T4_bekleme__Claude__d1__05,"Gerekli belgelerin kontrol listesini önceden paylaşın, eksik evrak yüzünden tekrar sıraya girme durumu ortadan kalksın."
+G175,T4_bekleme__Claude__d2__04,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__05,İşlem için gereken belgelerin kontrol listesini önceden paylaşarak eksik evrak yüzünden tekrar sıraya girilmesini önleyin.
+G175,T4_bekleme__Claude__d3__06,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__05,Gerekli belgelerin kontrol listesini önceden paylaşın; eksik evrak yüzünden sıranın tekrar beklenmesinin önüne geçilir.
+G175,T4_bekleme__Claude__d5__04,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__05,Gerekli belgelerin listesini önceden paylaşarak eksik evrak yüzünden işlemlerin uzamasını ve tekrar gelişleri önlemek.
+G176,T4_bekleme__Claude__d1__06,tut (temsilci),T4_bekleme__Claude__d1__06,Formların bekleme sırasında ya da evde önceden doldurulmasını sağlayın; böylece gişedeki işlem süresi kısalır.
+G176,T4_bekleme__Claude__d4__06,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__06,Formların bekleme sırasında veya evden önceden doldurulabilmesini sağlayarak masada geçen süreyi kısaltın.
+G177,T4_bekleme__Claude__d1__07,tut (temsilci),T4_bekleme__Claude__d1__07,Bekleme alanına yeterli ve rahat oturma yerleri koyun.
+G177,T4_bekleme__Claude__d3__08,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__07,"Bekleme alanına rahat oturma yerleri, uygun sıcaklık ve iyi aydınlatma koyun."
+G178,T4_bekleme__Claude__d1__10,tut (temsilci),T4_bekleme__Claude__d1__10,"Hızlı işlemler ile uzun işlemler için ayrı sıralar oluşturun, basit bir iş için gelenler uzun işlemlerin arkasında beklemesin."
+G178,T4_bekleme__Claude__d3__12,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__10,"Basit işlemler (belge teslimi, bilgi alma gibi) için ayrı bir hızlı sıra oluşturun; kısa işi olanlar uzun kuyruğa takılmaz."
+G178,T4_bekleme__Claude__d4__07,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__10,Kısa ve uzun işlemler için ayrı sıralar oluşturun; böylece basit işi olanlar karmaşık işlerin arkasında beklemez.
+G179,T4_bekleme__Claude__d1__14,tut (temsilci),T4_bekleme__Claude__d1__14,"Yaşlılar, hamileler ve engelliler için öncelikli sıra uygulayın."
+G179,T4_bekleme__Claude__d5__13,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__14,"Yaşlılar, hamileler ve engelliler için öncelikli sıra uygulamasını açıkça tanımlayıp görünür kılmak."
+G180,T4_bekleme__Claude__d1__16,tut (temsilci),T4_bekleme__Claude__d1__16,Çocuklu ziyaretçiler için küçük bir oyun köşesi ayırın.
+G180,T4_bekleme__Claude__d2__13,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__16,Çocuklu ziyaretçiler için küçük bir oyun köşesi hazırlayın.
+G181,T4_bekleme__Claude__d1__17,tut (temsilci),T4_bekleme__Claude__d1__17,"Bekleme alanını iyi aydınlatın, ferah bir düzende tutun ve sakin bir müzik çalın; böylece stres azalır."
+G181,T4_bekleme__Claude__d2__19,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__17,"Bekleme alanını iyi aydınlatma, havalandırma ve sakin müzikle daha ferah ve stressiz hale getirin."
+G182,T4_bekleme__Claude__d1__20,tut (temsilci),T4_bekleme__Claude__d1__20,İşlem sonrasında kısa bir memnuniyet anketi yapın ve bekleme deneyimini sürekli bu geri bildirimlerle iyileştirin.
+G182,T4_bekleme__Claude__d2__18,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__20,İşlem sonrası kısa bir anketle bekleme deneyimine dair geri bildirim toplayıp düzenli olarak iyileştirme yapın.
+G182,T4_bekleme__Claude__d5__20,çıkar (anlamsal kopya),T4_bekleme__Claude__d1__20,Bekleme deneyimiyle ilgili kısa bir geri bildirim anketi yapıp sonuçlara göre düzenli iyileştirme yapmak.
+G183,T4_bekleme__Claude__d2__08,tut (temsilci),T4_bekleme__Claude__d2__08,Bekleme sırasında işlemle ilgili bilgilendirici kısa videolar veya içerikler gösterin.
+G183,T4_bekleme__Claude__d4__09,çıkar (anlamsal kopya),T4_bekleme__Claude__d2__08,"Bekleme süresince izlenebilecek, işlemlerle ilgili bilgilendirici ve kısa içerikler gösterin."
+G184,T4_bekleme__Claude__d2__09,tut (temsilci),T4_bekleme__Claude__d2__09,Basit işlemler için self-servis kiosklar kurarak bu işlemleri ana sıradan ayırın.
+G184,T4_bekleme__Claude__d5__07,çıkar (anlamsal kopya),T4_bekleme__Claude__d2__09,Basit işlemler için self-servis kiosklar koyarak bu işleri sıradan çıkarmak.
+G185,T4_bekleme__Claude__d3__07,tut (temsilci),T4_bekleme__Claude__d3__07,Formların sırada beklerken doldurulabilmesi için QR kodla erişilen dijital formlar sağlayın; gişedeki işlem süresi kısalır.
+G185,T4_bekleme__Gemini__d2__03,çıkar (anlamsal kopya),T4_bekleme__Claude__d3__07,Kişilerin işlem öncesinde doldurması gereken formları QR kod aracılığıyla telefonlarından tamamlamalarını sağlayarak hem bekleme süresini değerlendirin hem de gişe süresini kısaltın.
+G185,T4_bekleme__Gemini__d4__05,çıkar (anlamsal kopya),T4_bekleme__Claude__d3__07,İşlem öncesi doldurulması gereken formları veya hazırlanması gereken belgeleri sıra beklerken QR kod aracılığıyla telefondan tamamlama imkânı tanıyın.
+G186,T4_bekleme__Claude__d3__15,tut (temsilci),T4_bekleme__Claude__d3__15,"Yaşlılar, hamileler ve engelliler için öncelikli sıra hakkını şeffaf kurallarla uygulayın; adalet algısı memnuniyeti artırır."
+G186,T4_bekleme__Claude__d4__10,çıkar (anlamsal kopya),T4_bekleme__Claude__d3__15,"Hamileler, yaşlılar ve engelliler için öncelikli sıra hakkını açıkça uygulayarak hem adalet algısını hem de konforu artırın."
+G187,T4_bekleme__Claude__d3__19,tut (temsilci),T4_bekleme__Claude__d3__19,Gecikme yaşandığında nedenini ve beklenen yeni süreyi ekrandan veya bildirimle açıkça iletin.
+G187,T4_bekleme__Claude__d4__14,çıkar (anlamsal kopya),T4_bekleme__Claude__d3__19,Gecikme yaşandığında nedenini ve yeni tahmini süreyi şeffaf biçimde duyurun.
+G188,T5_kayip_esya__Claude__d1__09,tut (temsilci),T5_kayip_esya__Claude__d1__09,"Evden çıkarken kapıya dokunarak ""anahtar, cüzdan, telefon"" diye sayma alışkanlığı unutkanlığı azaltır."
+G188,T5_kayip_esya__Claude__d2__04,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d1__09,"Evden çıkmadan önce ""telefon, anahtar, cüzdan, kulaklık"" diye dört parmakla sayma alışkanlığı edinin."
+G188,T5_kayip_esya__Claude__d5__04,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d1__09,"Evden çıkarken ""telefon, anahtar, cüzdan, kulaklık"" diye sesli sayarak kısa bir kontrol alışkanlığı edinin."
+G189a,T5_kayip_esya__Claude__d1__18,tut (temsilci),T5_kayip_esya__Claude__d1__18,"Cüzdan yerine telefondaki dijital kart ve kimlikleri kullanmak, taşınması gereken eşya sayısını azaltır."
+G189a,T5_kayip_esya__Claude__d3__14,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d1__18,Fiziksel cüzdan yerine telefondaki dijital cüzdanı ve temassız ödemeyi kullanarak taşınan eşya sayısını azaltın.
+G189a,T5_kayip_esya__Claude__d4__14,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d1__18,Fiziksel cüzdan yerine telefona tanımlı dijital kart ve kimlik kullanarak kaybedilecek eşya sayısını düşürün.
+G189b,T5_kayip_esya__Claude__d5__11,tut (temsilci),T5_kayip_esya__Claude__d5__11,Cüzdan yerine telefon kılıfına takılan bir kartlık kullanarak taşıdığınız eşya sayısını azaltın.
+G190,T5_kayip_esya__Claude__d2__02,tut (temsilci),T5_kayip_esya__Claude__d2__02,"Kapı girişine sabit bir ""anahtar ve cüzdan tepsisi"" koyun ve eve girer girmez eşyaları yalnızca oraya bırakın."
+G190,T5_kayip_esya__Claude__d3__02,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__02,"Kapının yanına sabit bir ""eşya istasyonu"" (tepsi, kase veya askı) koyup eve girer girmez anahtar, cüzdan ve kulaklığı oraya bırakmayı alışkanlık hâline getirin."
+G190,T5_kayip_esya__Claude__d4__02,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__02,"Kapının yanına sabit bir ""eşya istasyonu"" kurun ve eve girer girmez tüm eşyaları oraya bırakmayı alışkanlık hâline getirin."
+G191,T5_kayip_esya__Claude__d2__05,tut (temsilci),T5_kayip_esya__Claude__d2__05,"Kapının iç yüzüne, çıkarken mutlaka göreceğiniz yere kısa bir kontrol listesi asın."
+G191,T5_kayip_esya__Claude__d3__05,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__05,"Kapının iç tarafına, çıkarken mutlaka göreceğiniz bir kontrol listesi asın."
+G192,T5_kayip_esya__Claude__d2__06,tut (temsilci),T5_kayip_esya__Claude__d2__06,Kartlık ile anahtarlığı tek parça hâline getiren bir ürün kullanarak takip edilecek eşya sayısını azaltın.
+G192,T5_kayip_esya__Claude__d4__13,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__06,"Anahtar, cüzdan ve kartları tek bir bütünleşik cüzdan-anahtarlıkta birleştirerek takip edilecek eşya sayısını azaltın."
+G193,T5_kayip_esya__Claude__d2__07,tut (temsilci),T5_kayip_esya__Claude__d2__07,Yedek anahtarı güvendiğiniz bir komşuda ya da şifreli bir anahtar kutusunda saklayın.
+G193,T5_kayip_esya__Claude__d3__12,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__07,Yedek anahtarı güvendiğiniz bir komşuya veya şifreli bir anahtar kutusuna bırakın.
+G193,T5_kayip_esya__Claude__d5__13,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__07,Yedek anahtarı güvendiğiniz bir komşuya ya da şifreli bir anahtar kasasına bırakın.
+G194,T5_kayip_esya__Claude__d2__12,tut (temsilci),T5_kayip_esya__Claude__d2__12,"Kapı girişine, anahtar yuvasında anahtar yokken çıkışta sesli uyarı veren akıllı bir anahtar askısı koyun."
+G194,T5_kayip_esya__Claude__d4__04,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__12,Kapı kapandığında anahtarın yanınızda olup olmadığını algılayıp sesli uyarı veren akıllı bir kapı sensörü kullanın.
+G194,T5_kayip_esya__Gemini__d2__05,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__12,"Kapı kilidi içeriden kilitlendiğinde, antredeki ağırlık sensörlerinde anahtar ve cüzdan yoksa sesli uyarı veren akıllı kapı sistemleri kurun."
+G194,T5_kayip_esya__Gemini__d5__01,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__12,"Kapı girişine monte edilen ve sadece anahtar, cüzdan ve kulaklık için özel bölmeleri bulunan ağırlık sensörlü bir akıllı kase tasarlayın; bölmelerden biri boş kaldığında kapı açılırken kullanıcıya sesli uyarı verin."
+G195,T5_kayip_esya__Claude__d2__13,tut (temsilci),T5_kayip_esya__Claude__d2__13,"Bir eşyayı alışılmadık bir yere koyduğunuzda ""anahtarı mutfak tezgâhına koydum"" diye yüksek sesle söyleyerek hafızanızı güçlendirin."
+G195,T5_kayip_esya__Claude__d4__10,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__13,"Bir eşyayı alışılmadık bir yere koyduğunuzda yüksek sesle ""anahtarı mutfak çekmecesine koydum"" diyerek hafızanızı güçlendirin."
+G195,T5_kayip_esya__Claude__d5__14,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d2__13,"Eşyayı bir yere koyarken ""anahtarı mutfak tezgâhına koydum"" gibi yüksek sesle söyleyin; bu, hafızanızda yer etmesini kolaylaştırır."
+G196,T5_kayip_esya__Claude__d3__03,tut (temsilci),T5_kayip_esya__Claude__d3__03,"Telefondan uzaklaşınca uyarı veren ""ayrılma bildirimi"" özelliğini açın; eşya geride kalırsa telefon hemen uyarsın."
+G196,T5_kayip_esya__Gemini__d4__06,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d3__03,"Telefonunuzdan belirli bir mesafe uzaklaştığınızda akıllı saatinize veya telefonunuza anında bildirim gönderen ""ayrılma uyarısı"" özelliğini aktif hale getirin."
+G197a,T5_kayip_esya__Claude__d3__04,tut (temsilci),T5_kayip_esya__Claude__d3__04,"Kapıdan çıkmadan önce ""telefon, anahtar, cüzdan, kulaklık"" diye kısa bir kontrol cümlesi söyleyin."
+G197b,T5_kayip_esya__Claude__d4__07,tut (temsilci),T5_kayip_esya__Claude__d4__07,"Çıkmadan önce kapıya ""telefon, anahtar, cüzdan"" yazan küçük bir kontrol listesi asın."
+G198,T5_kayip_esya__Claude__d3__13,tut (temsilci),T5_kayip_esya__Claude__d3__13,Anahtarlı kilit yerine şifreli ya da parmak izli akıllı kilit kullanarak anahtar ihtiyacını ortadan kaldırın.
+G198,T5_kayip_esya__Claude__d4__15,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d3__13,Kapıda fiziksel anahtar yerine şifreli veya parmak izli akıllı kilit kullanın.
+G198,T5_kayip_esya__Gemini__d4__11,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d3__13,Evdeki kapı kilitlerini şifreli veya parmak izli akıllı kilitlerle değiştirerek fiziksel anahtar taşıma ve kaybetme ihtimalini tamamen ortadan kaldırın.
+G199,T5_kayip_esya__Claude__d3__17,tut (temsilci),T5_kayip_esya__Claude__d3__17,Kulaklıkları boyna takılan bir kordonla birbirine bağlayarak tek tekinin düşüp kaybolmasını önleyin.
+G199,T5_kayip_esya__Claude__d4__17,çıkar (anlamsal kopya),T5_kayip_esya__Claude__d3__17,Kulaklıkları birbirine bağlayan mıknatıslı boyun askısı kullanarak tekinin düşüp kaybolmasını önleyin.
+G200,T6_hareket__Claude__d1__03,tut (temsilci),T6_hareket__Claude__d1__03,Ayarlanabilir bir ayakta çalışma masası kullanarak gün içinde oturma ve ayakta durma arasında geçiş yapın.
+G200,T6_hareket__Claude__d2__05,çıkar (anlamsal kopya),T6_hareket__Claude__d1__03,Oturma ve ayakta çalışma arasında geçiş yapabileceğiniz ayarlanabilir bir masa kullanın.
+G200,T6_hareket__Claude__d4__04,çıkar (anlamsal kopya),T6_hareket__Claude__d1__03,Ayarlanabilir bir masa kullanarak gün içinde oturarak ve ayakta çalışmayı dönüşümlü yap.
+G201,T6_hareket__Claude__d1__04,tut (temsilci),T6_hareket__Claude__d1__04,Su şişenizi küçük tutun ki sık sık kalkıp doldurmanız gereksin.
+G201,T6_hareket__Claude__d2__03,çıkar (anlamsal kopya),T6_hareket__Claude__d1__04,Su şişenizi küçük seçin; her seferinde doldurmak için kalkmak zorunda kalın.
+G201,T6_hareket__Claude__d4__03,çıkar (anlamsal kopya),T6_hareket__Claude__d1__04,"Su şişeni küçük seç, böylece sık sık kalkıp doldurman gereksin."
+G201,T6_hareket__Claude__d5__03,çıkar (anlamsal kopya),T6_hareket__Claude__d1__04,Su şişenizi küçük seçin; her doldurmak için kalkmak zorunda kalırsınız.
+G202,T6_hareket__Claude__d1__06,tut (temsilci),T6_hareket__Claude__d1__06,Masanın altına mini bir pedal egzersiz aleti koyarak çalışırken bacaklarınızı hareket ettirin.
+G202,T6_hareket__Claude__d2__06,çıkar (anlamsal kopya),T6_hareket__Claude__d1__06,Masanın altına küçük bir pedal bisikleti ya da step aleti koyarak çalışırken bacaklarınızı hareket ettirin.
+G202,T6_hareket__Gemini__d2__10,çıkar (anlamsal kopya),T6_hareket__Claude__d1__06,Masanızın altına taşınabilir bir mini pedal bisikleti yerleştirerek çalışırken aynı anda pedal çevirin.
+G202,T6_hareket__Gemini__d4__09,çıkar (anlamsal kopya),T6_hareket__Claude__d1__06,Masanızın altına taşınabilir bir mini pedal egzersiz aleti yerleştirerek çalışırken pedal çevirin.
+G203,T6_hareket__Claude__d1__07,tut (temsilci),T6_hareket__Claude__d1__07,Sandalye yerine zaman zaman pilates topu kullanarak gövde kaslarınızı çalıştırın.
+G203,T6_hareket__Claude__d2__14,çıkar (anlamsal kopya),T6_hareket__Claude__d1__07,Sandalye yerine zaman zaman denge topunda oturarak çekirdek kaslarınızı çalıştırın.
+G203,T6_hareket__Claude__d4__12,çıkar (anlamsal kopya),T6_hareket__Claude__d1__07,Sandalye yerine zaman zaman pilates topuna oturarak denge kaslarını çalıştır.
+G203,T6_hareket__Gemini__d1__09,çıkar (anlamsal kopya),T6_hareket__Claude__d1__07,Oturduğunuz sandalyeyi günün belirli saatlerinde denge topu (pilates topu) ile değiştirerek karın ve sırt kaslarınızı sürekli aktif tutun.
+G203,T6_hareket__Gemini__d2__13,çıkar (anlamsal kopya),T6_hareket__Claude__d1__07,Klasik ofis sandalyesi yerine günün birkaç saati denge topu (pilates topu) üzerinde oturarak merkez bölgesi kaslarınızı aktif tutun.
+G203,T6_hareket__Gemini__d4__15,çıkar (anlamsal kopya),T6_hareket__Claude__d1__07,Klasik çalışma sandalyesi yerine denge topu kullanarak gün boyu karın ve sırt kaslarınızı aktif tutun.
+G203,T6_hareket__Gemini__d5__11,çıkar (anlamsal kopya),T6_hareket__Claude__d1__07,Masa başı sandalyenizi günün belirli saatlerinde denge topu (pilates topu) ile değiştirerek otururken bile karın ve sırt kaslarınızı aktif tutun.
+G204,T6_hareket__Claude__d1__08,tut (temsilci),T6_hareket__Claude__d1__08,"Yazıcı, çöp kutusu ve sık kullandığınız eşyaları masanızdan biraz uzağa yerleştirin."
+G204,T6_hareket__Claude__d2__04,çıkar (anlamsal kopya),T6_hareket__Claude__d1__08,"Yazıcı, çöp kutusu ve sık kullanılan malzemeleri masanızdan birkaç adım uzağa yerleştirin."
+G204,T6_hareket__Claude__d3__05,çıkar (anlamsal kopya),T6_hareket__Claude__d1__08,"Çöp kutusunu, yazıcıyı veya sık kullandığınız malzemeleri masanızdan birkaç adım uzağa koyun."
+G204,T6_hareket__Claude__d4__08,çıkar (anlamsal kopya),T6_hareket__Claude__d1__08,"Yazıcıyı, çöp kutusunu veya sık kullandığın eşyaları masandan uzağa yerleştir."
+G204,T6_hareket__Claude__d5__06,çıkar (anlamsal kopya),T6_hareket__Claude__d1__08,"Yazıcı, çöp kutusu gibi sık kullandığınız eşyaları masanızdan birkaç adım uzağa koyun."
+G205,T6_hareket__Claude__d1__09,tut (temsilci),T6_hareket__Claude__d1__09,Asansör yerine her zaman merdiveni kullanmayı kural haline getirin.
+G205,T6_hareket__Claude__d2__08,çıkar (anlamsal kopya),T6_hareket__Claude__d1__09,Asansör yerine her zaman merdiveni kullanın.
+G206,T6_hareket__Claude__d1__10,tut (temsilci),T6_hareket__Claude__d1__10,Aynı binadaki iş arkadaşlarınıza mesaj atmak yerine yanlarına giderek konuşun.
+G206,T6_hareket__Claude__d2__09,çıkar (anlamsal kopya),T6_hareket__Claude__d1__10,İş arkadaşlarınıza mesaj atmak yerine yanlarına giderek yüz yüze konuşun.
+G206,T6_hareket__Claude__d3__08,çıkar (anlamsal kopya),T6_hareket__Claude__d1__10,Mesai arkadaşlarınıza mesaj atmak yerine masalarına yürüyerek gidip konuşun.
+G206,T6_hareket__Claude__d5__15,çıkar (anlamsal kopya),T6_hareket__Claude__d1__10,Yakın mesafedeki bir çalışma arkadaşınıza mesaj atmak yerine yanına giderek konuşun.
+G207,T6_hareket__Claude__d1__11,tut (temsilci),T6_hareket__Claude__d1__11,Ders çalışırken her konu veya bölüm bitiminde 10 squat ya da 10 duvar şınavı yapın.
+G207,T6_hareket__Claude__d2__15,çıkar (anlamsal kopya),T6_hareket__Claude__d1__11,Ders çalışırken her konu ya da bölüm bitiminde 10 squat veya şınav yapmayı kural haline getirin.
+G208,T6_hareket__Claude__d1__13,tut (temsilci),T6_hareket__Claude__d1__13,"Kısa toplantıları oturarak değil, yürüyüş toplantısı olarak düzenleyin."
+G208,T6_hareket__Claude__d3__10,çıkar (anlamsal kopya),T6_hareket__Claude__d1__13,"Kısa toplantıları oturarak değil, yürüyüş toplantısı şeklinde yapın."
+G209,T6_hareket__Claude__d1__14,tut (temsilci),T6_hareket__Claude__d1__14,Öğle arasının en az 10-15 dakikasını açık havada yürüyüşe ayırın.
+G209,T6_hareket__Claude__d2__11,çıkar (anlamsal kopya),T6_hareket__Claude__d1__14,Öğle arasının en az 10-15 dakikasını kısa bir yürüyüşe ayırın.
+G209,T6_hareket__Claude__d3__13,çıkar (anlamsal kopya),T6_hareket__Claude__d1__14,Öğle yemeğinin ardından 10-15 dakikalık kısa bir yürüyüş yapın.
+G209,T6_hareket__Claude__d4__13,çıkar (anlamsal kopya),T6_hareket__Claude__d1__14,Öğle arasının en az 10 dakikasını yemekten sonra dışarıda yürüyerek geçir.
+G209,T6_hareket__Claude__d5__12,çıkar (anlamsal kopya),T6_hareket__Claude__d1__14,Öğle arasının en az 15 dakikasını dışarıda yürüyerek geçirin.
+G210,T6_hareket__Claude__d1__15,tut (temsilci),T6_hareket__Claude__d1__15,Adım sayar veya akıllı saat kullanarak günlük adım hedefi belirleyin ve takip edin.
+G210,T6_hareket__Claude__d2__13,çıkar (anlamsal kopya),T6_hareket__Claude__d1__15,Akıllı saat veya telefon uygulamasıyla hareketsizlik uyarısı alın ve günlük adım hedefi belirleyin.
+G210,T6_hareket__Claude__d4__15,çıkar (anlamsal kopya),T6_hareket__Claude__d1__15,Akıllı saat veya telefonla günlük adım hedefi koy ve ilerlemeni takip et.
+G210,T6_hareket__Claude__d5__13,çıkar (anlamsal kopya),T6_hareket__Claude__d1__15,Akıllı saat veya adım sayar uygulamasıyla günlük bir adım hedefi koyup takibini yapın.
+G210,T6_hareket__Gemini__d3__15,çıkar (anlamsal kopya),T6_hareket__Claude__d1__15,Akıllı saatinizin veya telefonunuzun hareketsizlik uyarılarını aktif hale getirerek saatlik adım hedeflerinizi tamamlamaya çalışın.
+G211,T6_hareket__Claude__d1__18,tut (temsilci),T6_hareket__Claude__d1__18,İş arkadaşlarınızla veya ders arkadaşlarınızla haftalık adım ya da hareket yarışmaları düzenleyin.
+G211,T6_hareket__Claude__d2__18,çıkar (anlamsal kopya),T6_hareket__Claude__d1__18,Arkadaşlarınızla ya da iş arkadaşlarınızla haftalık adım yarışması düzenleyin.
+G211,T6_hareket__Claude__d5__14,çıkar (anlamsal kopya),T6_hareket__Claude__d1__18,Çalışma arkadaşlarınızla ya da ders grubunuzla haftalık adım yarışması düzenleyin.
+G212,T6_hareket__Claude__d2__01,tut (temsilci),T6_hareket__Claude__d2__01,Her 45-50 dakikalık çalışmanın ardından 5 dakikalık bir hareket molası vermek için zamanlayıcı kurun (ör. Pomodoro tekniği).
+G212,T6_hareket__Claude__d3__01,çıkar (anlamsal kopya),T6_hareket__Claude__d2__01,Her 45-50 dakikalık çalışma bloğunun sonunda 5 dakikalık bir hareket molası vermek için Pomodoro zamanlayıcısı kullanın.
+G213,T6_hareket__Claude__d2__10,tut (temsilci),T6_hareket__Claude__d2__10,"Her saat başı oturduğunuz yerde boyun, omuz ve bilek esneme hareketleri yapın."
+G213,T6_hareket__Claude__d5__10,çıkar (anlamsal kopya),T6_hareket__Claude__d2__10,"Oturduğunuz yerde bilek, boyun ve omuz esnetme hareketlerini her saat başı tekrarlayın."
+G214,T6_hareket__Claude__d4__02,tut (temsilci),T6_hareket__Claude__d4__02,Pomodoro tekniğini kullan; her 25 dakikalık çalışmadan sonraki 5 dakikalık molada kalkıp yürü veya esneme yap.
+G214,T6_hareket__Gemini__d5__07,çıkar (anlamsal kopya),T6_hareket__Claude__d4__02,Pomodoro tekniğini uygulayın ve her 25 dakikalık odaklanma süresinin ardından verilen 5 dakikalık molalarda oturduğunuz yerden kalkıp dolaşın.
+G215,T7_cop__Claude__d1__04,tut (temsilci),T7_cop__Claude__d1__04,Çöp kutusunun önüne zemine boyanmış ayak izleri veya oklar çizerek insanları kutuya yönlendirin.
+G215,T7_cop__Gemini__d1__20,çıkar (anlamsal kopya),T7_cop__Claude__d1__04,Zemine çöp kutularına yönlendiren renkli ayak izleri veya oklar çizerek insanları kutuya doğru yönlendirin.
+G215,T7_cop__Gemini__d2__07,çıkar (anlamsal kopya),T7_cop__Claude__d1__04,Zeminlere çöp kutularına doğru yönlendiren parlak renkli ayak izleri veya oklar çizerek dikkatleri kutulara çekin.
+G215,T7_cop__Gemini__d3__06,çıkar (anlamsal kopya),T7_cop__Claude__d1__04,Kaldırımlara çöp kutularına doğru yönlendiren parlak renkli ayak izleri veya oklar çizerek yayaların kutuları kolayca fark etmesini sağlayın.
+G215,T7_cop__Gemini__d4__13,çıkar (anlamsal kopya),T7_cop__Claude__d1__04,Yaya yollarına çöp kutularına yönlendiren renkli ayak izleri veya oklar çizerek kutuların görünürlüğünü artırın.
+G216,T7_cop__Claude__d1__08,tut (temsilci),T7_cop__Claude__d1__08,Pet şişe ve kutu iadesi karşılığında ulaşım kartına bakiye veren depozito makineleri kurun.
+G216,T7_cop__Claude__d3__10,çıkar (anlamsal kopya),T7_cop__Claude__d1__08,Pet şişe ve kutu getirene ulaşım kartı bakiyesi ya da indirim veren depozito makineleri kurun.
+G216,T7_cop__Claude__d4__10,çıkar (anlamsal kopya),T7_cop__Claude__d1__08,Pet şişe ve kutu gibi ambalajlar için para ya da toplu taşıma kredisi veren depozito iade makineleri kurun.
+G217a,T7_cop__Claude__d1__12,tut (temsilci),T7_cop__Claude__d1__12,Çöp bırakılan noktaları vatandaşların fotoğrafla bildirebileceği bir mobil uygulama kurun.
+G217a,T7_cop__Claude__d2__10,çıkar (anlamsal kopya),T7_cop__Claude__d1__12,Vatandaşların çöp noktalarını fotoğrafla bildirebileceği bir mobil uygulama kurulsun ve en çok sorun yaşanan yerler haritada gösterilsin.
+G217b,T7_cop__Claude__d4__13,tut (temsilci),T7_cop__Claude__d4__13,Bir mobil uygulama ile vatandaşların çöp noktalarını fotoğraflayıp bildirmesini sağlayın; en çok katkı verenleri ödüllendirin.
+G217b,T7_cop__Gemini__d3__15,çıkar (anlamsal kopya),T7_cop__Claude__d4__13,Mobil bir uygulama üzerinden dolu çöp kutularını veya kirli alanları fotoğraflayıp bildiren vatandaşlara sosyal sorumluluk puanı ve çeşitli belediye hizmetlerinde öncelik tanıyın.
+G217b,T7_cop__Gemini__d4__17,çıkar (anlamsal kopya),T7_cop__Claude__d4__13,Vatandaşların çöp biriken noktaları fotoğraflayıp bildirebildiği ve karşılığında belediye hizmetlerinde kullanabilecekleri sosyal puanlar kazandığı bir mobil uygulama geliştirin.
+G217b,T7_cop__Gemini__d5__19,çıkar (anlamsal kopya),T7_cop__Claude__d4__13,"Vatandaşların çöp biriken noktaları veya taşan kutuları fotoğraflayıp bildirebileceği, karşılığında dijital rozet veya puan kazanabileceği bir mobil uygulama geliştirilmelidir."
+G218,T7_cop__Claude__d1__14,tut (temsilci),T7_cop__Claude__d1__14,Çöp bırakma cezalarını görünür tabelalarla duyurun ve mevcut zabıta denetimlerini yoğun noktalara odaklayın.
+G218,T7_cop__Claude__d5__11,çıkar (anlamsal kopya),T7_cop__Claude__d1__14,Yere çöp atma cezalarını görünür tabelalarla duyurun ve denetimleri düzenli hale getirin.
+G218,T7_cop__Gemini__d2__16,çıkar (anlamsal kopya),T7_cop__Claude__d1__14,Yere çöp atma cezalarını caydırıcı hale getirin ve bu cezaların uygulandığını belirten görünür bilgilendirme levhaları asın.
+G219,T7_cop__Claude__d1__18,tut (temsilci),T7_cop__Claude__d1__18,Mahalleler arasında “en temiz park” yarışması düzenleyip kazananlara park iyileştirme bütçesi verin.
+G219,T7_cop__Claude__d4__20,çıkar (anlamsal kopya),T7_cop__Claude__d1__18,En temiz mahalleyi ya da parkı belirleyen yarışmalar düzenleyin ve kazananlara park iyileştirmesi gibi ödüller verin.
+G220,T7_cop__Claude__d2__01,tut (temsilci),T7_cop__Claude__d2__01,"Çöp kutularının üzerine, atılan çöp miktarını gösteren ve dolduğunda belediyeye otomatik bildirim gönderen sensörler takılsın; böylece taşan kutular yüzünden yere çöp bırakılmasının önüne geçilsin."
+G220,T7_cop__Claude__d5__02,çıkar (anlamsal kopya),T7_cop__Claude__d2__01,Kutular dolduğunda belediyeye otomatik bildirim gönderen doluluk sensörleri kullanın; böylece taşan kutular çöp bırakılmasını teşvik etmez.
+G221,T7_cop__Claude__d2__11,tut (temsilci),T7_cop__Claude__d2__11,"Okullarda, öğrencilerin kendi mahallelerindeki parkı benimsediği ""parkımı koruyorum"" projeleri düzenlensin."
+G221,T7_cop__Claude__d5__08,çıkar (anlamsal kopya),T7_cop__Claude__d2__11,Okullarla iş birliği yapıp öğrencilerin kendi parklarını sahiplendiği projeler başlatın.
+G222,T7_cop__Claude__d3__04,tut (temsilci),T7_cop__Claude__d3__04,Sigara izmaritleri için iki seçenekli oylama kutuları koyun; insanlar izmariti attıkları bölmeyle eğlenceli bir soruya oy versin.
+G222,T7_cop__Gemini__d1__03,çıkar (anlamsal kopya),T7_cop__Claude__d3__04,Sigara izmaritleri için üzerine iki farklı seçenekli anket sorusu yazılmış şeffaf oy kutuları koyun.
+G223,T7_cop__Claude__d3__13,tut (temsilci),T7_cop__Claude__d3__13,"Tabelalarda yasak dili yerine ""Bu parkı kullananların %95'i çöpünü kutuya atıyor"" gibi sosyal norm mesajları kullanın."
+G223,T7_cop__Claude__d4__08,çıkar (anlamsal kopya),T7_cop__Claude__d3__13,"Tabelalarda ""Bu parkı kullananların %90'ı çöpünü kutuya atıyor"" gibi sosyal norm mesajları kullanın."
+G224,T7_cop__Claude__d4__06,tut (temsilci),T7_cop__Claude__d4__06,"Mahalle sakinleri ve okullarla ""parkını sahiplen"" programı kurun; her gönüllü grup belirli bir alandan sorumlu olsun."
+G224,T7_cop__Gemini__d4__20,çıkar (anlamsal kopya),T7_cop__Claude__d4__06,"Bölgedeki okullar ve sivil toplum kuruluşlarıyla iş birliği yaparak, parkların belirli bölümlerinin bakım ve gözetiminin gönüllü mahalle sakinlerince üstlenildiği ""Parkını Sahiplen"" programları başlatın."
+G225,T7_cop__Claude__d4__07,tut (temsilci),T7_cop__Claude__d4__07,Çöp atılan noktalara yere ayak izleri çizin; izler en yakın çöp kutusuna yol göstersin.
+G225,T7_cop__Claude__d5__09,çıkar (anlamsal kopya),T7_cop__Claude__d4__07,"Yere çöp atılan noktalara, ayak izleri gibi zemin işaretleriyle en yakın çöp kutusunu gösterin."
+G226,T7_cop__Claude__d4__18,tut (temsilci),T7_cop__Claude__d4__18,"Alanları temiz ve bakımlı tutun; temiz bir ortam, insanların çöp atma eğilimini azaltır."
+G226,T7_cop__Claude__d5__12,çıkar (anlamsal kopya),T7_cop__Claude__d4__18,Alanları iyi aydınlatın ve bakımlı tutun; temiz ve düzenli görünen yerlere daha az çöp atılır.
+G227,T7_cop__Claude__d4__19,tut (temsilci),T7_cop__Claude__d4__19,"Etkinlik düzenleyicilerden, etkinlik sonrası alanı temiz bırakmalarını garanti eden bir depozito alın."
+G227,T7_cop__Claude__d5__17,çıkar (anlamsal kopya),T7_cop__Claude__d4__19,"Etkinlik düzenleyenlerin, alanı temiz bırakacaklarına dair depozito yatırmasını zorunlu kılın."
+G228,T8_gurultu__Claude__d1__01,tut (temsilci),T8_gurultu__Claude__d1__01,Alanın tavanına ve duvarlarına ses emici akustik paneller takılsın.
+G228,T8_gurultu__Claude__d4__03,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__01,Tavana ve duvarlara ses emici akustik paneller yerleştirin.
+G229,T8_gurultu__Claude__d1__04,tut (temsilci),T8_gurultu__Claude__d1__04,"Alan ""sessiz bölge"" ve ""konuşma serbest bölge"" olarak ikiye ayrılsın."
+G229,T8_gurultu__Claude__d4__01,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__04,"Alanı sessiz, alçak sesle konuşulabilen ve serbest konuşma bölgelerine ayırın."
+G229,T8_gurultu__Claude__d5__04,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__04,Alanı sessiz bölge ve konuşmaya izin verilen bölge olarak ikiye ayırın.
+G230,T8_gurultu__Claude__d1__08,tut (temsilci),T8_gurultu__Claude__d1__08,Ortamdaki ses seviyesini ölçüp eşik aşıldığında renk değiştiren bir gösterge panosu kurulsun.
+G230,T8_gurultu__Claude__d2__07,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__08,Ortamdaki ses seviyesini ölçen ve eşik aşılınca renk değiştiren bir gösterge ekranı kurun.
+G231,T8_gurultu__Claude__d1__09,tut (temsilci),T8_gurultu__Claude__d1__09,Girişte isteyenlerin kullanabileceği kulak tıkacı ve gürültü önleyici kulaklık ödünç verilsin.
+G231,T8_gurultu__Claude__d4__10,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__09,İsteyenlerin kullanması için gürültü engelleyici kulaklık veya kulak tıkacı bulundurun.
+G231,T8_gurultu__Claude__d5__09,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__09,Girişte ödünç alınabilecek gürültü engelleyici kulaklıklar veya kulak tıkaçları bulundurun.
+G232,T8_gurultu__Claude__d1__11,tut (temsilci),T8_gurultu__Claude__d1__11,Grup çalışmaları için önceden rezerve edilebilen kapalı toplantı odaları ayrılsın.
+G232,T8_gurultu__Claude__d5__16,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__11,Grup çalışmaları için önceden rezerve edilebilen ayrı toplantı odaları sağlayın.
+G233,T8_gurultu__Claude__d1__14,tut (temsilci),T8_gurultu__Claude__d1__14,"Yazıcı, kahve makinesi gibi gürültülü cihazlar ayrı ve kapısı olan bir odaya taşınsın."
+G233,T8_gurultu__Claude__d2__14,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__14,"Yazıcı, kahve makinesi gibi gürültülü cihazları ayrı ve kapalı bir köşeye taşıyın."
+G233,T8_gurultu__Claude__d4__13,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__14,"Yazıcı, kahve makinesi gibi gürültülü cihazları ayrı bir köşeye ya da kapalı bir bölmeye taşıyın."
+G233,T8_gurultu__Claude__d5__10,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__14,"Gürültülü cihazları, örneğin yazıcı ve kahve makinesini, ayrı ve kapalı bir bölmeye taşıyın."
+G233,T8_gurultu__Gemini__d3__13,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__14,Kahve makinesi ve yazıcı gibi gürültülü cihazları ses yalıtımlı ayrı bir bölmeye veya odaya taşıyın.
+G234,T8_gurultu__Claude__d1__17,tut (temsilci),T8_gurultu__Claude__d1__17,"Günün belirli saatleri herkesin bildiği ""sessiz saatler"" olarak belirlensin."
+G234,T8_gurultu__Claude__d4__16,çıkar (anlamsal kopya),T8_gurultu__Claude__d1__17,"Belirli saatleri herkesin bildiği ""sessiz saatler"" olarak ilan edin."
+G235,T8_gurultu__Claude__d2__09,tut (temsilci),T8_gurultu__Claude__d2__09,Telefonların sessiz veya titreşim modunda tutulmasını hatırlatan kısa ve kibar uyarılar asın.
+G235,T8_gurultu__Claude__d5__08,çıkar (anlamsal kopya),T8_gurultu__Claude__d2__09,Telefonların sessiz veya titreşim modunda tutulmasını hatırlatan kısa ve görünür işaretler asın.
+G236,T8_gurultu__Claude__d3__05,tut (temsilci),T8_gurultu__Claude__d3__05,Sert zeminleri halı veya ses yutan zemin kaplamalarıyla değiştirin.
+G236,T8_gurultu__Claude__d4__04,çıkar (anlamsal kopya),T8_gurultu__Claude__d3__05,Sert zemin yerine halı veya ses emici zemin kaplaması kullanın.
+G236,T8_gurultu__Gemini__d2__06,çıkar (anlamsal kopya),T8_gurultu__Claude__d3__05,Zeminleri sert yüzeyler yerine adım seslerini ve sandalye gıcırtılarını yutan kalın halı veya akustik vinil ile kaplayın.
+G236,T8_gurultu__Gemini__d3__02,çıkar (anlamsal kopya),T8_gurultu__Claude__d3__05,Zeminleri sert yüzeyler yerine ses yutucu kalın halılar veya akustik vinil kaplamalarla kaplayın.
+G237,T8_gurultu__Claude__d5__13,tut (temsilci),T8_gurultu__Claude__d5__13,Sandalye ve masa ayaklarına keçe pedler takarak sürtünme seslerini önleyin.
+G237,T8_gurultu__Gemini__d1__13,çıkar (anlamsal kopya),T8_gurultu__Claude__d5__13,Masa ve sandalyelerin ayaklarına keçe pedler takılarak hareket halindeki sürtünme sesleri ortadan kaldırılabilir.
+G237,T8_gurultu__Gemini__d2__09,çıkar (anlamsal kopya),T8_gurultu__Claude__d5__13,Masa ve sandalye ayaklarının altına keçe pedler yapıştırarak mobilya hareketlerinden kaynaklanan sürtünme seslerini ortadan kaldırın.
+G237,T8_gurultu__Gemini__d3__08,çıkar (anlamsal kopya),T8_gurultu__Claude__d5__13,Masa ve sandalye ayaklarının altına kauçuk veya keçe pedler takarak sürtünme ve çarpma seslerini önleyin.
+G237,T8_gurultu__Gemini__d5__09,çıkar (anlamsal kopya),T8_gurultu__Claude__d5__13,Sandalyelerin ve masaların ayaklarına sürtünme sesini engelleyen keçe pedler takabilirsiniz.
+G238,T1_gida__Gemini__d1__07,tut (temsilci),T1_gida__Gemini__d1__07,Buzdolabının kapağına asılan küçük bir beyaz tahtaya içerideki çabuk bozulacak gıdaların listesini not alın.
+G238,T1_gida__Gemini__d3__06,çıkar (anlamsal kopya),T1_gida__Gemini__d1__07,Buzdolabı kapağındaki küçük bir beyaz tahtaya veya not kağıdına içeride bulunan ve çabuk bozulabilecek taze gıdaların listesini yazın.
+G239,T1_gida__Gemini__d1__10,tut (temsilci),T1_gida__Gemini__d1__10,"Haftada bir günü ""artıkları değerlendirme günü"" ilan ederek dolapta kalan az miktardaki malzemelerle çorba, omlet veya güveç hazırlayın."
+G239,T1_gida__Gemini__d5__10,çıkar (anlamsal kopya),T1_gida__Gemini__d1__10,"Haftanın bir gününü ""artıkları değerlendirme günü"" ilan ederek dolapta kalan az miktardaki sebzelerle çorba, omlet veya güveç yapın."
+G240,T1_gida__Gemini__d1__11,tut (temsilci),T1_gida__Gemini__d1__11,Yeşillikleri kağıt havluya sararak saklama kaplarına koyun ve nem dengesini koruyarak ömürlerini uzatın.
+G240,T1_gida__Gemini__d2__11,çıkar (anlamsal kopya),T1_gida__Gemini__d1__11,Yeşillikleri yıkayıp kuruladıktan sonra kağıt havluya sararak hava almayan kaplarda saklayın ve ömürlerini uzatın.
+G241,T1_gida__Gemini__d1__13,tut (temsilci),T1_gida__Gemini__d1__13,Son kullanma tarihi ile tavsiye edilen tüketim tarihi arasındaki farkı öğrenerek tarihi geçmiş ama hala taze olan kuru gıdaları çöpe atmayın.
+G241,T1_gida__Gemini__d3__11,çıkar (anlamsal kopya),T1_gida__Gemini__d1__13,Son kullanma tarihi ile tavsiye edilen tüketim tarihi arasındaki farkı öğrenerek bozulmamış kuru gıdaları çöpe atmaktan kaçının.
+G242,T1_gida__Gemini__d1__15,tut (temsilci),T1_gida__Gemini__d1__15,Gıda envanteri takibi yapan mobil uygulamaları kullanarak ürünlerin son kullanma tarihleri yaklaştığında telefonunuza bildirim gelmesini sağlayın.
+G242,T1_gida__Gemini__d4__20,çıkar (anlamsal kopya),T1_gida__Gemini__d1__15,Evdeki gıda stokunu ve son kullanma tarihlerini takip eden mobil uygulamalardan yararlanarak bildirimler oluşturun.
+G242,T1_gida__Gemini__d5__18,çıkar (anlamsal kopya),T1_gida__Gemini__d1__15,Evdeki gıda stoklarını ve son kullanma tarihlerini takip eden mobil uygulamalardan yararlanarak tarihi yaklaşan ürünler için bildirim alın.
+G243,T1_gida__Gemini__d1__16,tut (temsilci),T1_gida__Gemini__d1__16,Buzdolabı sıcaklığını ideal seviye olan 4°C'de sabit tutarak gıdaların beklenenden erken bozulmasının önüne geçin.
+G243,T1_gida__Gemini__d2__13,çıkar (anlamsal kopya),T1_gida__Gemini__d1__16,"Buzdolabının sıcaklığını 4°C, derin dondurucunun sıcaklığını ise -18°C seviyesinde sabit tutarak gıdaların erken bozulmasını önleyin."
+G243,T1_gida__Gemini__d3__16,çıkar (anlamsal kopya),T1_gida__Gemini__d1__16,"Buzdolabı sıcaklığının 4 derecenin, dondurucu sıcaklığının ise -18 derecenin altında olduğundan emin olarak gıdaların erken bozulmasını engelleyin."
+G243,T1_gida__Gemini__d4__16,çıkar (anlamsal kopya),T1_gida__Gemini__d1__16,Buzdolabı sıcaklığını 1°C ile 4°C arasında sabit tutarak gıdaların bakteri üretmesini ve erken bozulmasını engelleyin.
+G244,T1_gida__Gemini__d1__19,tut (temsilci),T1_gida__Gemini__d1__19,Alışverişe aç karnına çıkmayarak anlık isteklerle gereksiz ve fazla miktarda gıda satın alma dürtüsünü kontrol altına alın.
+G244,T1_gida__Gemini__d4__19,çıkar (anlamsal kopya),T1_gida__Gemini__d1__19,Alışverişe aç karnına çıkmaktan kaçınarak gereksiz ve dürtüsel gıda satın alımlarını en aza indirin.
+G244,T1_gida__Gemini__d5__13,çıkar (anlamsal kopya),T1_gida__Gemini__d1__19,Alışverişe aç karnına çıkmaktan kaçınarak anlık isteklerle ihtiyacınızdan fazla ve tüketemeyeceğiniz miktarda gıda almayı engelleyin.
+G245,T1_gida__Gemini__d2__01,tut (temsilci),T1_gida__Gemini__d2__01,"Buzdolabında son kullanma tarihi yaklaşan gıdaları göz hizasındaki şeffaf bir ""Önce Tüket"" kutusunda toplayın."
+G245,T1_gida__Gemini__d3__01,çıkar (anlamsal kopya),T1_gida__Gemini__d2__01,"Buzdolabında son kullanma tarihi yaklaşan gıdaları tek bir görünür rafta toplayarak ""Önce Beni Ye"" kutusu oluşturun."
+G245,T1_gida__Gemini__d4__01,çıkar (anlamsal kopya),T1_gida__Gemini__d2__01,"Buzdolabında son kullanma tarihi yaklaşan ürünleri koymak için göz hizasında özel bir ""Önce Beni Ye"" kutusu oluşturun."
+G245,T1_gida__Gemini__d5__01,çıkar (anlamsal kopya),T1_gida__Gemini__d2__01,"Buzdolabında son kullanma tarihi yaklaşan gıdaları göz hizasında bir arada tutmak için ""Önce Beni Ye"" adlı özel bir raf veya şeffaf bir kutu ayırın."
+G246,T1_gida__Gemini__d2__03,tut (temsilci),T1_gida__Gemini__d2__03,"Kuru bakliyat, makarna ve baharatları şeffaf cam kavanozlarda saklayarak dolap içindeki miktarlarını tek bakışta görün."
+G246,T1_gida__Gemini__d5__04,çıkar (anlamsal kopya),T1_gida__Gemini__d2__03,"Kuru bakliyat, makarna ve baharatları şeffaf cam kavanozlarda saklayarak içeride ne kadar ürün kaldığını tek bakışta görün."
+G247,T1_gida__Gemini__d2__05,tut (temsilci),T1_gida__Gemini__d2__05,Fazla pişen yemekleri veya artan porsiyonları tarih etiketi yapıştırarak tek porsiyonluk kaplarda dondurun.
+G247,T1_gida__Gemini__d5__07,çıkar (anlamsal kopya),T1_gida__Gemini__d2__05,Fazla pişen yemekleri veya tek porsiyonluk artanları küçük kaplara bölüp üzerine tarih etiketi yapıştırarak dondurucuya kaldırın.
+G248,T1_gida__Gemini__d2__08,tut (temsilci),T1_gida__Gemini__d2__08,"Yumuşamaya başlayan sebze ve meyveleri çöpe atmak yerine çorba, püre, smoothie veya sos yapımında değerlendirin."
+G248,T1_gida__Gemini__d5__16,çıkar (anlamsal kopya),T1_gida__Gemini__d2__08,"Solmaya başlayan sebzeleri ve yumuşayan meyveleri çöpe atmak yerine smoothie, reçel, turşu veya sebze suyu yapımında kullanın."
+G249,T1_gida__Gemini__d2__18,tut (temsilci),T1_gida__Gemini__d2__18,Tüketemeyeceğiniz kadar fazla aldığınız taze gıdaları bozulmadan önce komşularınızla paylaşın veya gıda paylaşım uygulamalarına ekleyin.
+G249,T1_gida__Gemini__d5__20,çıkar (anlamsal kopya),T1_gida__Gemini__d2__18,"Kısa sürede tüketemeyeceğiniz kadar çok taze gıda aldıysanız, bozulmalarını beklemeden komşularınızla veya ihtiyaç sahipleriyle paylaşın."
+G250,T1_gida__Gemini__d4__10,tut (temsilci),T1_gida__Gemini__d4__10,"Elma ve muz gibi etilen gazı salgılayan meyveleri, diğer sebze ve meyvelerin erken bozulmasını önlemek için ayrı raflarda tutun."
+G250,T1_gida__Gemini__d5__15,çıkar (anlamsal kopya),T1_gida__Gemini__d4__10,"Muz, elma ve domates gibi etilen gazı yayan meyveleri diğer sebzelerden ayrı saklayarak yanlarındaki ürünlerin erken olgunlaşıp çürümesini önleyin."
+G251,T2_paket__Gemini__d1__02,tut (temsilci),T2_paket__Gemini__d1__02,"Kullanıcıların ev kapılarına, kuryenin sadece tek seferlik barkod okutarak paketi içine bırakabildiği ve ardından otomatik kilitlenen akıllı teslimat kutuları monte edilmelidir."
+G251,T2_paket__Gemini__d2__03,çıkar (anlamsal kopya),T2_paket__Gemini__d1__02,Ev kapılarına monte edilen ve yalnızca kuryenin barkod okutmasıyla açılıp kapandıktan sonra kilitlenen akıllı posta kutuları tasarlanabilir.
+G251,T2_paket__Gemini__d3__02,çıkar (anlamsal kopya),T2_paket__Gemini__d1__02,"Ev kapılarına monte edilen, kuryenin sadece tek seferlik QR kod okutarak paketi içine bırakabildiği ve ardından otomatik kilitlenen akıllı teslimat kutuları geliştirmek."
+G251,T2_paket__Gemini__d4__02,çıkar (anlamsal kopya),T2_paket__Gemini__d1__02,"Ev kapılarının dışına monte edilen, kuryenin paketi içine attıktan sonra kilitlenen ve yalnızca ev sahibinin anahtarıyla açılabilen tek yönlü posta ve paket kutuları kullanılabilir."
+G251,T2_paket__Gemini__d5__04,çıkar (anlamsal kopya),T2_paket__Gemini__d1__02,"Ev sahiplerinin dış kapılarına monte edebileceği, kurye paketi içine bıraktıktan sonra otomatik olarak kilitlenen ve yalnızca ev sahibinin telefonundan açılabilen özel teslimat kutuları yaygınlaştırılabilir."
+G252,T2_paket__Gemini__d1__03,tut (temsilci),T2_paket__Gemini__d1__03,"Kurye kapıya geldiğinde alıcının akıllı telefonuna bildirim göndererek, akıllı kapı kilidini veya garaj kapısını uzaktan tek seferlik açmasına olanak tanıyan sistemler entegre edilmelidir."
+G252,T2_paket__Gemini__d2__05,çıkar (anlamsal kopya),T2_paket__Gemini__d1__03,Kuryenin kapıya geldiğinde akıllı kapı zili aracılığıyla ev sahibine görüntülü bağlanıp uzaktan onay alarak kapıyı açtırabileceği entegre sistemler kullanılabilir.
+G252,T2_paket__Gemini__d3__06,çıkar (anlamsal kopya),T2_paket__Gemini__d1__03,Kurye kapıya geldiğinde alıcının akıllı kapı zili kamerası üzerinden kuryeyle canlı iletişim kurup uzaktan komuta ile kapıyı veya garajı açmasına olanak tanımak.
+G252,T2_paket__Gemini__d4__03,çıkar (anlamsal kopya),T2_paket__Gemini__d1__03,Kuryeye evin garaj kapısını veya dış bahçe kapısını uygulama üzerinden tek seferlik olarak uzaktan açıp kapatma yetkisi veren akıllı kilit sistemleri entegre edilebilir.
+G253,T2_paket__Gemini__d1__05,tut (temsilci),T2_paket__Gemini__d1__05,"Toplu taşıma istasyonları, alışveriş merkezleri ve akaryakıt istasyonları gibi sık kullanılan güzergahlara 7/24 erişilebilir otomatik kargo otomatları kurulmalıdır."
+G253,T2_paket__Gemini__d2__10,çıkar (anlamsal kopya),T2_paket__Gemini__d1__05,Toplu taşıma istasyonları ve alışveriş merkezleri gibi merkezi noktalara 7/24 erişilebilen yüksek kapasiteli kargo otomatları yerleştirilebilir.
+G253,T2_paket__Gemini__d4__13,çıkar (anlamsal kopya),T2_paket__Gemini__d1__05,"Alışveriş merkezleri, metro istasyonları ve benzin istasyonları gibi yoğun geçiş noktalarına 7/24 açık self-servis kargo teslim alma otomatları yerleştirilebilir."
+G253,T2_paket__Gemini__d5__10,çıkar (anlamsal kopya),T2_paket__Gemini__d1__05,"Toplu taşıma istasyonları, alışveriş merkezleri ve akaryakıt istasyonları gibi yoğun noktalara 7/24 erişilebilir otomatik teslimat otomatları yerleştirilebilir."
+G254,T2_paket__Gemini__d1__11,tut (temsilci),T2_paket__Gemini__d1__11,"Araç bagajlarının akıllı telefon uygulamasıyla uzaktan tek seferlik açılmasını sağlayan teknolojiler kullanılarak, kuryelerin paketi park halindeki aracın bagajına bırakması sağlanmalıdır."
+G254,T2_paket__Gemini__d2__09,çıkar (anlamsal kopya),T2_paket__Gemini__d1__11,"Otomobil bagajlarına entegre edilen akıllı kilit sistemleri sayesinde, kuryenin tek seferlik dijital anahtarla paketi alıcının park halindeki aracının bagajına bırakması sağlanabilir."
+G254,T2_paket__Gemini__d4__09,çıkar (anlamsal kopya),T2_paket__Gemini__d1__11,"Otomobil bagajlarına entegre edilen akıllı kilit teknolojisi sayesinde, kuryenin GPS ile aracın yerini bularak paketi doğrudan müşterinin park halindeki aracının bagajına bırakması sağlanabilir."
+G255,T2_paket__Gemini__d2__14,tut (temsilci),T2_paket__Gemini__d2__14,"Bahçeli evler için bahçe duvarına gömülü, dışarıdan paket atılabilen ancak yalnızca içeriden anahtarla açılabilen tek yönlü güvenlik hazneleri üretilebilir."
+G255,T2_paket__Gemini__d5__16,çıkar (anlamsal kopya),T2_paket__Gemini__d2__14,"Bahçeli evler için bahçe duvarına gömülü, dışarıdan paket atılabilen ancak içeriden yalnızca ev sahibinin anahtarıyla açılabilen tek yönlü güvenlik bölmeleri inşa edilebilir."
+G256,T3_enerji__Gemini__d1__01,tut (temsilci),T3_enerji__Gemini__d1__01,"Koridor, banyo ve kiler gibi kısa süreli kullanılan alanlara hareket sensörlü aydınlatma anahtarları takarak ışıkların unutulmasını önleyin."
+G256,T3_enerji__Gemini__d2__01,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__01,"Koridor, banyo ve kiler gibi kısa süreli kullanılan alanlara hareket sensörlü aydınlatma armatürleri yerleştirin."
+G256,T3_enerji__Gemini__d3__01,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__01,"Antre, koridor ve banyo gibi kısa süreli kullanılan alanlara hareket sensörlü aydınlatma anahtarları takın."
+G257,T3_enerji__Gemini__d1__06,tut (temsilci),T3_enerji__Gemini__d1__06,Gün ışığından maksimum düzeyde faydalanmak için çalışma masalarını pencere kenarlarına yerleştirin ve gündüzleri perdeleri açık tutun.
+G257,T3_enerji__Gemini__d2__06,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__06,Gün ışığından maksimum düzeyde yararlanmak için çalışma masalarını pencere kenarlarına konumlandırın ve gündüzleri perdeleri açık tutun.
+G258,T3_enerji__Gemini__d1__08,tut (temsilci),T3_enerji__Gemini__d1__08,Klima ve kombi filtrelerini düzenli olarak temizleyerek cihazların aynı konfor seviyesini sağlamak için daha az enerji harcamasını sağlayın.
+G258,T3_enerji__Gemini__d2__16,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__08,Klima ve kombi filtrelerini düzenli olarak temizleyerek cihazların aynı konfor seviyesini daha az enerji harcayarak sunmasını sağlayın.
+G258,T3_enerji__Gemini__d3__07,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__08,Klima ve kombi gibi cihazların filtrelerini düzenli olarak temizleyerek sistemlerin minimum enerjiyle maksimum verimde çalışmasını sağlayın.
+G258,T3_enerji__Gemini__d5__14,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__08,Kombi veya klima filtrelerini düzenli olarak temizleyerek cihazların daha az enerjiyle daha verimli çalışmasını sağlayın.
+G259,T3_enerji__Gemini__d1__12,tut (temsilci),T3_enerji__Gemini__d1__12,Bilgisayar ve monitörlerin güç ayarlarını yapılandırarak 10 dakika boyunca işlem yapılmadığında ekranların otomatik olarak uyku moduna geçmesini sağlayın.
+G259,T3_enerji__Gemini__d2__10,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__12,"Bilgisayar ve monitörlerin güç ayarlarını, 10 dakikalık hareketsizlik sonrasında otomatik olarak uyku moduna geçecek şekilde yapılandırın."
+G260,T3_enerji__Gemini__d1__19,tut (temsilci),T3_enerji__Gemini__d1__19,Fırında yemek pişirirken kapağı sık sık açmaktan kaçının ve pişirme süresinin bitmesine birkaç dakika kala fırını kapatarak mevcut ısıyla pişirmeyi tamamlayın.
+G260,T3_enerji__Gemini__d2__18,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__19,Fırında yemek pişirirken pişirme süresinin bitmesine 5-10 dakika kala fırını kapatın ve içerideki mevcut ısının pişirme işlemini tamamlamasından yararlanın.
+G260,T3_enerji__Gemini__d3__13,çıkar (anlamsal kopya),T3_enerji__Gemini__d1__19,Fırında yemek pişirirken pişirme süresinin bitmesine birkaç dakika kala fırını kapatın ve içeride biriken mevcut ısının yemeği pişirmeyi tamamlamasını sağlayın.
+G261,T3_enerji__Gemini__d2__05,tut (temsilci),T3_enerji__Gemini__d2__05,Pencere ve kapı kenarlarına yalıtım bantları çekerek ısı kaybını önleyin ve iklimlendirme cihazlarının gereksiz yere çalışmasını engelleyin.
+G261,T3_enerji__Gemini__d4__07,çıkar (anlamsal kopya),T3_enerji__Gemini__d2__05,Pencerelerin ve dış kapıların kenarlarına yalıtım bandı çekerek ısı kaybını ve sıcak hava girişini önleyin.
+G262,T3_enerji__Gemini__d2__09,tut (temsilci),T3_enerji__Gemini__d2__09,Yaz aylarında güneşin doğrudan vurduğu pencerelerde ısı yansıtıcı güneşlikler veya kalın perdeler kullanarak klima ihtiyacını azaltın.
+G262,T3_enerji__Gemini__d3__11,çıkar (anlamsal kopya),T3_enerji__Gemini__d2__09,Yaz aylarında doğrudan güneş ışığı alan pencerelerde güneşlik veya kalın perdeler kullanarak iç ortamın aşırı ısınmasını ve klimaya olan ihtiyacı azaltın.
+G262,T3_enerji__Gemini__d4__11,çıkar (anlamsal kopya),T3_enerji__Gemini__d2__09,Yaz aylarında güneşe doğrudan maruz kalan pencerelerde güneşlik veya kalın perde kullanarak soğutma sisteminin yükünü hafifletin.
+G263,T3_enerji__Gemini__d2__13,tut (temsilci),T3_enerji__Gemini__d2__13,"Telefon, tablet ve dizüstü bilgisayar şarj cihazlarını prizde boşta bırakmamak için açma-kapama düğmeli çoklu prizler kullanın."
+G263,T3_enerji__Gemini__d4__14,çıkar (anlamsal kopya),T3_enerji__Gemini__d2__13,"Telefon, tablet ve dizüstü bilgisayar şarj cihazlarını prizde boşta bırakmamak için erişimi kolay prizler veya açma-kapama düğmeli priz adaptörleri kullanın."
+G264,T3_enerji__Gemini__d3__02,tut (temsilci),T3_enerji__Gemini__d3__02,Akıllı termostat kullanarak ev halkının uyuduğu veya dışarıda olduğu saatlerde ısıtma ve soğutma sistemlerini otomatik olarak ekonomik moda alın.
+G264,T3_enerji__Gemini__d4__06,çıkar (anlamsal kopya),T3_enerji__Gemini__d3__02,Akıllı termostat kullanarak ev boşken veya gece uyurken ısıtma ve soğutma sıcaklığını otomatik olarak ekonomi moduna alın.
+G265,T3_enerji__Gemini__d3__03,tut (temsilci),T3_enerji__Gemini__d3__03,"Televizyon, oyun konsolu ve bilgisayar gibi cihazların bekleme (stand-by) modunda enerji çekmesini önlemek için anahtarlı priz grupları kullanın."
+G265,T3_enerji__Gemini__d5__02,çıkar (anlamsal kopya),T3_enerji__Gemini__d3__03,"Televizyon, oyun konsolu ve bilgisayar gibi cihazların bekleme modunda enerji tüketmesini önlemek için anahtarlı çoklu prizler kullanın."
+G266,T3_enerji__Gemini__d3__06,tut (temsilci),T3_enerji__Gemini__d3__06,Gün ışığından maksimum düzeyde yararlanmak için gündüz saatlerinde perdeleri açık tutun ve yapay aydınlatmayı yalnızca hava karardığında açın.
+G266,T3_enerji__Gemini__d4__03,çıkar (anlamsal kopya),T3_enerji__Gemini__d3__06,Gündüz saatlerinde perdeleri açık tutarak doğal gün ışığından maksimum düzeyde faydalanın ve yapay aydınlatma ihtiyacını azaltın.
+G267,T3_enerji__Gemini__d4__05,tut (temsilci),T3_enerji__Gemini__d4__05,Evdeki tüm ampulleri düşük enerji tüketimli ve uzun ömürlü LED ampullerle değiştirin.
+G267,T3_enerji__Gemini__d5__09,çıkar (anlamsal kopya),T3_enerji__Gemini__d4__05,Geleneksel ampullerin tamamını çok daha az enerji tüketen ve uzun ömürlü LED ampullerle değiştirin.
+G268,T3_enerji__Gemini__d4__20,tut (temsilci),T3_enerji__Gemini__d4__20,"Evin dış kapısının iç kısmına görünür bir yere ""Işıkları ve Cihazları Kontrol Et"" hatırlatıcısı yerleştirerek ev halkında farkındalık oluşturun."
+G268,T3_enerji__Gemini__d5__20,çıkar (anlamsal kopya),T3_enerji__Gemini__d4__20,"Evin dış kapısına yakın bir noktaya ""Işıkları ve Cihazları Kontrol Et"" hatırlatıcısı yerleştirerek ev halkında farkındalık oluşturun."
+G269,T4_bekleme__Gemini__d1__09,tut (temsilci),T4_bekleme__Gemini__d1__09,"Bekleme salonunda ücretsiz su, çay veya kahve ikramı sunan self-servis otomatlar bulundurun."
+G269,T4_bekleme__Gemini__d2__05,çıkar (anlamsal kopya),T4_bekleme__Gemini__d1__09,"Bekleyenlere ücretsiz su, çay veya kahve ikram ederek fiziksel konforu ve misafirperverlik algısını artırın."
+G269,T4_bekleme__Gemini__d3__08,çıkar (anlamsal kopya),T4_bekleme__Gemini__d1__09,"Müşterilere beklerken ücretsiz çay, kahve veya aromalı su ikramı sunan self-servis bir köşe hazırlayın."
+G269,T4_bekleme__Gemini__d4__07,çıkar (anlamsal kopya),T4_bekleme__Gemini__d1__09,"Bekleme salonunda ikram olarak ücretsiz su, çay veya kahve sunan self-servis bir içecek köşesi oluşturun."
+G269,T4_bekleme__Gemini__d5__10,çıkar (anlamsal kopya),T4_bekleme__Gemini__d1__09,"Bekleme alanına ücretsiz su, çay veya kahve ikramı sunan self-servis bir köşe ekleyerek ziyaretçilere değer verildiğini hissettirin."
+G270,T4_bekleme__Gemini__d1__18,tut (temsilci),T4_bekleme__Gemini__d1__18,Müşterilerin bekleme deneyimiyle ilgili anlık geri bildirim verebilecekleri ve öneri bırakabilecekleri dokunmatik değerlendirme ekranları yerleştirin.
+G270,T4_bekleme__Gemini__d3__16,çıkar (anlamsal kopya),T4_bekleme__Gemini__d1__18,Müşterilerin bekleme deneyimiyle ilgili anlık geri bildirim verebileceği tek tuşlu memnuniyet ekranları yerleştirin.
+G271,T4_bekleme__Gemini__d1__20,tut (temsilci),T4_bekleme__Gemini__d1__20,Bekleme süresi belirli bir eşiği (örneğin 20 dakikayı) aşan müşterilere kurum içi hizmetlerde veya anlaşmalı yakın işletmelerde geçerli küçük indirim kuponları sunun.
+G271,T4_bekleme__Gemini__d2__12,çıkar (anlamsal kopya),T4_bekleme__Gemini__d1__20,Bekleme süresi belirli bir dakikayı aşan kişilere bir sonraki ziyaretlerinde veya anlaşmalı yakın kafelerde kullanabilecekleri küçük indirim kuponları verin.
+G271,T4_bekleme__Gemini__d3__15,çıkar (anlamsal kopya),T4_bekleme__Gemini__d1__20,Sırada bekleyen müşterilere yakındaki anlaşmalı kafe veya mağazalarda geçerli anlık indirim kuponları tanımlayın.
+G271,T4_bekleme__Gemini__d4__18,çıkar (anlamsal kopya),T4_bekleme__Gemini__d1__20,"Uzun bekleme sürelerinin yaşandığı saatlerde, sıradaki kişilere bir sonraki ziyaretlerinde veya anlaşmalı yakın işletmelerde geçerli küçük indirim kuponları verin."
+G272,T4_bekleme__Gemini__d2__17,tut (temsilci),T4_bekleme__Gemini__d2__17,Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.
+G272,T4_bekleme__Gemini__d3__07,çıkar (anlamsal kopya),T4_bekleme__Gemini__d2__17,Bekleme alanında yerel sanatçıların eserlerinin sergilendiği mini bir galeri veya ilgi çekici görsel enstalasyonlar oluşturun.
+G272,T4_bekleme__Gemini__d4__16,çıkar (anlamsal kopya),T4_bekleme__Gemini__d2__17,Bekleme alanında yerel sanatçıların eserlerinin sergilendiği düzenli olarak değişen küçük bir sanat galerisi alanı yaratın.
+G273,T5_kayip_esya__Gemini__d1__03,tut (temsilci),T5_kayip_esya__Gemini__d1__03,Eşyalar telefondan belirli bir mesafe uzaklaştığında akıllı saate titreşimli bildirim gönderen yakınlık sensörleri kullanın.
+G273,T5_kayip_esya__Gemini__d3__01,çıkar (anlamsal kopya),T5_kayip_esya__Gemini__d1__03,Eşyalar telefonunuzdan belirli bir mesafe uzaklaştığında telefonunuza anında titreşimli uyarı gönderen mini Bluetooth takip cihazları kullanın.
+G274,T5_kayip_esya__Gemini__d2__07,tut (temsilci),T5_kayip_esya__Gemini__d2__07,Karanlıkta veya koltuk aralarında kolayca fark edilmeleri için eşya kılıflarını fosforlu ve yüksek kontrastlı renklerle tasarlayın.
+G274,T5_kayip_esya__Gemini__d5__08,çıkar (anlamsal kopya),T5_kayip_esya__Gemini__d2__07,"Karanlıkta veya koltuk aralarında kolayca fark edilmeleri için cüzdan, anahtarlık ve kulaklık kılıflarının dış yüzeyini fosforlu veya yüksek kontrastlı neon malzemelerle kaplayın."
+G275a,T5_kayip_esya__Gemini__d2__08,tut (temsilci),T5_kayip_esya__Gemini__d2__08,"Akıllı gözlük veya telefon kamerası aracılığıyla odaya bakıldığında, kayıp eşyanın en son görüldüğü yeri artırılmış gerçeklik (AR) ile işaretleyen bir yazılım geliştirin."
+G275b,T5_kayip_esya__Gemini__d5__20,tut (temsilci),T5_kayip_esya__Gemini__d5__20,"Artırılmış gerçeklik (AR) gözlükleri veya telefon kamerası üzerinden odaya bakıldığında, kayıp eşyanın yaydığı sinyali ekranda parlayan bir ok işaretiyle gösteren bir yön bulma yazılımı geliştirin."
+G276,T5_kayip_esya__Gemini__d2__11,tut (temsilci),T5_kayip_esya__Gemini__d2__11,Evdeki güvenlik kameralarına entegre edilen yapay zeka ile eşyaların en son nereye bırakıldığını kaydedip sorulduğunda söyleyen bir sesli asistan oluşturun.
+G276,T5_kayip_esya__Gemini__d5__07,çıkar (anlamsal kopya),T5_kayip_esya__Gemini__d2__11,"Evdeki akıllı hoparlörlere entegre edilen yapay zeka asistanının, eşyalar masaya bırakıldığında kamerayla son konumunu kaydedip ""Anahtarım nerede?"" sorusuna ""Mutfak masasının sol köşesinde"" şeklinde yanıt vermesini sağlayın."
+G277,T5_kayip_esya__Gemini__d3__02,tut (temsilci),T5_kayip_esya__Gemini__d3__02,"Evin giriş kapısının hemen yanına, eve girer girmez anahtar ve cüzdanın konulacağı sabit ve belirgin bir tepsi veya askılık yerleştirin."
+G277,T5_kayip_esya__Gemini__d4__01,çıkar (anlamsal kopya),T5_kayip_esya__Gemini__d3__02,"Evin giriş kapısının hemen yanına, eve girer girmez anahtar, cüzdan ve kulaklığın bırakılacağı manyetik veya bölmeli özel bir ""eşya istasyonu"" yerleştirin."
+G278,T5_kayip_esya__Gemini__d3__03,tut (temsilci),T5_kayip_esya__Gemini__d3__03,"Cüzdan ve anahtarlık gibi küçük eşyaları, koyu renkli koltuk veya çanta içlerinde hemen fark edilmeleri için neon veya parlak renklerde seçin."
+G278,T5_kayip_esya__Gemini__d4__04,çıkar (anlamsal kopya),T5_kayip_esya__Gemini__d3__03,Koyu renkli mobilyaların ve çantaların içinde kolayca fark edilebilmeleri için eşyalarınızda neon turuncu veya parlak sarı gibi yüksek görünürlüklü kılıflar kullanın.
+G279,T6_hareket__Gemini__d1__12,tut (temsilci),T6_hareket__Gemini__d1__12,Çalışma masanızın altına bir ayak masaj rulosu koyarak işinize odaklandığınız anlarda bile ayaklarınızı ve bileklerinizi sürekli hareket ettirin.
+G279,T6_hareket__Gemini__d3__19,çıkar (anlamsal kopya),T6_hareket__Gemini__d1__12,Çalışma masanızın altına ayaklarınızla yuvarlayabileceğiniz bir masaj topu koyarak ayak tabanlarınızı ve bileklerinizi sürekli hareket ettirin.
+G280,T6_hareket__Gemini__d2__11,tut (temsilci),T6_hareket__Gemini__d2__11,Asansör veya yürüyen merdiven kullanmak yerine bina içindeki tüm kat geçişlerinde merdivenleri tercih edin.
+G280,T6_hareket__Gemini__d3__14,çıkar (anlamsal kopya),T6_hareket__Gemini__d2__11,Bina içi ulaşımda asansör ve yürüyen merdiven yerine her zaman normal merdivenleri tercih edin.
+G281,T6_hareket__Gemini__d3__07,tut (temsilci),T6_hareket__Gemini__d3__07,"İş veya ders molalarında sosyal medyada gezinmek yerine 10 adet squat, şınav veya duvar şınavı yapın."
+G281,T6_hareket__Gemini__d4__07,çıkar (anlamsal kopya),T6_hareket__Gemini__d3__07,Ders veya iş arası verdiğinizde sosyal medyaya bakmak yerine 10 adet squat veya şınav çekin.
+G282,T6_hareket__Gemini__d3__11,tut (temsilci),T6_hareket__Gemini__d3__11,Öğle yemeği molalarınızda yemeğinizi masada yemek yerine dışarıda kısa bir yürüyüş yaparak farklı bir mekanda yiyin.
+G282,T6_hareket__Gemini__d5__15,çıkar (anlamsal kopya),T6_hareket__Gemini__d3__11,Öğle yemeklerini masanızda yemek yerine mutlaka dışarı çıkın veya en azından binanın farklı bir katındaki yemek alanına yürüyün.
+G283,T6_hareket__Gemini__d4__04,tut (temsilci),T6_hareket__Gemini__d4__04,Su içmek için büyük bir sürahi yerine küçük bir bardak kullanın ve su bittikçe mutfağa yürüyün.
+G283,T6_hareket__Gemini__d5__03,çıkar (anlamsal kopya),T6_hareket__Gemini__d4__04,Masanızda büyük bir sürahi yerine küçük bir bardak bulundurun; böylece su içmek için sık sık mutfağa yürümek zorunda kalırsınız.
+G284,T7_cop__Gemini__d1__16,tut (temsilci),T7_cop__Gemini__d1__16,Çöp kutularının çevresini akşamları iyi aydınlatarak karanlıkta görünmez olmalarını ve etrafına çöp bırakılmasını engelleyin.
+G284,T7_cop__Gemini__d2__15,çıkar (anlamsal kopya),T7_cop__Gemini__d1__16,Akşam saatlerinde çöp atımını kolaylaştırmak ve karanlık köşelere çöp bırakılmasını önlemek için çöp kutularının çevresini iyi aydınlatın.
+G285,T7_cop__Gemini__d1__18,tut (temsilci),T7_cop__Gemini__d1__18,"Çocuk oyun alanlarının çevresine çocukların boyuna uygun, hayvan figürlü çöp kutuları koyarak erken yaşta alışkanlık kazandırın."
+G285,T7_cop__Gemini__d4__14,çıkar (anlamsal kopya),T7_cop__Gemini__d1__18,"Çocuk oyun alanlarının çevresine, çocukların boyuna uygun ve çizgi film karakterleri şeklinde tasarlanmış çöp kutuları yerleştirin."
+G285,T7_cop__Gemini__d5__20,çıkar (anlamsal kopya),T7_cop__Gemini__d1__18,"Çocuk oyun alanlarının çevresine, çocukların boyuna uygun ve çizgi film karakterleriyle süslenmiş çöp kutuları koyarak küçük yaşta çöp atma alışkanlığı kazandırılmalıdır."
+G286,T7_cop__Gemini__d2__05,tut (temsilci),T7_cop__Gemini__d2__05,"Çöp atıldığında teşekkür eden, ses çıkaran veya ışık yakan akıllı çöp kutuları kullanarak olumlu davranışı anında ödüllendirin."
+G286,T7_cop__Gemini__d5__15,çıkar (anlamsal kopya),T7_cop__Gemini__d2__05,"Çöp atma eylemini ödüllendirmek amacıyla, atık atıldığında teşekkür sesi çıkaran veya eğlenceli bir ışık yakan sensörlü çöp kutuları kullanılmalıdır."
+G287,T7_cop__Gemini__d2__14,tut (temsilci),T7_cop__Gemini__d2__14,Bölgedeki okullarla iş birliği yaparak öğrencilerin tasarladığı afişleri ve boyadığı çöp kutularını parklara koyun; bu durum yerel sahiplenme duygusunu artırır.
+G287,T7_cop__Gemini__d3__20,çıkar (anlamsal kopya),T7_cop__Gemini__d2__14,"Okullarla iş birliği yaparak öğrencilerin kendi mahallelerindeki parklar için tasarladıkları ""Temiz Tutalım"" temalı afişleri park girişlerinde sergileyin."
+G288,T8_gurultu__Gemini__d1__17,tut (temsilci),T8_gurultu__Gemini__d1__17,Kapıların çarpma sesini önlemek amacıyla tüm giriş ve çıkış kapılarına hidrolik yavaşlatıcı mekanizmalar takılabilir.
+G288,T8_gurultu__Gemini__d4__19,çıkar (anlamsal kopya),T8_gurultu__Gemini__d1__17,Kapıların çarpma sesini önlemek için tüm kapılara yavaşlatıcı hidrolik mekanizmalar ve ses yalıtım fitilleri takın.
+G289,T8_gurultu__Gemini__d1__20,tut (temsilci),T8_gurultu__Gemini__d1__20,Pencerelere kalın ve ses emici akustik perdeler takılarak hem dışarıdan gelen hem de içeride yansıyan sesler absorbe edilebilir.
+G289,T8_gurultu__Gemini__d2__15,çıkar (anlamsal kopya),T8_gurultu__Gemini__d1__20,Pencere ve cam bölmelerde ağır akustik perdeler kullanarak hem dış gürültüyü kesin hem de iç mekandaki ses yansımasını azaltın.
+G289,T8_gurultu__Gemini__d3__16,çıkar (anlamsal kopya),T8_gurultu__Gemini__d1__20,Pencerelere ses yalıtımını artıran kalın akustik perdeler takarak hem dış sesi kesin hem de iç yankıyı azaltın.
+G289,T8_gurultu__Gemini__d5__18,çıkar (anlamsal kopya),T8_gurultu__Gemini__d1__20,Pencerelere dışarıdan gelen sokak gürültüsünü ve içerideki ses yansımasını azaltan kalın akustik perdeler asabilirsiniz.
+G290,T8_gurultu__Gemini__d2__20,tut (temsilci),T8_gurultu__Gemini__d2__20,Havalandırma ve iklimlendirme sistemlerinin fan hızlarını optimize ederek arka plandaki mekanik uğultuyu minimum seviyeye indirin.
+G290,T8_gurultu__Gemini__d4__20,çıkar (anlamsal kopya),T8_gurultu__Gemini__d2__20,Havalandırma ve iklimlendirme sistemlerinin fan hızlarını optimize ederek cihazların arka planda yarattığı mekanik uğultuyu minimuma indirin.
+G291,T8_gurultu__Gemini__d3__03,tut (temsilci),T8_gurultu__Gemini__d3__03,Çalışma veya oturma masalarının arasına ses kesici keçe veya kumaş kaplı masaüstü seperatörler yerleştirin.
+G291,T8_gurultu__Gemini__d5__03,çıkar (anlamsal kopya),T8_gurultu__Gemini__d3__03,Çalışma masalarının arasına ses kesici keçe veya kumaş kaplı masaüstü separatörler ekleyebilirsiniz.
+G292,T8_gurultu__Gemini__d4__08,tut (temsilci),T8_gurultu__Gemini__d4__08,Ortamın farklı noktalarına anlık desibel seviyesini ölçen ve sınır aşıldığında sarı/kırmızı ışık yakan görsel gürültü sensörleri yerleştirin.
+G292,T8_gurultu__Gemini__d5__11,çıkar (anlamsal kopya),T8_gurultu__Gemini__d4__08,"Ortamın desibel seviyesini ölçen ve ses yükseldiğinde yeşil, sarı veya kırmızı ışık yakan görsel bir gürültü sensörü yerleştirebilirsiniz."
+G293,T8_gurultu__Gemini__d4__11,tut (temsilci),T8_gurultu__Gemini__d4__11,Kullanıcıların kendi kulaklıklarını kullanmalarını teşvik etmek amacıyla girişte ücretsiz veya depozitolu gürültü engelleyici (ANC) kulaklık ödünç verme istasyonu kurun.
+G293,T8_gurultu__Gemini__d5__08,çıkar (anlamsal kopya),T8_gurultu__Gemini__d4__11,Kullanıcılara ücretsiz veya depozitolu olarak gürültü önleyici (ANC) kulaklık ödünç verebilirsiniz.
+G294,T8_gurultu__Gemini__d4__12,tut (temsilci),T8_gurultu__Gemini__d4__12,"Kahve makinesi, yazıcı ve su sebili gibi gürültü çıkaran ortak cihazları ana oturma alanından uzak, kapılı bir yan bölmeye taşıyın."
+G294,T8_gurultu__Gemini__d5__15,çıkar (anlamsal kopya),T8_gurultu__Gemini__d4__12,"Kahve makinesi, yazıcı ve su sebili gibi gürültülü cihazları ana oturma alanından ayrı, kapılı bir bölmeye taşıyabilirsiniz."

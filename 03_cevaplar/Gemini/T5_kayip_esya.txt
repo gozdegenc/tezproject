@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Gemini
+# GÖREV: T5 – Günlük eşyaların kaybolmasının önlenmesi
+# Prompt dosyası: 02_promptlar/T5_kayip_esya_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:39
+SOHBET LİNKİ: https://share.gemini.google/BnYHNXlBo4HR
+
+--- CEVAP BAŞLANGIÇ ---
+1. Kapı girişine üzerine ağırlık konulduğunda ışık yakan akıllı bir karşılama tepsisi yerleştirerek eşyaların her zaman aynı noktaya bırakılmasını teşvik edin.
+2. Cüzdan ve anahtarlıklara entegre edilen mikro güneş panelli GPS takip çipleriyle pil değişimine gerek kalmadan konum takibi yapın.
+3. Eşyalar telefondan belirli bir mesafe uzaklaştığında akıllı saate titreşimli bildirim gönderen yakınlık sensörleri kullanın.
+4. Evin farklı odalarına yerleştirilen mikrofonlarla "Anahtarım nerede?" sesli komutuna sesli sinyal vererek yanıt veren akıllı etiketler geliştirin.
+5. Cüzdan ve kulaklık kutularının dış yüzeyini karanlıkta parlayan fosforlu malzemelerle kaplayarak loş ortamlarda görünürlüğü artırın.
+6. Evden çıkarken kapı koluna dokunulduğunda eksik eşyaları sesli olarak hatırlatan RFID okuyuculu kapı sistemleri tasarlayın.
+7. Anahtarlık ve kulaklık kılıflarını kanepe minderlerinin arasına kaymayacak kadar geniş ve ergonomik formlarda üretin.
+8. Cüzdan içerisine yerleştirilen ince e-mürekkep ekranlarda eşyanın son görüldüğü saati ve konumu otomatik olarak gösterin.
+9. Kıyafetlerin ceplerine dikilen hafif mıknatıslar ile eşyaların otururken veya eğilirken cepten düşmesini engelleyin.
+10. Kullanıcının günlük rutinlerini öğrenen bir yapay zeka uygulaması ile eşyaların en sık unutulduğu saatlerde hatırlatma bildirimleri gönderin.
+11. Gözlük, anahtar ve cüzdanı tek bir modüler manyetik istasyonda birleştiren ve ayrıldıklarında uyarı veren bir düzenleyici kullanın.
+12. Kayıp eşyaların üzerindeki QR kodları okutan kişilerin, kişisel bilgileri görmeden doğrudan sahibine anonim mesaj atabileceği bir sistem kurun.
+13. Kulaklık kutularına entegre edilen minyatür hoparlörler aracılığıyla telefon uygulaması üzerinden yüksek frekanslı arama sesi çalın.
+14. Araba koltuklarının yan boşluklarını kapatan esnek pedler kullanarak cepten düşen eşyaların ulaşılmaz yerlere gitmesini önleyin.
+15. Evdeki akıllı güvenlik kameralarına nesne tanıma yazılımı ekleyerek eşyaların en son hangi masaya bırakıldığını uygulama üzerinden gösterin.
+16. Çanta içlerine parlak neon renkli astarlar ve eşya boyutuna özel şeffaf bölmeler ekleyerek eksik eşyaların hemen fark edilmesini sağlayın.
+17. Anahtarların üzerine yerleştirilen ısıya duyarlı kaplamalar sayesinde yakın zamanda dokunulup dokunulmadığını renk değişimiyle anlayın.
+18. Restoran ve kafe masalarına entegre edilen NFC etiketleriyle kullanıcı masadan kalkarken kişisel eşyalarını kontrol etmesi için telefonuna uyarı gönderin.
+19. Cüzdan açılıp kapandığında telefondaki harita uygulamasına otomatik olarak konum pini bırakan mikro anahtarlar geliştirin.
+20. Çocukluktan itibaren eşyaları belirli bir noktaya bırakma alışkanlığı kazandıran, ödül puanı veren oyunlaştırılmış bir mobil takip uygulaması kullanın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:39
+SOHBET LİNKİ: https://share.gemini.google/PwUOgQFCyXHE
+
+--- CEVAP BAŞLANGIÇ ---
+1. Ev girişine, üzerine ağırlık konulduğunda telefona bildirim gönderen akıllı bir "eşya bırakma tepsisi" yerleştirin.
+2. Cüzdan ve anahtarlık gibi nesnelerin içine yerleştirilebilen, güneş enerjisiyle kendi kendini şarj eden ultra ince takip çipleri geliştirin.
+3. Eşya ile telefon arasındaki Bluetooth bağlantısı koptuğu anda kullanıcıyı titreşimle uyaran akıllı bileklikler tasarlayın.
+4. Evdeki belirli odalara yerleştirilen alıcılar sayesinde eşyanın hangi odada ve hangi yükseklikte olduğunu santimetrik olarak gösteren bir mobil uygulama oluşturun.
+5. Kapı kilidi içeriden kilitlendiğinde, antredeki ağırlık sensörlerinde anahtar ve cüzdan yoksa sesli uyarı veren akıllı kapı sistemleri kurun.
+6. Günlük eşyaların üzerine yapıştırılabilen ve el çırpıldığında veya ıslık çalındığında yüksek sesle öten mikro etiketler üretin.
+7. Karanlıkta veya koltuk aralarında kolayca fark edilmeleri için eşya kılıflarını fosforlu ve yüksek kontrastlı renklerle tasarlayın.
+8. Akıllı gözlük veya telefon kamerası aracılığıyla odaya bakıldığında, kayıp eşyanın en son görüldüğü yeri artırılmış gerçeklik (AR) ile işaretleyen bir yazılım geliştirin.
+9. Cüzdan, anahtar ve kulaklık kutusunun birbirine manyetik olarak kenetlenebilmesini sağlayarak hepsini tek bir bütün haline getirin.
+10. Kıyafetlerin ceplerine yerleştirilen NFC etiketleri sayesinde, bir eşya cepte unutulduğunda yıkama öncesi çamaşır makinesinin uyarı vermesini sağlayın.
+11. Evdeki güvenlik kameralarına entegre edilen yapay zeka ile eşyaların en son nereye bırakıldığını kaydedip sorulduğunda söyleyen bir sesli asistan oluşturun.
+12. Oturulan koltuktan veya restorandaki masadan kalkıldığında, minder altındaki basınç sensörü yardımıyla cepten düşen eşyaları algılayıp bildirim gönderen kılıflar yapın.
+13. Anahtarları ve kulaklık kutusunu pantolon kemerine veya çanta içine sabitleyen, çekildiğinde uzayan geri sarımlı makara sistemleri kullanın.
+14. Kayıp eşyayı bulan kişinin telefonunu eşyaya yaklaştırdığında sahibinin iletişim bilgilerini görebileceği şifreli NFC kartları üretin.
+15. Evden çıkarken kapı koluna dokunulduğunda, o gün yanınıza almanız gereken eşyaların listesini kapı üzerindeki küçük bir ekranda gösterin.
+16. Eşyaların üzerine yerleştirilen mikro LED ışıkların, telefon uygulamasından komut verildiğinde yanıp sönerek yerini belli etmesini sağlayın.
+17. Cüzdan açıldığında veya kulaklık kutusu kapandığında telefonun GPS konumunu otomatik olarak haritaya kaydeden pasif takip sistemleri geliştirin.
+18. Ev içindeki prizlere takılan ve eşyaların yaydığı sinyalleri tarayarak evin dijital haritası üzerinde konumlarını gösteren ağ cihazları kullanın.
+19. Günlük eşyaları koymak için her birinin kendine özel yuvası olan ve boş kalan yuvayı kırmızı ışıkla gösteren akıllı düzenleyici panolar tasarlayın.
+20. Eşya sahibiyle arasındaki mesafe 10 metreyi aştığında, eşyanın kendi üzerinden yüksek sesli bir alarm çalmasını sağlayan güvenlik modu ekleyin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:40
+SOHBET LİNKİ: https://share.gemini.google/anvTlwVFAydt
+
+--- CEVAP BAŞLANGIÇ ---
+1. Eşyalar telefonunuzdan belirli bir mesafe uzaklaştığında telefonunuza anında titreşimli uyarı gönderen mini Bluetooth takip cihazları kullanın.
+2. Evin giriş kapısının hemen yanına, eve girer girmez anahtar ve cüzdanın konulacağı sabit ve belirgin bir tepsi veya askılık yerleştirin.
+3. Cüzdan ve anahtarlık gibi küçük eşyaları, koyu renkli koltuk veya çanta içlerinde hemen fark edilmeleri için neon veya parlak renklerde seçin.
+4. Sesli komutla (örneğin ıslık çalındığında veya belirli bir kelime söylendiğinde) yüksek sesle öten ve ışık yakan akıllı anahtarlıklar edinin.
+5. Cüzdanın içine kredi kartı boyutunda, ultra ince ve GPS destekli takip kartları yerleştirin.
+6. Günlük kullanılan anahtar, cüzdan ve kulaklık gibi eşyaları tek bir karabina veya bileklik aparatıyla birbirine bağlayarak taşıyın.
+7. Evden çıkmadan önce eşyaları koyduğunuz yerin fotoğrafını çekerek görsel bir hafıza kaydı oluşturun.
+8. Kablosuz kulaklık kutularının üzerine, yapışkanlı mini takip etiketleri veya parlak silikon kılıflar takın.
+9. Eşyaların üzerine, bulan kişinin size kolayca ulaşabilmesi için telefon numaranızın veya e-posta adresinizin yazılı olduğu QR kodlu etiketler yapıştırın.
+10. Çantanızın içinde her eşya için ayrı fermuarlı bölmeler veya renk kodlu küçük düzenleyici keseler kullanın.
+11. Evdeki masaların ve sehpaların üzerine, üzerine eşya bırakıldığında hangi eşyanın orada olduğunu telefon uygulamasına bildiren akıllı altlıklar yerleştirin.
+12. Eşyaları bir yere bırakırken "Anahtarımı mutfak tezgahına koydum" şeklinde sesli olarak kendinize tekrarlayarak zihinsel kodlama yapın.
+13. Karanlık ortamlarda ve çanta diplerinde eşyaların kolayca görünmesini sağlayan fosforlu veya karanlıkta parlayan kaplamalar kullanın.
+14. Akıllı ev asistanlarına (Alexa, Google Home vb.) "Cüzdanımı sehpanın üzerine bıraktım" diyerek not aldırın ve aradığınızda asistanınıza sorun.
+15. Cüzdan ve anahtar gibi eşyaları kıyafetlerin sığ cepleri yerine fermuarlı veya çıtçıtlı ceplerinde taşıma alışkanlığı edinin.
+16. Manyetik tabanlı eşyalar üreterek, bu eşyaların evdeki belirli metal yüzeylere veya buzdolabı kapısına yapıştırılarak saklanmasını sağlayın.
+17. Telefonunuzun konum geçmişi ve Wi-Fi bağlantı kesintisi verilerini kullanarak, eşyanızın en son nerede sizinle birlikte olduğunu haritada işaretleyen uygulamalar kullanın.
+18. Eşyaların üzerine, kamera flaşı veya UV ışık tutulduğunda parlayan özel yansıtıcı bantlar yapıştırın.
+19. Kapı kilidini akıllı kilit sistemiyle değiştirerek fiziksel anahtar taşıma ihtiyacını tamamen ortadan kaldırın.
+20. Günlük eşyalarınızı koyduğunuz çekmece veya kutuların içini açık beyaz renge boyayarak içindeki nesnelerin gölgede kalıp gözden kaçmasını engelleyin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:40
+SOHBET LİNKİ: https://share.gemini.google/2bJ5BbINXYtu
+
+--- CEVAP BAŞLANGIÇ ---
+1. Evin giriş kapısının hemen yanına, eve girer girmez anahtar, cüzdan ve kulaklığın bırakılacağı manyetik veya bölmeli özel bir "eşya istasyonu" yerleştirin.
+2. Cüzdan ve kulaklık kutularının içine ince Bluetooth takip cihazları yerleştirerek eşyaların konumunu telefon uygulaması üzerinden haritada takip edin.
+3. Anahtarlık veya kulaklık kılıfı gibi küçük eşyaları, telefon üzerinden tek tuşla yüksek sesle çaldırabilen mini sesli uyarı etiketleriyle donatın.
+4. Koyu renkli mobilyaların ve çantaların içinde kolayca fark edilebilmeleri için eşyalarınızda neon turuncu veya parlak sarı gibi yüksek görünürlüklü kılıflar kullanın.
+5. Cüzdan ve anahtarlıkları doğrudan pantolon kemerine veya çanta içindeki sabit halkalara bağlayan geri çekilebilir yaylı kablolar kullanın.
+6. Telefonunuzdan belirli bir mesafe uzaklaştığınızda akıllı saatinize veya telefonunuza anında bildirim gönderen "ayrılma uyarısı" özelliğini aktif hale getirin.
+7. Evden çıkmadan önce kapının iç yüzeyine göz hizasında asacağınız "Anahtar, Cüzdan, Kulaklık" yazılı kontrol listesiyle son bir göz taraması yapın.
+8. Kablosuz kulaklık kutusunun kapağına yapıştırılan mini güneş enerjili veya fosforlu şeritler sayesinde eşyanın karanlıkta ve koltuk aralarında parlamasını sağlayın.
+9. Eşyaları masaya veya tezgaha bıraktığınız anda sesli asistanınıza "Anahtarımı mutfak masasına koydum" şeklinde kısa sesli notlar kaydettirin.
+10. Günlük eşyaları farklı ceplere dağıtmak yerine, tümünü tek bir modüler düzenleyici çantada (organizer) toplayarak yalnızca bu tek parçayı takip edin.
+11. Evdeki kapı kilitlerini şifreli veya parmak izli akıllı kilitlerle değiştirerek fiziksel anahtar taşıma ve kaybetme ihtimalini tamamen ortadan kaldırın.
+12. Cüzdanın içine, bulan kişinin size güvenli bir şekilde ulaşabilmesi için üzerinde yalnızca e-posta adresinizin veya ikincil bir telefon numarasının yazdığı bir kart koyun.
+13. Masa ve sehpa yüzeylerinde eşyaların kayıp yere düşmesini engelleyen yükseltilmiş kenarlı silikon altlıklar kullanın.
+14. Eşyalarınızı nereye koyduğunuzu beyninize kodlamak için, nesneyi elinizden bırakırken yüksek sesle "Cüzdanımı çalışma masasının sağ köşesine koyuyorum" deyin.
+15. Kablosuz kulaklıkları kullanmadığınız anlarda boynunuzda asılı tutmanızı sağlayan manyetik boyun askıları kullanın.
+16. Pantolon ve ceket ceplerini fermuarlı veya çıtçıtlı modellerden seçerek oturup kalkarken eşyaların koltuk aralarına düşmesini önleyin.
+17. Telefon kamerasıyla evin odalarını taradığınızda üzerinde özel yansıtıcı etiket bulunan eşyaları ekranda işaretleyen artırılmış gerçeklik (AR) uygulamaları kullanın.
+18. Anahtarlık ve cüzdan gibi nesnelere entegre edilen ultra geniş bant (UWB) çipleri sayesinde eşyanın ev içindeki yönünü ve santimetre cinsinden uzaklığını telefon ekranından görün.
+19. İş yeri ve ev anahtarlarını tek bir halkada toplamak yerine yalnızca o gün ihtiyacınız olan anahtarı yanınıza alarak kayıp riskini ve yükünü azaltın.
+20. Çanta içlerinin dağınıklığında eşyaların gözden kaybolmasını engellemek için içi açık renk astarlı ve şeffaf bölmeli çantalar tercih edin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:40
+SOHBET LİNKİ: https://share.gemini.google/IjWFjqa39Pja
+
+--- CEVAP BAŞLANGIÇ ---
+1. Kapı girişine monte edilen ve sadece anahtar, cüzdan ve kulaklık için özel bölmeleri bulunan ağırlık sensörlü bir akıllı kase tasarlayın; bölmelerden biri boş kaldığında kapı açılırken kullanıcıya sesli uyarı verin.
+2. Tüm günlük eşyalara yapıştırılabilen, kağıt inceliğinde ve güneş enerjisiyle kendi kendini şarj eden mikro RFID/UWB takip etiketleri geliştirin.
+3. Eşyalar kullanıcının telefonundan belirli bir mesafeden fazla uzaklaştığında akıllı saate anında titreşimli bildirim gönderen bir "unutma kalkanı" uygulaması oluşturun.
+4. Evin farklı odalarına yerleştirilen sensörler aracılığıyla, üzerindeki etiketten eşyanın hangi odada ve hangi yükseklikte olduğunu üç boyutlu harita üzerinde gösteren bir sistem kurun.
+5. Cüzdan veya anahtarlık gibi eşyalara entegre edilen, telefona belirli bir frekansta ıslık çalındığında veya sesli komut verildiğinde yüksek sesle öten ve ışık yakan mini alıcılar üretin.
+6. Günlük eşyaları tek bir modüler yapıda birleştiren, mıknatıslı cüzdan, anahtar tutucu ve kulaklık yuvasından oluşan hepsi bir arada bir taşıma kiti tasarlayın.
+7. Evdeki akıllı hoparlörlere entegre edilen yapay zeka asistanının, eşyalar masaya bırakıldığında kamerayla son konumunu kaydedip "Anahtarım nerede?" sorusuna "Mutfak masasının sol köşesinde" şeklinde yanıt vermesini sağlayın.
+8. Karanlıkta veya koltuk aralarında kolayca fark edilmeleri için cüzdan, anahtarlık ve kulaklık kılıflarının dış yüzeyini fosforlu veya yüksek kontrastlı neon malzemelerle kaplayın.
+9. Cüzdanın cebinizden veya çantanızdan izinsiz ya da yanlışlıkla düşmesi durumunda ani ivme değişimini algılayarak hem cüzdandan hem de telefondan alarm çaldıran hareket sensörlü bir mekanizma geliştirin.
+10. Çantaların iç astarını açık renkli tasarlayın ve her günlük eşya için üzerinde sembolü basılı olan özel elastik cepler ekleyin.
+11. Akıllı ev kapı kilitlerini, evden çıkarken anahtarın veya cüzdanın kapı yakınındaki okuyucudan geçip geçmediğini kontrol edecek şekilde programlayın; eksik varsa kapıyı kilitlemeden önce uyarı ışığı yakın.
+12. Eşyaların üzerine yerleştirilen mikro Bluetooth çiplerinin, kalabalık ortamlarda kaybolduğunda diğer kullanıcıların telefonları üzerinden anonim bir ağ kurarak konum bildirmesini sağlayan topluluk tabanlı bir takip sistemi kurun.
+13. Kullandıktan sonra eşyaları otomatik olarak geri çeken, kemere veya çanta askısına gizlenebilen estetik ve sessiz makaralı kordon sistemleri tasarlayın.
+14. Günlük eşyaların üzerine, bulan kişinin taratarak sahibine anonim olarak anında mesaj atabileceği ve ödül bilgisi görebileceği lazer kazımalı QR kodlar yerleştirin.
+15. Evden çıkmadan önce kullanıcının rutin olarak yanına aldığı eşyaları kontrol eden ve eksik olanları kapı yanındaki dijital aynada listeleyen bir akıllı ayna sistemi geliştirin.
+16. Kulaklık kutularına, kapağı kapalıyken bile telefondan komut verildiğinde yüksek desibelli bir bip sesi çıkaran ve titreşen mini motorlar ekleyin.
+17. Cüzdan ve anahtarlık gibi eşyaların altına, bırakıldıkları yüzeyle temas ettiklerinde son bulundukları saati ve GPS konumunu telefona kaydeden basınç sensörleri yerleştirin.
+18. Evin girişine, eşyalar üzerine konulduğunda kablosuz olarak hem kulaklığı hem de takip etiketlerini şarj eden manyetik bir duvar panosu monte edin.
+19. Kıyafet ceplerinin iç kısmına, cüzdan veya anahtar cebin içinde değilken cep ağzını hafifçe açık tutarak görsel uyarı veren şekil hafızalı kumaş şeritler dikin.
+20. Artırılmış gerçeklik (AR) gözlükleri veya telefon kamerası üzerinden odaya bakıldığında, kayıp eşyanın yaydığı sinyali ekranda parlayan bir ok işaretiyle gösteren bir yön bulma yazılımı geliştirin.
+--- CEVAP BİTİŞ ---

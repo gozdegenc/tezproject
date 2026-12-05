@@ -1,0 +1,41 @@
+{
+  "run_utc": "2026-12-05T12:15:57+00:00",
+  "python": "3.14.2",
+  "libraries": {
+    "torch": "2.15.0",
+    "transformers": "5.24.1",
+    "sentence-transformers": "6.3.0",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.6.0"
+  },
+  "device_dtype": "float32",
+  "mode": "from_cache",
+  "note": "Vektörler yeniden üretilmedi; embedding_run_log.json'daki çalıştırmanın vektörleri güncel temiz havuza göre süzüldü.",
+  "models": [
+    {
+      "key": "e5",
+      "hf_id": "intfloat/multilingual-e5-large-instruct",
+      "base_family": "XLM-RoBERTa (E5)",
+      "revision": "274baa43b0e13e37fafa6428dbc7938e62e5c439",
+      "input_prefix": "Instruct: Verilen metindeki problem çözüm fikrini temsil et\nQuery: ",
+      "normalization": "L2"
+    },
+    {
+      "key": "qwen3",
+      "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+      "base_family": "Qwen3 (decoder LLM)",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "input_prefix": "Instruct: Verilen metindeki problem çözüm fikrini temsil et\nQuery:",
+      "normalization": "L2"
+    },
+    {
+      "key": "trmteb",
+      "hf_id": "trmteb/turkish-embedding-model-fine-tuned",
+      "base_family": "BERTurk (monolingual TR)",
+      "revision": "9156a7bbbc2a49fe77c7ccfab565b4dec86ef90c",
+      "input_prefix": "",
+      "normalization": "L2"
+    }
+  ]
+}

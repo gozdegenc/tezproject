@@ -1,0 +1,9 @@
+Aşağıdaki problem için çözüm önerileri yaz.
+
+Problem: Park ve sokak gibi ortak kullanılan açık alanlara çöp bırakılması sorununu düşünün. Ek temizlik personeli gerektirmeden bu alanlara çöp bırakılmasını azaltacak çözümler üretin.
+
+Kurallar:
+- 20 öneri yaz.
+- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.
+- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.
+- Türkçe yaz.

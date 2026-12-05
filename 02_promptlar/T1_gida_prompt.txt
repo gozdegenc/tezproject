@@ -1,0 +1,9 @@
+Aşağıdaki problem için çözüm önerileri yaz.
+
+Problem: Bir evde, yenilebilir durumdaki yiyeceklerin unutulması veya zamanında tüketilmemesi nedeniyle çöpe atılması sorununu düşünün. İnsanların satın aldıkları yiyecekleri daha verimli kullanmasını ve gıda israfını azaltmasını sağlayacak çözümler üretin.
+
+Kurallar:
+- 20 öneri yaz.
+- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.
+- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.
+- Türkçe yaz.

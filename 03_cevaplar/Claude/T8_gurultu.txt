@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Claude
+# GÖREV: T8 – Ortak kullanım alanlarında gürültünün azaltılması
+# Prompt dosyası: 02_promptlar/T8_gurultu_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:33
+SOHBET LİNKİ: https://claude.ai/share/0a93e6c5-dde7-4202-9816-a0b48486085b
+
+--- CEVAP BAŞLANGIÇ ---
+1. Alanın tavanına ve duvarlarına ses emici akustik paneller takılsın.
+2. Zemin, adım ve sandalye seslerini azaltan halı ya da mantar kaplamayla döşensin.
+3. Telefon görüşmeleri için alanın içine ses yalıtımlı küçük kabinler yerleştirilsin.
+4. Alan "sessiz bölge" ve "konuşma serbest bölge" olarak ikiye ayrılsın.
+5. Konuşma serbest bölge, sessiz bölgeden en uzak köşeye konumlandırılsın.
+6. Masaların arasına ses emici kumaş kaplı seperatörler konulsun.
+7. Hafif bir arka plan sesi (beyaz gürültü) yayan bir sistemle konuşmaların anlaşılırlığı azaltılsın.
+8. Ortamdaki ses seviyesini ölçüp eşik aşıldığında renk değiştiren bir gösterge panosu kurulsun.
+9. Girişte isteyenlerin kullanabileceği kulak tıkacı ve gürültü önleyici kulaklık ödünç verilsin.
+10. Telefonların sessiz modda tutulmasını hatırlatan görünür ve sade uyarı levhaları asılsın.
+11. Grup çalışmaları için önceden rezerve edilebilen kapalı toplantı odaları ayrılsın.
+12. Kapılara yavaş kapanma mekanizması takılarak çarpma sesleri önlensin.
+13. Sandalye ve masa ayaklarına keçe ya da kauçuk tıpalar yapıştırılsın.
+14. Yazıcı, kahve makinesi gibi gürültülü cihazlar ayrı ve kapısı olan bir odaya taşınsın.
+15. Havalandırma ve klima sistemlerinin bakımı yapılarak uğultuları azaltılsın.
+16. Saksı bitkileri ve yeşil duvarlarla sesin bir kısmı emilip yansıması azaltılsın.
+17. Günün belirli saatleri herkesin bildiği "sessiz saatler" olarak belirlensin.
+18. Kullanıcıların sesli konuşmak yerine kullanabileceği bir yazılı mesajlaşma kanalı oluşturulsun.
+19. Gürültü sorununu anonim olarak bildirmeye yarayan bir QR kodlu geri bildirim sistemi kurulsun.
+20. Alanın ses kurallarını kullanıcıların birlikte belirlediği kısa bir ortak sözleşme hazırlanıp asılsın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:34
+SOHBET LİNKİ: https://claude.ai/share/e5b72d40-2e66-4477-acba-22b451c9fd58
+
+--- CEVAP BAŞLANGIÇ ---
+1. Alanı sessiz, düşük sesli ve konuşmaya serbest bölgelere ayırın, her bölgeyi renkli zemin veya tabelalarla belirtin.
+2. Telefon görüşmeleri için alanın içine veya kenarına ses yalıtımlı küçük kabinler yerleştirin.
+3. Tavana akustik paneller, duvarlara ses emici kumaş kaplamalar takın, böylece yankı azalsın.
+4. Sert zeminleri halı veya mantar gibi ses emen malzemelerle kaplayın.
+5. Masaların arasına ses emici paravanlar ya da bitki duvarları koyun.
+6. Konuşmaları daha az anlaşılır kılmak için hafif bir arka plan sesi (beyaz veya pembe gürültü) verin.
+7. Ortamdaki ses seviyesini ölçen ve eşik aşılınca renk değiştiren bir gösterge ekranı kurun.
+8. Kullanıcılara ödünç verilebilecek kulaklıklar ve gürültü engelleyici kulak tıkaçları bulundurun.
+9. Telefonların sessiz veya titreşim modunda tutulmasını hatırlatan kısa ve kibar uyarılar asın.
+10. Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.
+11. Gün içinde belli saatleri "sessiz saat" ilan edin, konuşmaları bu saatlerin dışına kaydırın.
+12. Kısa sorular ve koordinasyon için yüz yüze konuşma yerine yazılı mesajlaşma kanallarını teşvik edin.
+13. Kapı, çekmece ve sandalye ayaklarına ses kesici keçe ve tamponlar takın.
+14. Yazıcı, kahve makinesi gibi gürültülü cihazları ayrı ve kapalı bir köşeye taşıyın.
+15. Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.
+16. Masalarda "Şu an odaklanıyorum" ya da "Konuşmaya açığım" anlamına gelen işaret kartları kullanın.
+17. Alanın kurallarını kullanıcıların birlikte belirlemesini sağlayın ve ortak bir davranış sözleşmesi hazırlayın.
+18. Rezervasyon sistemiyle sessiz bölgedeki masaların sayısını sınırlayın, böylece yoğunluk kontrol altında kalsın.
+19. Gürültü şikâyetlerinin isimsiz bildirilebileceği bir dijital form veya QR kod sistemi kurun.
+20. Kullanıcılara düzenli kısa anketler yapın, sonuçlara göre bölge ve kuralları güncelleyin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:34
+SOHBET LİNKİ: https://claude.ai/share/cb977cde-2160-4b7b-9a82-f46bb7889a58
+
+--- CEVAP BAŞLANGIÇ ---
+1. Alanı "sessiz bölge", "kısa sohbet bölgesi" ve "serbest konuşma bölgesi" gibi farklı ses seviyelerine ayrılmış kısımlara bölün.
+2. Telefon görüşmeleri için alanın içine veya yakınına ses yalıtımlı küçük telefon kabinleri yerleştirin.
+3. Tavana akustik paneller, duvarlara ses emici kaplamalar ekleyerek yankıyı azaltın.
+4. Masaların arasına ses emici malzemeden yapılmış taşınabilir paravanlar koyun.
+5. Sert zeminleri halı veya ses yutan zemin kaplamalarıyla değiştirin.
+6. Konuşmaları maskeleyen düşük seviyeli bir arka plan sesi (beyaz gürültü veya doğa sesi) sistemi kurun.
+7. Ses seviyesi belirli bir eşiği geçtiğinde renk değiştiren görsel desibel göstergeleri yerleştirin.
+8. Masalara "Şu an odaklanıyorum" veya "Konuşmaya açığım" anlamına gelen renkli kartlar ya da ışıklar koyun.
+9. Alanın girişine kısa ve dostça bir "ses görgüsü" kuralları panosu asın.
+10. Ödünç alınabilecek gürültü engelleyici kulaklıkları ve kulak tıkaçlarını herkesin erişebileceği bir yerde bulundurun.
+11. Grup çalışmaları için küçük toplantı odalarının veya köşelerin çevrim içi rezervasyonla ayrılabilmesini sağlayın.
+12. Telefon bildirimlerinin sessize alınmasını hatırlatan ve girişte görünen bir işaret koyun.
+13. Yüksek sesli ekipmanları (yazıcı, kahve makinesi vb.) ayrı ve kapalı bir servis odasına taşıyın.
+14. Yürüme yollarını sessiz çalışma alanlarından uzağa, alanın kenarlarından geçecek şekilde düzenleyin.
+15. Kapılara yavaş kapanma mekanizması ve conta takarak kapı çarpma seslerini önleyin.
+16. Saksılı bitkiler ve yeşil duvarlarla hem doğal ses emilimi hem de görsel bölücüler oluşturun.
+17. Günün belirli saatlerini herkesin bildiği "sessiz saatler" olarak belirleyin.
+18. Yan yana olanların konuşmak yerine mesajlaşabileceği dijital bir iç iletişim kanalı kurun.
+19. Mobilyalarda kumaş döşemeli, yüksek arkalıklı ve ses emici koltuklar tercih edin.
+20. Kullanıcıların gürültü sorunlarını anonim olarak bildirebileceği bir geri bildirim sistemi oluşturun ve düzenlemeleri bu verilere göre yapın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:34
+SOHBET LİNKİ: https://claude.ai/share/2d4c7515-57e1-4b15-adf2-592186907488
+
+--- CEVAP BAŞLANGIÇ ---
+1. Alanı sessiz, alçak sesle konuşulabilen ve serbest konuşma bölgelerine ayırın.
+2. Telefon görüşmeleri için ses yalıtımlı küçük kabinler ya da "telefon kulübeleri" kurun.
+3. Tavana ve duvarlara ses emici akustik paneller yerleştirin.
+4. Sert zemin yerine halı veya ses emici zemin kaplaması kullanın.
+5. Masaların arasına ses emici bölücüler ya da hareketli paravanlar koyun.
+6. Arka planda hafif bir beyaz gürültü ya da doğa sesi çalarak konuşmaların daha az duyulmasını sağlayın.
+7. Girişte ve masalarda bölge kurallarını gösteren açık ve görünür tabelalar asın.
+8. Her masaya yeşil-sarı-kırmızı renkli küçük bir "rahatsız etmeyin" göstergesi koyun.
+9. Ortamdaki ses seviyesini ölçüp eşik aşılınca ışıkla uyaran bir gürültü göstergesi kurun.
+10. İsteyenlerin kullanması için gürültü engelleyici kulaklık veya kulak tıkacı bulundurun.
+11. Kullanıcılardan telefonlarını alanda sessiz ya da titreşim modunda tutmalarını isteyin.
+12. Grup çalışmaları için randevuyla ayrılabilen, kapısı kapanan toplantı odaları sağlayın.
+13. Yazıcı, kahve makinesi gibi gürültülü cihazları ayrı bir köşeye ya da kapalı bir bölmeye taşıyın.
+14. Kapılara sessiz kapanma mekanizması, sandalye ayaklarına keçe takın.
+15. Büyük yaprakları olan saksı bitkilerini sesi dağıtan doğal bariyerler olarak kullanın.
+16. Belirli saatleri herkesin bildiği "sessiz saatler" olarak ilan edin.
+17. Kısa sohbetler ve molalar için çalışma alanından uzakta bir dinlenme köşesi oluşturun.
+18. Alanı sık kullananlardan gönüllü "sessizlik elçileri" seçerek kibar hatırlatmalar yapmalarını sağlayın.
+19. Gürültü şikâyetlerinin anonim olarak bildirilebileceği bir QR kod ya da öneri kutusu koyun.
+20. Yoğunluğu gösteren bir doluluk ekranı veya uygulamasıyla insanları daha sakin saatlere ya da bölgelere yönlendirin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:35
+SOHBET LİNKİ: https://claude.ai/share/13219bb9-261f-48d8-ad03-f929d8057d7a
+
+--- CEVAP BAŞLANGIÇ ---
+1. Duvarlara ve tavana akustik paneller takarak yankıyı ve ses yayılımını azaltın.
+2. Zemini halı veya ses emici kaplamayla döşeyerek ayak seslerini ve sandalye gıcırtılarını azaltın.
+3. Telefon görüşmeleri için alanın bir köşesine ses yalıtımlı küçük kabinler yerleştirin.
+4. Alanı sessiz bölge ve konuşmaya izin verilen bölge olarak ikiye ayırın.
+5. Masaların arasına ses emici kumaştan yapılmış ayırıcı paneller koyun.
+6. Ortamda sürekli, düşük seviyeli beyaz gürültü çalarak konuşmaların anlaşılırlığını azaltın.
+7. Gürültü seviyesi belli bir eşiği aştığında renk değiştiren görsel ses göstergeleri yerleştirin.
+8. Telefonların sessiz veya titreşim modunda tutulmasını hatırlatan kısa ve görünür işaretler asın.
+9. Girişte ödünç alınabilecek gürültü engelleyici kulaklıklar veya kulak tıkaçları bulundurun.
+10. Gürültülü cihazları, örneğin yazıcı ve kahve makinesini, ayrı ve kapalı bir bölmeye taşıyın.
+11. Ses emici özelliği olan büyük saksı bitkileri ve yeşil duvarlar kullanın.
+12. Pencerelere ve geniş cam yüzeylere kalın, ses emici perdeler takın.
+13. Sandalye ve masa ayaklarına keçe pedler takarak sürtünme seslerini önleyin.
+14. Kapılara yumuşak kapanma mekanizması ve conta takarak çarpma seslerini ve dışarıdan gelen gürültüyü azaltın.
+15. Belirli saatleri herkesin bildiği “sessiz saatler” olarak belirleyin.
+16. Grup çalışmaları için önceden rezerve edilebilen ayrı toplantı odaları sağlayın.
+17. Kullanıcıların sessiz ya da sesli alan tercihini önceden seçebileceği bir oturma yeri rezervasyon sistemi kurun.
+18. Kişilerin birbirlerini rahatsız etmeden uyarabilmesi için masalara “lütfen sessiz olun” kartları koyun.
+19. Havalandırma ve klima sistemlerini daha sessiz çalışan modellerle değiştirin.
+20. Alan kullanım kurallarını kısa bir oryantasyonla veya dijital ekranlarla yeni gelenlere düzenli olarak tanıtın.
+--- CEVAP BİTİŞ ---

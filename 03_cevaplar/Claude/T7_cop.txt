@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Claude
+# GÖREV: T7 – Açık alanlara çöp atılmasının azaltılması
+# Prompt dosyası: 02_promptlar/T7_cop_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:28
+SOHBET LİNKİ: https://claude.ai/share/3dcd870c-47ad-4dac-a8f9-1d73d38e890e
+
+--- CEVAP BAŞLANGIÇ ---
+1. Çöp kutularını bankların, oyun alanlarının ve giriş-çıkış noktalarının hemen yanına yerleştirerek çöp atma mesafesini kısaltın.
+2. Doluluk sensörlü akıllı çöp kutuları kullanarak mevcut personelin yalnızca dolan kutulara gitmesini sağlayın.
+3. Sigara izmaritleri için oylama yapılan “anket küllükleri” koyarak izmarit atmayı eğlenceli bir etkileşime dönüştürün.
+4. Çöp kutusunun önüne zemine boyanmış ayak izleri veya oklar çizerek insanları kutuya yönlendirin.
+5. Çöp atıldığında ses ya da ışık efekti veren eğlenceli çöp kutuları yerleştirin.
+6. Mahalle sakinlerinin belirli bir parkı veya sokağı sahiplenip bakımını üstlendiği “sahiplen” programı başlatın.
+7. Gönüllülerin ayda bir düzenlediği toplu temizlik etkinliklerini mahalle festivaline dönüştürün.
+8. Pet şişe ve kutu iadesi karşılığında ulaşım kartına bakiye veren depozito makineleri kurun.
+9. Okullarda öğrencilerin kendi parklarını izleyip raporladığı çevre kulübü projeleri yürütün.
+10. Alanlara “Bu parkı komşularınız temiz tutuyor” gibi sosyal norm vurgulayan tabelalar asın.
+11. Tabelalara izleyen göz figürleri ekleyerek insanların kendini gözlemleniyor hissetmesini sağlayın.
+12. Çöp bırakılan noktaları vatandaşların fotoğrafla bildirebileceği bir mobil uygulama kurun.
+13. Sık çöp bırakılan köşeleri çiçeklik, mural veya oturma alanına dönüştürerek o noktayı bakımlı hale getirin.
+14. Çöp bırakma cezalarını görünür tabelalarla duyurun ve mevcut zabıta denetimlerini yoğun noktalara odaklayın.
+15. Park içindeki büfe ve kafelerin kendi ambalaj atıklarının toplanmasından sorumlu tutulmasını ruhsat şartı yapın.
+16. Parkta satılan yiyecek-içeceklerde tekrar kullanılabilir veya iadeli kap sistemine geçin.
+17. Piknik alanlarında ziyaretçilere girişte ücretsiz çöp poşeti dağıtan dispenserler bulundurun.
+18. Mahalleler arasında “en temiz park” yarışması düzenleyip kazananlara park iyileştirme bütçesi verin.
+19. Kontrolsüz alanlarda görünür hareketli kamera veya kamera uyarı tabelası kullanarak caydırıcılık sağlayın.
+20. “Getirdiğini geri götür” ilkesini yerel kampanyalar ve sosyal medya içerikleriyle sürekli hatırlatın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:29
+SOHBET LİNKİ: https://claude.ai/share/f0559b5e-370d-4a31-91bb-ba3841154262
+
+--- CEVAP BAŞLANGIÇ ---
+1. Çöp kutularının üzerine, atılan çöp miktarını gösteren ve dolduğunda belediyeye otomatik bildirim gönderen sensörler takılsın; böylece taşan kutular yüzünden yere çöp bırakılmasının önüne geçilsin.
+2. Çöp kutuları, insanların yürüdüğü güzergâhlara ve oturma alanlarının hemen yanına, birbirini gözden kaybetmeyecek aralıklarla yerleştirilsin.
+3. Basket potası ya da oylama kutusu gibi oyunlaştırılmış çöp kutularıyla çöp atmak eğlenceli bir hale getirilsin.
+4. Parkların girişlerine küçük, kompostlanabilir çöp poşetleri veren ücretsiz dağıtıcılar konsun.
+5. Mahalle sakinleri, park ya da sokak bölümlerini sahiplenen gönüllü "alan bekçisi" gruplarına katılmaya teşvik edilsin.
+6. Bölgedeki işletmeler, önlerindeki kaldırımın temizliğinden sorumlu tutulsun ve bunu yapanlara vergi indirimi ya da "temiz işletme" etiketi verilsin.
+7. İçecek ambalajları için depozito iade sistemi yaygınlaştırılsın; böylece şişe ve kutuları toplamak maddi olarak cazip hale gelsin.
+8. Çöplerin sık bırakıldığı noktalara, "Bu parkı 300 komşunuz temiz tutuyor" gibi sosyal norm vurgulu tabelalar asılsın.
+9. Temiz tutulan alanlarda duvar resimleri, çiçek tarhları ve iyi aydınlatmayla bakımlı bir görünüm sağlansın, çünkü bakımlı alanlar çöp atmayı caydırır.
+10. Vatandaşların çöp noktalarını fotoğrafla bildirebileceği bir mobil uygulama kurulsun ve en çok sorun yaşanan yerler haritada gösterilsin.
+11. Okullarda, öğrencilerin kendi mahallelerindeki parkı benimsediği "parkımı koruyorum" projeleri düzenlensin.
+12. Park içindeki büfe ve satıcılara, tek kullanımlık ambalaj yerine iadeli ya da yenilebilir ambalaj kullanma zorunluluğu getirilsin.
+13. Çöp atma cezaları belirgin tabelalarla duyurulsun ve sık şikâyet alınan noktalarda kameralarla caydırıcılık artırılsın.
+14. Sigara izmaritleri için oturma alanlarının yanına, eğlenceli sorulu "oylama küllükleri" yerleştirilsin.
+15. Yerel marketlerle iş birliği yapılsın, gönüllü temizlik etkinliklerine katılanlara indirim kuponu ya da puan verilsin.
+16. Piknik alanlarına, getirilen çöpün geri götürülmesini hatırlatan "getirdiğini götür" uyarıları ve poşet askılıkları konsun.
+17. Mahallelerde aylık "en temiz sokak" yarışması düzenlenip kazanan sokağa bank, ağaç ya da oyun ekipmanı ödül olarak verilsin.
+18. Çöp kutuları, ayrıştırmayı kolaylaştıran renkli ve resimli bölmelerle tasarlansın; böylece insanlar nereye atacağını düşünmeden hızla atabilsin.
+19. Sosyal medyada, temizlenmiş alanların önce-sonra fotoğraflarını paylaşan mahalle kampanyaları başlatılsın.
+20. Büyük etkinlik ve konserlerde, organizatörlerden etkinlik sonrası alanı temizleme garantisi ve teminat bedeli alınsın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:29
+SOHBET LİNKİ: https://claude.ai/share/6a83818e-9351-49e6-ae00-364e89d6faa2
+
+--- CEVAP BAŞLANGIÇ ---
+1. Çöp kutularını en çok çöp bırakılan noktalara, örneğin oturma alanlarına, piknik alanlarına ve büfe çıkışlarına taşıyın.
+2. Doldukça sıkıştıran ve dolunca belediyeye haber veren güneş enerjili akıllı çöp kutuları kurun, böylece taşan kutu kalmasın.
+3. Çöp kutularının üstüne basketbol potası ya da hedef tahtası koyarak çöp atmayı bir oyuna çevirin.
+4. Sigara izmaritleri için iki seçenekli oylama kutuları koyun; insanlar izmariti attıkları bölmeyle eğlenceli bir soruya oy versin.
+5. Kutuya çöp atıldığında ses ya da teşekkür mesajı çıkaran sensörler takın.
+6. Kaldırımlara en yakın çöp kutusunu gösteren renkli ayak izleri boyayın.
+7. Parkın girişine kaç gündür çöpsüz kalındığını gösteren bir tabela asın, böylece ziyaretçiler bu seriyi bozmamak için özen göstersin.
+8. Bir sokağı ya da park köşesini sahiplenen esnafın veya derneğin adını oraya bir tabelayla yazın.
+9. Komşuların bir uygulama üzerinden kendi sokaklarının temizliğini puanlayıp mahalleler arasında yarışmasını sağlayın.
+10. Pet şişe ve kutu getirene ulaşım kartı bakiyesi ya da indirim veren depozito makineleri kurun.
+11. Yerel kafelerle anlaşarak çöpünü kutuya atıp fotoğrafını paylaşanlara küçük indirimler sunun.
+12. Çöp atılan noktalara, oraya bakan biri varmış hissi uyandıran göz figürlü uyarı panoları yerleştirin.
+13. Tabelalarda yasak dili yerine "Bu parkı kullananların %95'i çöpünü kutuya atıyor" gibi sosyal norm mesajları kullanın.
+14. Mahalle okullarındaki çocukların çizdiği "çöpünü at" afişlerini parklara asın.
+15. Sürekli çöp bırakılan köşelere çiçeklik, duvar resmi ya da oturma alanı yapın, çünkü bakımlı görünen yerlere daha az çöp atılır.
+16. Parklardaki büfe ve satıcıların daha az ambalaj kullanmasını ya da depozitolu kap kullanmasını şart koşun.
+17. Çöp kutularının yanına ücretsiz poşet ve izmarit cebi dağıtan standlar koyun.
+18. Vatandaşların çöp bırakılan noktaları fotoğrafla bildirebildiği bir uygulama kurun ve en sorunlu yerlere öncelik verin.
+19. Kameralı noktalarda çöp atanlara uygulanan cezaları sayılarla mahalle panolarında duyurun.
+20. Mahallelinin katıldığı ve gönüllü sakinlerin düzenlediği aylık "parkımı benimsiyorum" etkinlikleri yaparak alanı sahiplenme duygusunu güçlendirin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:30
+SOHBET LİNKİ: https://claude.ai/share/436f0389-9ef2-4ef1-a5fe-6f29b8e68c4e
+
+--- CEVAP BAŞLANGIÇ ---
+1. Çöp kutularını, insanların çöpünü attığı yerlerde ve yürüme yolları üzerinde, kolayca görülecek noktalara yerleştirin.
+2. Kutuların dolduğunu bildiren sensörler takın; böylece mevcut ekipler boşaltma rotalarını daha verimli planlayabilir.
+3. Daha çok çöp alan, güneş enerjisiyle çalışan sıkıştırmalı çöp kutuları kullanın; böylece kutular taşmaz.
+4. Basketbol potası şeklindeki ya da puan sayan kutular gibi çöp atmayı eğlenceli hale getiren oyunlaştırılmış kutular koyun.
+5. Kutuların üzerinde atılan çöp sayısını gösteren bir sayaç bulunsun ve günlük toplam ekranda görünsün.
+6. Mahalle sakinleri ve okullarla "parkını sahiplen" programı kurun; her gönüllü grup belirli bir alandan sorumlu olsun.
+7. Çöp atılan noktalara yere ayak izleri çizin; izler en yakın çöp kutusuna yol göstersin.
+8. Tabelalarda "Bu parkı kullananların %90'ı çöpünü kutuya atıyor" gibi sosyal norm mesajları kullanın.
+9. Ünlü yerel kişilerin ya da çocukların seslendirdiği, çöp kutusuna bir şey atılınca çalan teşekkür mesajları ekleyin.
+10. Pet şişe ve kutu gibi ambalajlar için para ya da toplu taşıma kredisi veren depozito iade makineleri kurun.
+11. Parka yakın işletmelerin ambalajlarına "Bu ambalaj X parkına emanet" gibi geri dönüşüm hatırlatmaları basılmasını teşvik edin.
+12. Belirli alanlarda kamera ve otomatik tespit sistemleri kurun; çöp atanlara uyarı ya da ceza gönderilsin.
+13. Bir mobil uygulama ile vatandaşların çöp noktalarını fotoğraflayıp bildirmesini sağlayın; en çok katkı verenleri ödüllendirin.
+14. Sigara izmaritleri için "Hangisi daha iyi: A mı, B mi?" gibi oylama yapan eğlenceli izmarit kutuları koyun.
+15. Piknik alanlarına, girişte ücretsiz çöp poşeti dağıtan otomatlar ya da askılar yerleştirin.
+16. Okul müfredatına, öğrencilerin parkları ziyaret edip çöp sorununu gözlemlediği uygulamalı çevre derslerini ekleyin.
+17. Çöpün nereye ve kime zarar verdiğini gösteren duvar resimleri ve görsel kampanyalar yapın; örneğin kuşlara ya da denize ulaşan plastiği gösterin.
+18. Alanları temiz ve bakımlı tutun; temiz bir ortam, insanların çöp atma eğilimini azaltır.
+19. Etkinlik düzenleyicilerden, etkinlik sonrası alanı temiz bırakmalarını garanti eden bir depozito alın.
+20. En temiz mahalleyi ya da parkı belirleyen yarışmalar düzenleyin ve kazananlara park iyileştirmesi gibi ödüller verin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10:30
+SOHBET LİNKİ: https://claude.ai/share/64dd4d69-c645-4890-af20-a911a7ef9764
+
+--- CEVAP BAŞLANGIÇ ---
+1. Çöp kutularını, insanların en çok oturduğu, yemek yediği ve geçtiği noktalara yakın yerleştirin.
+2. Kutular dolduğunda belediyeye otomatik bildirim gönderen doluluk sensörleri kullanın; böylece taşan kutular çöp bırakılmasını teşvik etmez.
+3. Çöp atınca ses çıkaran veya ışık yakan eğlenceli kutularla çöp atmayı oyuna dönüştürün.
+4. Çöpün ne kadar sürede doğada çözündüğünü gösteren dikkat çekici tabelalar asın.
+5. Mahalle sakinlerinin parkı sahiplenmesi için gönüllü "park dostu" grupları kurun ve bunları tanıtın.
+6. Geri dönüştürülebilir ambalajları getirenlere küçük ödüller veren depozito iade makineleri yerleştirin.
+7. Çevredeki büfe ve kafelerle anlaşarak paket ürünlerde daha az ambalaj kullanmalarını sağlayın.
+8. Okullarla iş birliği yapıp öğrencilerin kendi parklarını sahiplendiği projeler başlatın.
+9. Yere çöp atılan noktalara, ayak izleri gibi zemin işaretleriyle en yakın çöp kutusunu gösterin.
+10. Sık çöp atılan sıcak noktalara kamera ve uyarı tabelası koyarak caydırıcılığı artırın.
+11. Yere çöp atma cezalarını görünür tabelalarla duyurun ve denetimleri düzenli hale getirin.
+12. Alanları iyi aydınlatın ve bakımlı tutun; temiz ve düzenli görünen yerlere daha az çöp atılır.
+13. Çöp kutularının yanına, bölgenin temizlik oranını gösteren bir "mahalle temizlik skoru" panosu koyun.
+14. Piknik alanlarında ziyaretçilere çöplerini geri götürmeleri için ücretsiz çöp poşeti dağıtan aparatlar kurun.
+15. Sigara izmaritleri için ayrı küllükler koyun; bunları "hangi takımı tutuyorsun" gibi oylama kutularına dönüştürün.
+16. Sosyal medyada parkın temiz anlarını paylaşan kullanıcıları öne çıkaran bir kampanya başlatın.
+17. Etkinlik düzenleyenlerin, alanı temiz bırakacaklarına dair depozito yatırmasını zorunlu kılın.
+18. Kutuların kapaklarını, rüzgârın ve hayvanların çöpleri saçamayacağı şekilde tasarlayın.
+19. Belediye uygulamasına, vatandaşların çöp sorunlarını fotoğrafla bildirebileceği bir özellik ekleyin.
+20. Duvar resimleri ve sanat eserleriyle alanı güzelleştirerek ziyaretçilerin alana daha saygılı davranmasını sağlayın.
+--- CEVAP BİTİŞ ---

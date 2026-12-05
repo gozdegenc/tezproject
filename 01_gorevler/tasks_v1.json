@@ -1,0 +1,144 @@
+{
+  "version": "v1.0-2026-11-21",
+  "participant_instruction": "Aşağıdaki problem için mümkün olduğunca çok, birbirinden farklı ve özgün çözüm üretin. Tek bir doğru çözüm yoktur.",
+  "tasks": [
+    {
+      "task_id": "T1_gida",
+      "short_id": "T1",
+      "title": "Evde gıda israfının azaltılması",
+      "source": "Danışman önerisi",
+      "participant_text": "Bir evde, yenilebilir durumdaki yiyeceklerin unutulması veya zamanında tüketilmemesi nedeniyle çöpe atılması sorununu düşünün. İnsanların satın aldıkları yiyecekleri daha verimli kullanmasını ve gıda israfını azaltmasını sağlayacak çözümler üretin.",
+      "generation_prompt": "Aşağıdaki problem için çözüm önerileri yaz.\n\nProblem: Bir evde, yenilebilir durumdaki yiyeceklerin unutulması veya zamanında tüketilmemesi nedeniyle çöpe atılması sorununu düşünün. İnsanların satın aldıkları yiyecekleri daha verimli kullanmasını ve gıda israfını azaltmasını sağlayacak çözümler üretin.\n\nKurallar:\n- 20 öneri yaz.\n- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.\n- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.\n- Türkçe yaz.\n",
+      "taxonomy": {
+        "PLAN": "Satın alma ve planlama (liste, menü planı, alışveriş sıklığı ve miktarı)",
+        "SAKLA": "Saklama ve fiziksel düzen (buzdolabı yerleşimi, saklama kapları, görünürlük)",
+        "TAKIP": "Hatırlatma ve takip (son kullanma tarihi takibi, envanter, uyarılar)",
+        "PAYLAS": "Paylaşım ve bağış (komşu, gıda bankası, paylaşım dolabı)",
+        "DONUSTUR": "Artığı değerlendirme ve dönüştürme (artık yemek tarifleri, dondurma, konserve)",
+        "PORSIYON": "Porsiyonlama ve hazırlama (pişirme miktarı, tabağa az koyma)",
+        "AMBALAJ": "Ambalaj ve ürün tasarımı (küçük paket, tazelik göstergesi, yeniden kapanan ambalaj)",
+        "TESVIK": "Teşvik ve geri bildirim (israfı ölçme, ödül, aile hedefi, farkındalık)"
+      }
+    },
+    {
+      "task_id": "T2_paket",
+      "short_id": "T2",
+      "title": "Evde olunmadığında paket teslimatı",
+      "source": "Danışman önerisi",
+      "participant_text": "Bir kişinin, sipariş ettiği paket teslim edilirken evde bulunmaması nedeniyle paketin geri dönmesi, gecikmesi veya kaybolması sorununu düşünün. Kişi evde olmasa da paketin güvenli ve kolay biçimde teslim edilmesini sağlayacak çözümler üretin.",
+      "generation_prompt": "Aşağıdaki problem için çözüm önerileri yaz.\n\nProblem: Bir kişinin, sipariş ettiği paket teslim edilirken evde bulunmaması nedeniyle paketin geri dönmesi, gecikmesi veya kaybolması sorununu düşünün. Kişi evde olmasa da paketin güvenli ve kolay biçimde teslim edilmesini sağlayacak çözümler üretin.\n\nKurallar:\n- 20 öneri yaz.\n- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.\n- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.\n- Türkçe yaz.\n",
+      "taxonomy": {
+        "KUTU": "Konuta bağlı güvenli alan (kilitli kutu, kapı/balkon kutusu, bina posta odası)",
+        "NOKTA": "Alternatif teslim noktası (otomatik dolap, anlaşmalı dükkân, şube)",
+        "ZAMAN": "Zamanlama, iletişim ve yeniden yönlendirme (saat seçimi, canlı takip, adres değiştirme)",
+        "ERISIM": "Yetkili/uzaktan erişim (tek kullanımlık kod, uzaktan kilit açma, araç bagajı)",
+        "SOSYAL": "Komşuluk ve sosyal (komşu, bina görevlisi, gönüllü ağ)",
+        "LOJISTIK": "Lojistik süreç değişikliği (teslimat saatleri, mobil depo, iş yerine teslim, toplu teslimat)",
+        "GUVENLIK": "Güvenlik, kanıt ve sorumluluk (fotoğraf kanıtı, mühürlü ambalaj, sigorta)"
+      }
+    },
+    {
+      "task_id": "T3_enerji",
+      "short_id": "T3",
+      "title": "Evde gereksiz enerji tüketiminin azaltılması",
+      "source": "Danışman önerisi",
+      "participant_text": "Bir evde, kullanılmadığı halde açık kalan ışıklar, cihazlar ve gereksiz ısıtma veya soğutma nedeniyle enerjinin boşa harcanması sorununu düşünün. Günlük konforu belirgin biçimde azaltmadan bu gereksiz tüketimi azaltacak çözümler üretin.",
+      "generation_prompt": "Aşağıdaki problem için çözüm önerileri yaz.\n\nProblem: Bir evde, kullanılmadığı halde açık kalan ışıklar, cihazlar ve gereksiz ısıtma veya soğutma nedeniyle enerjinin boşa harcanması sorununu düşünün. Günlük konforu belirgin biçimde azaltmadan bu gereksiz tüketimi azaltacak çözümler üretin.\n\nKurallar:\n- 20 öneri yaz.\n- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.\n- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.\n- Türkçe yaz.\n",
+      "taxonomy": {
+        "OTOMASYON": "Otomasyon ve sensör (hareket sensörü, zamanlayıcı, akıllı priz/termostat)",
+        "FIZIKSEL": "Fiziksel ortam, donanım ve enerji kaynağı (yalıtım, perde, verimli cihaz, güneş paneli)",
+        "GERIBILDIRIM": "Geri bildirim ve görünürlük (anlık tüketim göstergesi, cihaz bazlı ölçüm)",
+        "DAVRANIS": "Davranışsal yönlendirme ve rutin (çıkış rutini, etiket, varsayılan ayar)",
+        "TESVIK": "Teşvik ve karşılaştırma (ödül, komşu karşılaştırması, aile yarışması)",
+        "ZAMANLAMA": "Kullanım zamanlaması (toplu kullanım, ucuz saatte kullanım, oda bazlı ısıtma)",
+        "ORTAK": "Ortak kullanım (aynı odada toplanma, cihaz paylaşımı, bina ölçeğinde çözüm)"
+      }
+    },
+    {
+      "task_id": "T4_bekleme",
+      "short_id": "T4",
+      "title": "Bekleme deneyiminin iyileştirilmesi",
+      "source": "Danışman önerisi",
+      "participant_text": "İnsanların bir hizmet noktasında işlemlerini yaptırmak için uzun süre sıra beklemek zorunda kalması sorununu düşünün. Personel sayısını veya hizmet kapasitesini artırmadan bekleme deneyimini daha iyi hale getirecek çözümler üretin.",
+      "generation_prompt": "Aşağıdaki problem için çözüm önerileri yaz.\n\nProblem: İnsanların bir hizmet noktasında işlemlerini yaptırmak için uzun süre sıra beklemek zorunda kalması sorununu düşünün. Personel sayısını veya hizmet kapasitesini artırmadan bekleme deneyimini daha iyi hale getirecek çözümler üretin.\n\nKurallar:\n- 20 öneri yaz.\n- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.\n- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.\n- Türkçe yaz.\n",
+      "taxonomy": {
+        "SIRA": "Sıra ve randevu yönetimi (randevu, öncelik grupları, tek kuyruk)",
+        "UZAKTAN": "Uzaktan sıra takibi (SMS/uygulama ile sıra yaklaşınca çağırma)",
+        "BILGI": "Bilgi ve şeffaflık (tahmini süre, ilerleme göstergesi, belge listesi)",
+        "ORTAM": "Fiziksel ortam ve konfor (oturma, ışık, müzik, ikram)",
+        "FAALIYET": "Bekleme sırasında faaliyet (okuma, oyun, şarj, hazırlık videosu)",
+        "SUREC": "Hizmet sürecinin yeniden tasarımı (ön form, self-servis, işlem türüne göre ayırma)",
+        "SOSYAL": "Adalet algısı ve sosyal etkileşim (adil sıra, sıra devri, gönüllü yönlendirici)"
+      }
+    },
+    {
+      "task_id": "T5_kayip_esya",
+      "short_id": "T5",
+      "title": "Günlük eşyaların kaybolmasının önlenmesi",
+      "source": "Alternatif görev",
+      "participant_text": "İnsanların anahtar, cüzdan, kulaklık gibi günlük eşyalarını kaybetmesi veya nereye koyduklarını unutması sorununu düşünün. Eşyaların kaybolmasını önleyecek ya da kaybolduklarında kolayca bulunmalarını sağlayacak çözümler üretin.",
+      "generation_prompt": "Aşağıdaki problem için çözüm önerileri yaz.\n\nProblem: İnsanların anahtar, cüzdan, kulaklık gibi günlük eşyalarını kaybetmesi veya nereye koyduklarını unutması sorununu düşünün. Eşyaların kaybolmasını önleyecek ya da kaybolduklarında kolayca bulunmalarını sağlayacak çözümler üretin.\n\nKurallar:\n- 20 öneri yaz.\n- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.\n- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.\n- Türkçe yaz.\n",
+      "taxonomy": {
+        "YER": "Sabit yer ve fiziksel düzen (kapı yanı tepsi, askı, istasyon)",
+        "TAKIP": "Takip teknolojisi (bluetooth etiket, konum, sesle bulma)",
+        "RUTIN": "Rutin ve kontrol listesi (çıkış kontrolü, sesli teyit)",
+        "TASARIM": "Ürün tasarımı (parlak renk, birbirine bağlanan eşyalar)",
+        "YEDEK": "Yedekleme ve bağımlılığı azaltma (yedek anahtar, dijital anahtar/cüzdan)",
+        "IADE": "İade sistemleri ve sosyal ağ (iletişim etiketi, kayıp-bulunan ağı, ödül)",
+        "UYARI": "Uyarı ve hatırlatma (kapıdan çıkarken uyarı, uzaklaşma alarmı)"
+      }
+    },
+    {
+      "task_id": "T6_hareket",
+      "short_id": "T6",
+      "title": "Masa başında hareketsizliğin azaltılması",
+      "source": "Alternatif görev",
+      "participant_text": "Uzun süre masa başında çalışan veya ders çalışan insanların gün içinde yeterince hareket etmemesi sorununu düşünün. Yaptıkları işi aksatmadan günlük hareketlerini artırmalarını sağlayacak çözümler üretin.",
+      "generation_prompt": "Aşağıdaki problem için çözüm önerileri yaz.\n\nProblem: Uzun süre masa başında çalışan veya ders çalışan insanların gün içinde yeterince hareket etmemesi sorununu düşünün. Yaptıkları işi aksatmadan günlük hareketlerini artırmalarını sağlayacak çözümler üretin.\n\nKurallar:\n- 20 öneri yaz.\n- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.\n- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.\n- Türkçe yaz.\n",
+      "taxonomy": {
+        "ORTAM": "Ortam ve mobilya (ayakta masa, ortak eşyaları uzağa koyma)",
+        "HATIRLATMA": "Hatırlatma ve zamanlama (mola uyarısı, zaman blokları)",
+        "OYUN": "Oyunlaştırma ve rekabet (adım yarışı, rozet, seviye)",
+        "SOSYAL": "Sosyal ve grup (yürüyüş arkadaşı, grup molası)",
+        "SUREC": "İşe/derse hareket katma (yürüyerek toplantı, ayakta telefon)",
+        "TESVIK": "Teşvik ve ödül (ödül, kurumsal teşvik)",
+        "ULASIM": "Ulaşım ve gündelik rota (bir durak önce inme, merdiven)"
+      }
+    },
+    {
+      "task_id": "T7_cop",
+      "short_id": "T7",
+      "title": "Açık alanlara çöp atılmasının azaltılması",
+      "source": "Alternatif görev",
+      "participant_text": "Park ve sokak gibi ortak kullanılan açık alanlara çöp bırakılması sorununu düşünün. Ek temizlik personeli gerektirmeden bu alanlara çöp bırakılmasını azaltacak çözümler üretin.",
+      "generation_prompt": "Aşağıdaki problem için çözüm önerileri yaz.\n\nProblem: Park ve sokak gibi ortak kullanılan açık alanlara çöp bırakılması sorununu düşünün. Ek temizlik personeli gerektirmeden bu alanlara çöp bırakılmasını azaltacak çözümler üretin.\n\nKurallar:\n- 20 öneri yaz.\n- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.\n- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.\n- Türkçe yaz.\n",
+      "taxonomy": {
+        "ALTYAPI": "Çöp kutusu altyapısı (sayı, konum, kapasite, görünürlük)",
+        "DURTME": "Davranışsal dürtme ve eğlenceli tasarım (oyunlu kutu, yönlendirici ayak izi)",
+        "YAPTIRIM": "Denetim ve yaptırım (ceza, kamera, ihbar)",
+        "TESVIK": "Teşvik ve depozito (iade ödülü, puan)",
+        "TOPLULUK": "Topluluk ve gönüllülük (alan sahiplenme, mahalle ekipleri)",
+        "KAYNAK": "Ambalajı kaynakta azaltma (iade edilebilir ambalaj, satıcı sorumluluğu)",
+        "BILGI": "Bilgilendirme ve sosyal norm (norm mesajları, farkındalık)"
+      }
+    },
+    {
+      "task_id": "T8_gurultu",
+      "short_id": "T8",
+      "title": "Ortak kullanım alanlarında gürültünün azaltılması",
+      "source": "Alternatif görev",
+      "participant_text": "Birçok kişinin aynı anda kullandığı kapalı bir ortak alanda konuşma, telefon ve diğer seslerin insanları rahatsız etmesi sorununu düşünün. Kimsenin alanı kullanmasını engellemeden gürültüyü azaltacak çözümler üretin.",
+      "generation_prompt": "Aşağıdaki problem için çözüm önerileri yaz.\n\nProblem: Birçok kişinin aynı anda kullandığı kapalı bir ortak alanda konuşma, telefon ve diğer seslerin insanları rahatsız etmesi sorununu düşünün. Kimsenin alanı kullanmasını engellemeden gürültüyü azaltacak çözümler üretin.\n\nKurallar:\n- 20 öneri yaz.\n- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.\n- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.\n- Türkçe yaz.\n",
+      "taxonomy": {
+        "AKUSTIK": "Akustik ve fiziksel yalıtım (ses emici panel, halı, bölme)",
+        "BOLGE": "Mekânsal bölgeleme (sessiz bölge/konuşma bölgesi, telefon kabini)",
+        "KURAL": "Kurallar ve zaman düzenlemesi (sessiz saatler, kullanım kuralları)",
+        "GERIBILDIRIM": "Ölçüm ve geri bildirim (ses seviyesi göstergesi, uyarı ışığı)",
+        "NORM": "Sosyal norm ve iletişim (işaretler, nazik uyarı kartı, ortak sözleşme)",
+        "MASKELEME": "Kişisel uyum ve sesi maskeleme (kulaklık, beyaz gürültü, arka plan müziği)",
+        "REZERVASYON": "Kullanım planlama ve rezervasyon (oda/masa rezervasyonu, yoğunluk yönetimi)",
+        "TESVIK": "Teşvik ve yaptırım (ödül, uyarı sistemi)"
+      }
+    }
+  ]
+}

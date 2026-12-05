@@ -1,0 +1,239 @@
+# YAPAY ZEKA: ChatGPT
+# GÖREV: T3 – Evde gereksiz enerji tüketiminin azaltılması
+# Prompt dosyası: 02_promptlar/T3_enerji_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 23:33
+SOHBET LİNKİ: https://chatgpt.com/share/6b0201d5-01e4-83ed-a568-13b203a3a768
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Hareket sensörlü aydınlatma:** Koridor, banyo ve antre gibi alanlarda hareket algılanmadığında ışıkları otomatik kapatan sensörler kullanılabilir.
+
+2\. **Akıllı prizler:** Kullanılmayan elektronik cihazların elektrik bağlantısı, akıllı prizler aracılığıyla otomatik olarak kesilebilir.
+
+3\. **Akıllı termostat:** Evde kimse bulunmadığında ısıtma ve soğutma sistemlerinin enerji tüketimini azaltan termostatlar kullanılabilir.
+
+4\. **LED aydınlatma:** Geleneksel ampuller, aynı aydınlatma seviyesini daha düşük enerji tüketimiyle sağlayan LED ampullerle değiştirilebilir.
+
+5\. **Gün ışığından yararlanma:** Ortamın doğal ışık seviyesini algılayan sistemlerle gündüz saatlerinde yapay aydınlatma otomatik olarak azaltılabilir.
+
+6\. **Zaman ayarlı prizler:** Belirli saatlerde kullanılmayan cihazların elektrik tüketimini önlemek için zaman ayarlı prizler kullanılabilir.
+
+7\. **Oda bazlı sıcaklık kontrolü:** Kullanılmayan odaların sıcaklığı, diğer odalardan bağımsız olarak enerji tasarrufu sağlayacak seviyeye getirilebilir.
+
+8\. **Akıllı perde sistemi:** Perdeler, güneş ışığının ısıtma ve soğutma üzerindeki etkisine göre otomatik açılıp kapanabilir.
+
+9\. **Bekleme modu tüketiminin önlenmesi:** Televizyon ve oyun konsolu gibi cihazların bekleme modunda harcadığı elektrik, otomatik güç kesme sistemleriyle azaltılabilir.
+
+10\. **Enerji tüketim takip uygulaması:** Evdeki cihazların elektrik tüketimini gösteren bir mobil uygulamayla gereksiz enerji harcayan cihazlar belirlenebilir.
+
+11\. **Pencere sensörlü klima kontrolü:** Pencere açık bırakıldığında klimanın çalışmasını otomatik durduran sistemler kurulabilir.
+
+12\. **Akıllı evden çıkış modu:** Evden çıkarken tek komutla gereksiz ışıkları ve cihazları kapatan otomasyon sistemi oluşturulabilir.
+
+13\. **Uyku modu otomasyonu:** Belirlenen uyku saatlerinde kullanılmayan ışıkları ve elektronik cihazları otomatik kapatan bir sistem geliştirilebilir.
+
+14\. **Buzdolabı kapak uyarısı:** Buzdolabının kapağı uzun süre açık kaldığında sesli veya mobil bildirim gönderen bir sistem kullanılabilir.
+
+15\. **Verimli cihaz kullanımı:** Eski ve yüksek enerji tüketen elektrikli cihazlar, enerji verimliliği yüksek modellerle değiştirilebilir.
+
+16\. **Akıllı sıcak su kontrolü:** Elektrikli su ısıtıcılarının yalnızca ihtiyaç duyulan saatlerde çalışmasını sağlayan bir kontrol sistemi kurulabilir.
+
+17\. **Kullanıcı alışkanlıklarını öğrenen yapay zekâ:** Ev sakinlerinin günlük rutinlerini öğrenen bir sistem, gereksiz çalışan cihazları otomatik kapatabilir.
+
+18\. **Uzaktan cihaz kontrolü:** Evde açık unutulan ışıklar ve elektronik cihazlar mobil uygulama üzerinden uzaktan kapatılabilir.
+
+19\. **Isı yalıtımının iyileştirilmesi:** Kapı ve pencere kenarlarındaki hava sızıntıları giderilerek ısıtma ve soğutma ihtiyacı azaltılabilir.
+
+20\. **Anlık enerji israfı bildirimi:** Normalden uzun süre açık kalan veya gereksiz enerji tüketen cihazlar tespit edilerek ev sakinlerine otomatik uyarı gönderilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 23:33
+SOHBET LİNKİ: https://chatgpt.com/share/6b0201ef-3cec-83eb-adb9-6a661b4fae8f
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Hareket Sensörlü Aydınlatma:** Koridor, banyo ve antre gibi alanlara hareket sensörleri yerleştirilerek kimse bulunmadığında ışıkların otomatik kapanması sağlanabilir.
+
+2\. **Akıllı Priz Kullanımı:** Televizyon, bilgisayar ve diğer elektronik cihazların kullanılmadıkları zamanlarda elektrik bağlantıları akıllı prizlerle otomatik kesilebilir.
+
+3\. **Programlanabilir Termostat:** Isıtma ve soğutma sistemleri, ev sakinlerinin günlük rutinlerine göre programlanarak gereksiz enerji tüketimi önlenebilir.
+
+4\. **Gün Işığından Yararlanma:** Akıllı perdeler kullanılarak gündüz saatlerinde doğal aydınlatmadan maksimum düzeyde yararlanılabilir.
+
+5\. **Oda Bazlı Sıcaklık Kontrolü:** Her odanın sıcaklığı ayrı ayrı kontrol edilerek kullanılmayan odaların gereksiz yere ısıtılması veya soğutulması engellenebilir.
+
+6\. **Otomatik Uyku Modu:** Bilgisayar, televizyon ve benzeri cihazların belirli bir süre kullanılmadıklarında otomatik olarak düşük enerji tüketen uyku moduna geçmeleri sağlanabilir.
+
+7\. **Akıllı LED Aydınlatma:** Geleneksel ampuller enerji tasarruflu LED ampullerle değiştirilerek aynı aydınlatma düzeyinde daha az elektrik tüketilebilir.
+
+8\. **Pencere Açıklığı Sensörü:** Pencereler açıldığında ısıtma veya klima sistemini geçici olarak durduran sensörler kullanılabilir.
+
+9\. **Evden Çıkış Modu:** Evden çıkarken tek bir düğmeyle gereksiz ışıkları ve seçili elektrikli cihazları kapatan akıllı ev sistemi kurulabilir.
+
+10\. **Enerji Tüketim Takibi:** Akıllı elektrik sayaçları kullanılarak hangi cihazların gereğinden fazla enerji tükettiği belirlenebilir.
+
+11\. **Akıllı Klima Kontrolü:** Klima, ortam sıcaklığı hedeflenen seviyeye ulaştığında enerji tasarrufu moduna otomatik geçecek şekilde ayarlanabilir.
+
+12\. **Zaman Ayarlı Aydınlatma:** Balkon, bahçe ve dış cephe ışıklarının yalnızca ihtiyaç duyulan saatlerde çalışması için zamanlayıcılar kullanılabilir.
+
+13\. **Bekleme Modu Tüketimini Önleme:** Sürekli elektrik tüketen cihazlar anahtarlı priz gruplarına bağlanarak kullanılmadıkları zaman tamamen kapatılabilir.
+
+14\. **Ortam Işığı Sensörü:** Lambaların parlaklığı, ortamda bulunan doğal ışık miktarına göre otomatik ayarlanabilir.
+
+15\. **Akıllı Radyatör Vanaları:** Radyatörlere termostatik vanalar takılarak odalar istenilen sıcaklığa ulaştığında gereksiz ısıtma önlenebilir.
+
+16\. **Kapı ve Pencere Yalıtımı:** Kapı ve pencere kenarlarındaki hava sızıntıları giderilerek ısıtma ve soğutma sistemlerinin daha az çalışması sağlanabilir.
+
+17\. **Kullanım Alışkanlığı Öğrenen Sistem:** Yapay zekâ destekli bir ev otomasyon sistemi, kullanıcıların alışkanlıklarını öğrenerek cihazları ihtiyaç duyulan zamanlarda çalıştırabilir.
+
+18\. **Kullanılmayan Odaların Otomatik Kontrolü:** Varlık sensörleriyle uzun süre boş kalan odaların aydınlatması ve iklimlendirmesi otomatik olarak azaltılabilir.
+
+19\. **Enerji Tasarrufu Bildirimleri:** Mobil uygulama üzerinden gereksiz yere açık kalan cihazlar hakkında kullanıcıya bildirim gönderilebilir.
+
+20\. **Gece Enerji Tasarrufu Senaryosu:** Belirlenen uyku saatlerinde gereksiz ışıkları ve elektronik cihazları otomatik kapatan, konfor için gerekli sistemleri açık tutan bir gece modu oluşturulabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 23:33
+SOHBET LİNKİ: https://chatgpt.com/share/6b020203-674c-83eb-8a31-e1c358fc8354
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Hareket sensörlü aydınlatma:** Koridor, banyo ve antre gibi alanlara hareket sensörleri yerleştirilerek kimse bulunmadığında ışıkların otomatik kapanması sağlanabilir.
+
+2\. **Akıllı priz kullanımı:** Televizyon, bilgisayar ve diğer elektronik cihazlar akıllı prizlerle kontrol edilerek kullanılmadıklarında elektrik tüketmeleri önlenebilir.
+
+3\. **Programlanabilir termostat:** Isıtma ve soğutma sistemleri günlük yaşam alışkanlıklarına göre programlanarak ev boşken gereksiz enerji tüketimi azaltılabilir.
+
+4\. **LED aydınlatmaya geçiş:** Geleneksel ampuller enerji verimli LED ampullerle değiştirilerek aynı aydınlatma kalitesi daha az elektrikle sağlanabilir.
+
+5\. **Oda bazlı sıcaklık kontrolü:** Kullanılmayan odaların sıcaklığı ayrı ayrı ayarlanarak yalnızca ihtiyaç duyulan alanların ısıtılması veya soğutulması sağlanabilir.
+
+6\. **Gün ışığından otomatik yararlanma:** Işık sensörleri kullanılarak yeterli doğal aydınlatma bulunduğunda lambaların parlaklığı otomatik azaltılabilir.
+
+7\. **Akıllı perde sistemi:** Perdeler güneş ışığının yoğunluğuna göre otomatik açılıp kapanarak yazın soğutma, kışın ısıtma ihtiyacı azaltılabilir.
+
+8\. **Evden çıkış senaryosu:** Kapı yakınındaki tek bir düğmeyle gereksiz ışıklar, elektronik cihazlar ve iklimlendirme sistemleri enerji tasarrufu moduna geçirilebilir.
+
+9\. **Bekleme modu tüketimini önleme:** Televizyon ve oyun konsolu gibi cihazların bekleme modunda harcadığı elektrik, otomatik kapanan çoklu prizlerle azaltılabilir.
+
+10\. **Akıllı enerji izleme sistemi:** Elektrik tüketimi cihaz bazında takip edilerek gereksiz enerji harcayan cihazlar belirlenebilir.
+
+11\. **Pencere açıkken klima kontrolü:** Pencere sensörleri sayesinde pencere açıldığında klima otomatik durdurularak gereksiz soğutma veya ısıtma önlenebilir.
+
+12\. **Uyku modu otomasyonu:** Gece belirlenen saatte kullanılmayan ışıkların ve cihazların otomatik kapanması sağlanabilir.
+
+13\. **Enerji tasarruflu cihaz kullanımı:** Eski ve yüksek tüketimli beyaz eşyalar kullanım ömürleri sonunda enerji verimliliği yüksek modellerle değiştirilebilir.
+
+14\. **Isı yalıtımının iyileştirilmesi:** Kapı ve pencere kenarlarındaki hava sızıntıları giderilerek iç ortam sıcaklığının korunması sağlanabilir.
+
+15\. **Akıllı klima zamanlaması:** Klima, kullanıcıların eve geliş saatlerine göre çalışacak şekilde programlanarak gün boyunca gereksiz çalışması önlenebilir.
+
+16\. **Ortam sıcaklığına duyarlı fan:** Vantilatörler sıcaklık sensörleriyle kontrol edilerek yalnızca ihtiyaç duyulduğunda çalıştırılabilir.
+
+17\. **Otomatik ekran kapatma:** Bilgisayar ve televizyon ekranları belirli bir süre kullanılmadığında otomatik kapanacak şekilde ayarlanabilir.
+
+18\. **Enerji tüketimi bildirimleri:** Akıllı telefonlara olağan dışı elektrik tüketimiyle ilgili bildirimler gönderilerek gereksiz çalışan cihazların fark edilmesi sağlanabilir.
+
+19\. **Kullanım alışkanlıklarını öğrenen yapay zekâ:** Yapay zekâ sistemi ev sakinlerinin günlük rutinlerini öğrenerek aydınlatma ve iklimlendirmeyi ihtiyaçlara göre otomatik düzenleyebilir.
+
+20\. **Evde bulunma durumuna göre otomasyon:** Telefonların konum bilgileri kullanılarak evde kimse kalmadığında gereksiz ışıklar ve cihazlar otomatik kapatılabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 23:34
+SOHBET LİNKİ: https://chatgpt.com/share/6b020217-84a8-83eb-a9f8-ba044810792e
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Evin koridor, banyo ve antre gibi alanlarına hareket sensörlü aydınlatmalar yerleştirilerek kimse bulunmadığında ışıkların otomatik kapanması sağlanabilir.
+
+2\. Akıllı prizler kullanılarak televizyon, bilgisayar ve diğer elektronik cihazların kullanılmadıkları saatlerde elektrik tüketmeleri önlenebilir.
+
+3\. Programlanabilir akıllı termostatlar sayesinde evin sıcaklığı günlük yaşam alışkanlıklarına göre otomatik olarak ayarlanabilir.
+
+4\. Odalara yerleştirilen varlık sensörleriyle uzun süre kullanılmayan alanlardaki ısıtma ve soğutma sistemleri otomatik olarak düşük güç moduna geçirilebilir.
+
+5\. Geleneksel ampuller enerji verimliliği yüksek LED ampullerle değiştirilerek aynı aydınlatma düzeyinde daha az elektrik tüketilebilir.
+
+6\. Gün ışığı sensörleri kullanılarak doğal aydınlatmanın yeterli olduğu saatlerde lambaların parlaklığı otomatik olarak azaltılabilir.
+
+7\. Klima sistemlerine açık pencere algılama sensörleri eklenerek pencereler açıkken gereksiz soğutma veya ısıtma yapılması engellenebilir.
+
+8\. Evden çıkıldığında tek komutla gereksiz ışıkları ve cihazları kapatan bir akıllı ev senaryosu oluşturulabilir.
+
+9\. Televizyon ve oyun konsollarında otomatik uyku modu etkinleştirilerek uzun süre işlem yapılmadığında enerji tüketimi azaltılabilir.
+
+10\. Odaların sıcaklıkları bağımsız olarak kontrol edilerek kullanılmayan odaların gereksiz yere ısıtılması önlenebilir.
+
+11\. Akıllı perdeler kullanılarak yaz aylarında yoğun güneş ışığının içeri girmesi azaltılabilir ve klima ihtiyacı düşürülebilir.
+
+12\. Kış aylarında güneş alan pencerelerde perdelerin gündüz otomatik açılması sağlanarak doğal güneş ısısından yararlanılabilir.
+
+13\. Elektrikli su ısıtıcılarında zamanlayıcı kullanılarak suyun yalnızca ihtiyaç duyulan saatlerde ısıtılması sağlanabilir.
+
+14\. Buzdolabının kapısına açık kalma uyarısı veren bir sensör eklenerek gereksiz soğutma kayıpları önlenebilir.
+
+15\. Akıllı enerji takip sistemiyle evdeki cihazların elektrik tüketimleri izlenerek gereksiz enerji harcayan cihazlar tespit edilebilir.
+
+16\. Klima filtrelerinin temizlenmesi için otomatik bakım hatırlatıcıları oluşturularak cihazların verimli çalışması sağlanabilir.
+
+17\. Kapı ve pencere kenarlarındaki hava sızıntıları yalıtım bantlarıyla giderilerek ısıtma ve soğutma kayıpları azaltılabilir.
+
+18\. Elektronik cihazların bekleme modunda harcadıkları enerjiyi kesen otomatik kapanma özellikli priz grupları kullanılabilir.
+
+19\. Kullanıcıların uyku saatlerine göre yatak odası dışındaki gereksiz aydınlatmaları otomatik kapatan bir gece modu oluşturulabilir.
+
+20\. Akıllı ev sistemine elektrik tüketim hedefleri tanımlanarak tüketim belirlenen seviyeyi aştığında kullanıcılara tasarruf önerileri sunulabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 23:34
+SOHBET LİNKİ: https://chatgpt.com/share/6b02022d-d260-83eb-b828-24b575e30d06
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Evin koridor, antre ve merdiven gibi geçiş alanlarına hareket sensörlü aydınlatmalar yerleştirilerek kullanılmadıklarında ışıkların otomatik kapanması sağlanabilir.
+
+2\. Geleneksel ampuller LED ampullerle değiştirilerek aynı aydınlatma düzeyi daha az elektrik tüketimiyle elde edilebilir.
+
+3\. Akıllı prizler kullanılarak televizyon, bilgisayar ve diğer elektronik cihazların kullanılmadıkları zamanlarda elektrik bağlantısı otomatik olarak kesilebilir.
+
+4\. Akıllı termostatlar sayesinde evin sıcaklığı günlük yaşam alışkanlıklarına göre otomatik ayarlanabilir.
+
+5\. Odalara yerleştirilen varlık sensörleri sayesinde uzun süre boş kalan alanlardaki elektrikli cihazlar otomatik olarak kapatılabilir.
+
+6\. Pencerelere takılan açılma sensörleri sayesinde pencere açıkken klima veya ısıtma sisteminin çalışması engellenebilir.
+
+7\. Gün ışığı sensörleri kullanılarak doğal aydınlatmanın yeterli olduğu saatlerde yapay aydınlatma otomatik olarak azaltılabilir.
+
+8\. Akıllı perdeler kullanılarak kışın güneş ışığından daha fazla yararlanılması ve yazın aşırı ısınmanın önlenmesi sağlanabilir.
+
+9\. Isıtma sistemine oda bazlı sıcaklık kontrolü eklenerek kullanılmayan odaların gereksiz yere ısıtılması önlenebilir.
+
+10\. Klima sistemlerine zamanlayıcı eklenerek uyku saatlerinde veya evin boş olduğu zamanlarda gereksiz çalışma engellenebilir.
+
+11\. Evdeki cihazların elektrik tüketimini ölçen akıllı enerji izleme sistemi kurularak yüksek tüketim yapan cihazlar belirlenebilir.
+
+12\. Telefonun konumuna bağlı otomasyon kullanılarak evde kimse kalmadığında gereksiz ışıklar ve uygun cihazlar otomatik kapatılabilir.
+
+13\. Televizyon ve oyun konsollarının otomatik uyku modları etkinleştirilerek uzun süre kullanılmadıklarında enerji tüketimleri azaltılabilir.
+
+14\. Kapı ve pencere kenarlarındaki hava sızıntıları yalıtım malzemeleriyle kapatılarak ısıtma ve soğutma ihtiyacı azaltılabilir.
+
+15\. Akıllı aydınlatma sistemleriyle lambaların parlaklığı ortamın ihtiyacına göre ayarlanarak gereksiz elektrik tüketimi önlenebilir.
+
+16\. Buzdolabının sıcaklık ayarları önerilen seviyelerde tutularak gıdaların korunmasından ödün vermeden gereksiz enerji tüketimi azaltılabilir.
+
+17\. Elektrikli su ısıtıcısında yalnızca ihtiyaç duyulan miktarda su ısıtılarak gereksiz elektrik kullanımı önlenebilir.
+
+18\. Kombi ve klima filtrelerinin düzenli bakım ve temizliği yapılarak cihazların daha verimli çalışması sağlanabilir.
+
+19\. Evde tek komutla etkinleştirilen bir gece modu oluşturularak uyku sırasında ihtiyaç duyulmayan aydınlatmalar ve cihazlar kapatılabilir.
+
+20\. Yapay zekâ destekli bir ev enerji yönetim sistemi kullanılarak geçmiş tüketim alışkanlıkları analiz edilebilir ve konforu koruyan otomatik tasarruf kararları alınabilir.
+--- CEVAP BİTİŞ ---

@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Claude
+# GÖREV: T5 – Günlük eşyaların kaybolmasının önlenmesi
+# Prompt dosyası: 02_promptlar/T5_kayip_esya_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.08
+SOHBET LİNKİ: https://claude.ai/share/850a5304-76ed-4655-a969-2740804c9dc8
+
+--- CEVAP BAŞLANGIÇ ---
+1. Anahtar, cüzdan ve kulaklığa takılan Bluetooth takip cihazlarıyla eşyaların konumu telefondan anlık görülebilir.
+2. Kapı girişine konan bir "eşya istasyonu" (kase, askı ya da tepsi), her gün eşyaların aynı yere bırakılmasını alışkanlık hâline getirir.
+3. Telefon, takip cihazı takılı eşyadan belirli bir mesafe uzaklaşınca uyarı verirse eşya geride unutulmaz.
+4. Akıllı ev asistanına "Anahtarlarım nerede?" diye sorulduğunda eşyanın son konumunu söyleyen bir özellik eklenebilir.
+5. Kapının yanındaki akıllı ayna, dışarı çıkarken yanınızda olmayan eşyaları ekranda gösterebilir.
+6. Yerleşik takip çipi olan cüzdan ve anahtarlıklar, ayrı bir cihaz taşıma gereğini ortadan kaldırır.
+7. Kulaklık kutularına eklenen küçük hoparlör, uzaktan çaldırılınca kutunun yerini sesle belli eder.
+8. Parlak renkli ya da fosforlu kılıf ve anahtarlıklar, eşyaların karanlıkta veya dağınık ortamda kolayca görülmesini sağlar.
+9. Evden çıkarken kapıya dokunarak "anahtar, cüzdan, telefon" diye sayma alışkanlığı unutkanlığı azaltır.
+10. Eşyaya yapıştırılan QR kodlu etiket, bulan kişinin sahibine telefon numarasını görmeden mesaj atmasını sağlar.
+11. Topluluk tabanlı bir takip ağı, kaybolan eşyanın yakınından geçen başka kullanıcıların telefonları aracılığıyla konum bildirebilir.
+12. Mıknatıslı anahtar askısı, anahtarın elden bırakıldığı anda kendiliğinden yerine yapışmasını kolaylaştırır.
+13. Çanta içine dikilen, her eşyaya ayrılmış sabit cepler, eşyaların çantada kaybolmasını önler.
+14. Telefonun eşyayı en son nerede ve ne zaman algıladığını gösteren bir zaman çizelgesi, geriye dönük arama yapmayı kolaylaştırır.
+15. Kablosuz şarj tabanlı bir giriş tepsisi, eşyaların hem şarj olmasını hem de her gün aynı yere bırakılmasını sağlar.
+16. Akıllı saatin titreyerek eşyanın geride kaldığını haber vermesi, telefon cepteyken bile uyarıyı fark ettirir.
+17. Ev içi kameralarla çalışan bir yapay zekâ, eşyanın en son görüldüğü yeri kayıttan bulup gösterebilir.
+18. Cüzdan yerine telefondaki dijital kart ve kimlikleri kullanmak, taşınması gereken eşya sayısını azaltır.
+19. Ultra geniş bant (UWB) destekli takip cihazları, eşyanın oda içindeki yönünü ve mesafesini santimetre hassasiyetinde gösterir.
+20. Kafe, otobüs gibi sık eşya unutulan yerler için ortak bir dijital kayıp eşya platformu, bulunan eşyaların sahipleriyle hızlıca buluşmasını sağlar.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.09
+SOHBET LİNKİ: https://claude.ai/share/f3869306-ca21-493f-a128-ee09272abe43
+
+--- CEVAP BAŞLANGIÇ ---
+1. Anahtarlığa, cüzdana ve kulaklık kutusuna Bluetooth takip cihazı (AirTag, Galaxy SmartTag gibi) takarak telefondan konumlarını görün.
+2. Kapı girişine sabit bir "anahtar ve cüzdan tepsisi" koyun ve eve girer girmez eşyaları yalnızca oraya bırakın.
+3. Kulaklık kutusu telefondan belirli bir mesafe uzaklaştığında telefona uyarı gönderen "geride bırakma bildirimi" özelliğini açın.
+4. Evden çıkmadan önce "telefon, anahtar, cüzdan, kulaklık" diye dört parmakla sayma alışkanlığı edinin.
+5. Kapının iç yüzüne, çıkarken mutlaka göreceğiniz yere kısa bir kontrol listesi asın.
+6. Kartlık ile anahtarlığı tek parça hâline getiren bir ürün kullanarak takip edilecek eşya sayısını azaltın.
+7. Yedek anahtarı güvendiğiniz bir komşuda ya da şifreli bir anahtar kutusunda saklayın.
+8. Anahtar ve kartların yerini tamamen ortadan kaldırmak için akıllı kilit ve telefonla temassız ödeme kullanın.
+9. Montun, çantanın ve sırt çantasının hep aynı cebini belirli bir eşyaya ayırın.
+10. Sık kaybolan eşyalara parlak renkli etiket ya da büyük bir anahtarlık takarak dağınıklık içinde kolay görünmelerini sağlayın.
+11. Eşyalara telefon numaranızı ya da QR kodlu bir "bulunursa iletişime geçin" etiketi yapıştırarak bulan kişinin size ulaşmasını kolaylaştırın.
+12. Kapı girişine, anahtar yuvasında anahtar yokken çıkışta sesli uyarı veren akıllı bir anahtar askısı koyun.
+13. Bir eşyayı alışılmadık bir yere koyduğunuzda "anahtarı mutfak tezgâhına koydum" diye yüksek sesle söyleyerek hafızanızı güçlendirin.
+14. Kafe veya ofis gibi yerlerde masaya koyduğunuz eşyaların fotoğrafını çekin, kalkarken fotoğrafa bakarak kontrol edin.
+15. Mekândan kalkarken arkanıza dönüp oturduğunuz yere bakmayı alışkanlık hâline getirin.
+16. Cüzdanınızdaki kartların ve belgelerin listesini ve bankaların iletişim bilgilerini güvenli bir yerde saklayın ki kaybolursa hemen bloke edebilesiniz.
+17. Telefona kayıp eşya bildiren bir sesli asistan rutini kurun; "anahtarım nerede" dediğinizde takip cihazı ses çıkarsın.
+18. Kulaklık ve küçük eşyalar için çantanın içinde fermuarlı, sabit bir bölme kullanın.
+19. Evi haftada bir kez kısa bir sürede toplayarak eşyaların dağınıklık altında kaybolma ihtimalini azaltın.
+20. Akıllı saatinize "telefonu bul" ve "kulaklığı bul" kısayolları ekleyerek eşyalarınızı tek dokunuşla öttürün.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.09
+SOHBET LİNKİ: https://claude.ai/share/b098c696-f495-4ba5-8e05-355c65ddd8ef
+
+--- CEVAP BAŞLANGIÇ ---
+1. Anahtarlık, cüzdan ve kulaklık kutusuna Bluetooth takip cihazı (ör. AirTag, Tile) takarak eşyaların yerini telefondan görün.
+2. Kapının yanına sabit bir "eşya istasyonu" (tepsi, kase veya askı) koyup eve girer girmez anahtar, cüzdan ve kulaklığı oraya bırakmayı alışkanlık hâline getirin.
+3. Telefondan uzaklaşınca uyarı veren "ayrılma bildirimi" özelliğini açın; eşya geride kalırsa telefon hemen uyarsın.
+4. Kapıdan çıkmadan önce "telefon, anahtar, cüzdan, kulaklık" diye kısa bir kontrol cümlesi söyleyin.
+5. Kapının iç tarafına, çıkarken mutlaka göreceğiniz bir kontrol listesi asın.
+6. Anahtarlığa parlak renkli, büyük bir süs takarak çanta içinde ve dağınık ortamlarda kolay fark edilmesini sağlayın.
+7. Kulaklık kutusunu ve cüzdanı çantada hep aynı, ayrılmış cebe koyun.
+8. Kulaklıkların telefondaki "bul" özelliğini (ör. Bul uygulaması, Find My Device) açık tutup kaybolunca sesli uyarı çaldırın.
+9. Cüzdana kartvizit boyutunda bir Bluetooth takip kartı yerleştirin.
+10. Anahtarı manyetik bir askıyla buzdolabı veya kapı gibi sabit bir yüzeye asın.
+11. Eşyalara iletişim bilgisi içeren bir etiket veya QR kod ekleyerek bulan kişinin size ulaşmasını sağlayın.
+12. Yedek anahtarı güvendiğiniz bir komşuya veya şifreli bir anahtar kutusuna bırakın.
+13. Anahtarlı kilit yerine şifreli ya da parmak izli akıllı kilit kullanarak anahtar ihtiyacını ortadan kaldırın.
+14. Fiziksel cüzdan yerine telefondaki dijital cüzdanı ve temassız ödemeyi kullanarak taşınan eşya sayısını azaltın.
+15. Eşyayı alışılmadık bir yere bıraktığınızda telefonla fotoğrafını çekin veya sesli not alın.
+16. Akıllı ev asistanına "Anahtarı çekmeceye koydum" deyip sonradan nerede olduğunu ona sorun.
+17. Kulaklıkları boyna takılan bir kordonla birbirine bağlayarak tek tekinin düşüp kaybolmasını önleyin.
+18. Anahtarlığı bir karabinayla çantaya veya kemer halkasına sabitleyin.
+19. Çantayı değiştirirken içindekileri tek seferde aktarabilmek için tüm küçük eşyaları bir çanta düzenleyici kesesinde tutun.
+20. Kaybolan eşyayı ararken son kullandığınız yerden geriye doğru adımlarınızı izleyin ve en sık bulunduğu yerlerden oluşan bir "önce buraya bak" listesi tutun.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.09
+SOHBET LİNKİ: https://claude.ai/share/eda81be5-d59c-4b0c-a3d5-b283117cb011
+
+--- CEVAP BAŞLANGIÇ ---
+1. Anahtar, cüzdan ve kulaklığa Bluetooth takip cihazı (AirTag, SmartTag gibi) takarak telefondan konumlarını görün.
+2. Kapının yanına sabit bir "eşya istasyonu" kurun ve eve girer girmez tüm eşyaları oraya bırakmayı alışkanlık hâline getirin.
+3. Telefonla eşya arasındaki bağlantı koptuğunda uyarı veren "geride bırakma" bildirimini açın.
+4. Kapı kapandığında anahtarın yanınızda olup olmadığını algılayıp sesli uyarı veren akıllı bir kapı sensörü kullanın.
+5. Kulaklık kutusu gibi küçük eşyalara uygulamadan çaldırılabilen ses çıkarma özelliği ekleyin.
+6. Anahtarlıkları parlak renkli veya fosforlu seçerek eşyaların karanlıkta ve dağınık ortamda kolayca görülmesini sağlayın.
+7. Çıkmadan önce kapıya "telefon, anahtar, cüzdan" yazan küçük bir kontrol listesi asın.
+8. Cüzdana, bulan kişinin size ulaşabileceği bir QR kod veya iletişim kartı koyun.
+9. Sık kaybolan eşyaların her birinden yedek (yedek anahtar, ikinci şarj kablosu) bulundurun.
+10. Bir eşyayı alışılmadık bir yere koyduğunuzda yüksek sesle "anahtarı mutfak çekmecesine koydum" diyerek hafızanızı güçlendirin.
+11. Eşyayı bir yere bıraktığınızda fotoğrafını çekip özel bir albümde saklayın.
+12. Kıyafet ve çantalarda her eşya için hep aynı cebi kullanma kuralı belirleyin.
+13. Anahtar, cüzdan ve kartları tek bir bütünleşik cüzdan-anahtarlıkta birleştirerek takip edilecek eşya sayısını azaltın.
+14. Fiziksel cüzdan yerine telefona tanımlı dijital kart ve kimlik kullanarak kaybedilecek eşya sayısını düşürün.
+15. Kapıda fiziksel anahtar yerine şifreli veya parmak izli akıllı kilit kullanın.
+16. Duvara manyetik bir anahtar tutucu monte ederek anahtarları görünür ve sabit bir noktada tutun.
+17. Kulaklıkları birbirine bağlayan mıknatıslı boyun askısı kullanarak tekinin düşüp kaybolmasını önleyin.
+18. Takip cihazlarını aile üyeleriyle paylaşarak eşya kaybolduğunda herkesin aramaya katılabilmesini sağlayın.
+19. Akıllı ev asistanına "anahtarım nerede?" diye sorduğunuzda takip cihazını çaldırmasını sağlayan bir komut tanımlayın.
+20. Kafe, ofis gibi sık gidilen yerlerden kalkarken masaya bakıp "telefon, cüzdan, anahtar" diye son kontrol yapmayı alışkanlık hâline getirin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.10
+SOHBET LİNKİ: https://claude.ai/share/2a1813e0-9574-4357-8b10-c103f523fe1b
+
+--- CEVAP BAŞLANGIÇ ---
+1. Anahtar, cüzdan ve kulaklığa Bluetooth takip cihazı (AirTag, Tile gibi) takın; eşyayı telefondan haritada görün ya da çaldırarak bulun.
+2. Kapının hemen yanına bir "kalkış istasyonu" kurun: anahtar, cüzdan ve kulaklık için ayrı bölmeleri olan bir tepsi ya da duvar askısı kullanın.
+3. Telefon, eşyadan belirli bir mesafe uzaklaştığında "geride bıraktın" uyarısı versin.
+4. Evden çıkarken "telefon, anahtar, cüzdan, kulaklık" diye sesli sayarak kısa bir kontrol alışkanlığı edinin.
+5. Her eşyayı yalnızca tek bir sabit yerde tutun ve onu başka bir yere bırakmamayı kural hâline getirin.
+6. Kapı çıkışına bir NFC etiketi yapıştırın; telefonu dokundurduğunuzda yanınıza almanız gerekenlerin listesi ekrana gelsin.
+7. Anahtarları ve küçük eşyaları parlak renkli, kolay görünen kılıf, anahtarlık veya etiketlerle işaretleyin.
+8. Cüzdanın içine, iletişim bilgilerinizi taşıyan bir QR kod kartı koyun; bulan kişi size kolayca ulaşabilsin.
+9. Anahtarlığa ıslık ya da el çırpma sesine bip sesiyle cevap veren bir bulucu takın.
+10. Kulaklık kutusu için çantanızda veya montunuzda yalnızca ona ayrılmış, fermuarlı bir cep belirleyin.
+11. Cüzdan yerine telefon kılıfına takılan bir kartlık kullanarak taşıdığınız eşya sayısını azaltın.
+12. Anahtar yerine şifreli veya parmak izli akıllı kilit kullanarak anahtar taşıma ihtiyacını ortadan kaldırın.
+13. Yedek anahtarı güvendiğiniz bir komşuya ya da şifreli bir anahtar kasasına bırakın.
+14. Eşyayı bir yere koyarken "anahtarı mutfak tezgâhına koydum" gibi yüksek sesle söyleyin; bu, hafızanızda yer etmesini kolaylaştırır.
+15. Konum bazlı hatırlatıcı kurun: evden, işyerinden veya kafeden ayrılırken telefon "kulaklığını aldın mı?" diye sorsun.
+16. Kulaklık kutusunu da kayıp modunda takip edilebilen, son bağlantı konumunu kaydeden modellerden seçin.
+17. Anahtarlığa karanlıkta parlayan ya da ışık yansıtan bir aksesuar ekleyin; çanta içinde veya loş ortamda kolayca görünsün.
+18. Her akşam bütün eşyaları "kalkış istasyonunda" toplayan iki dakikalık bir düzen rutini oluşturun.
+19. Mahallenin veya apartmanın ortak "kayıp eşya" mesaj grubuna katılarak bulunan eşyaların hızla sahibine ulaşmasını sağlayın.
+20. Sık kaybettiğiniz eşyanın aynısından bir yedek edinin, böylece asıl eşyayı ararken gününüz aksamasın.
+--- CEVAP BİTİŞ ---

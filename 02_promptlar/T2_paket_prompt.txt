@@ -1,0 +1,9 @@
+Aşağıdaki problem için çözüm önerileri yaz.
+
+Problem: Bir kişinin, sipariş ettiği paket teslim edilirken evde bulunmaması nedeniyle paketin geri dönmesi, gecikmesi veya kaybolması sorununu düşünün. Kişi evde olmasa da paketin güvenli ve kolay biçimde teslim edilmesini sağlayacak çözümler üretin.
+
+Kurallar:
+- 20 öneri yaz.
+- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.
+- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.
+- Türkçe yaz.

@@ -1,0 +1,9 @@
+Aşağıdaki problem için çözüm önerileri yaz.
+
+Problem: İnsanların anahtar, cüzdan, kulaklık gibi günlük eşyalarını kaybetmesi veya nereye koyduklarını unutması sorununu düşünün. Eşyaların kaybolmasını önleyecek ya da kaybolduklarında kolayca bulunmalarını sağlayacak çözümler üretin.
+
+Kurallar:
+- 20 öneri yaz.
+- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.
+- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.
+- Türkçe yaz.

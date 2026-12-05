@@ -1,0 +1,239 @@
+# YAPAY ZEKA: ChatGPT
+# GÖREV: T5 – Günlük eşyaların kaybolmasının önlenmesi
+# Prompt dosyası: 02_promptlar/T5_kayip_esya_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:44
+SOHBET LİNKİ: https://chatgpt.com/share/6b029016-67ac-83ed-8582-814295106391
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Anahtar, cüzdan ve kulaklık gibi eşyalara Bluetooth takip cihazları takılarak telefon üzerinden konumları belirlenebilir.
+
+2\. Ev girişine günlük kullanılan eşyalar için özel bir yerleştirme kutusu konulabilir.
+
+3\. Eşyaların unutulmasını önlemek amacıyla evden çıkarken kontrol edilecek dijital bir hatırlatma listesi oluşturulabilir.
+
+4\. Telefon ile eşya arasındaki mesafe belirli bir sınırı aştığında otomatik uyarı veren sistemler kullanılabilir.
+
+5\. Anahtarlıklara sesli uyarı özelliği eklenerek telefon uygulaması üzerinden ses çıkarmaları sağlanabilir.
+
+6\. Günlük eşyaların üzerine QR kodlu etiketler yapıştırılarak bulan kişilerin sahiplerine ulaşması kolaylaştırılabilir.
+
+7\. Evde eşyaların bırakıldığı alanları izleyen akıllı kameralar sayesinde son konumları tespit edilebilir.
+
+8\. Cüzdan ve anahtarlar için kablosuz takip özelliği bulunan akıllı saklama bölmeleri tasarlanabilir.
+
+9\. Eşyaların son bırakıldığı yerin fotoğrafını kaydeden bir mobil uygulama geliştirilebilir.
+
+10\. Sık kullanılan eşyalar için renkli ve dikkat çekici kılıflar kullanılarak fark edilmeleri kolaylaştırılabilir.
+
+11\. Anahtarların kaybolmasını önlemek için çanta veya kemere bağlanabilen geri çekilebilir anahtarlıklar kullanılabilir.
+
+12\. Eşyaların konumunu ev içinde belirlemek amacıyla Bluetooth sinyallerini algılayan sabit alıcılar yerleştirilebilir.
+
+13\. Kullanıcıya her akşam önemli eşyalarını kontrol etmesini hatırlatan otomatik bildirim sistemi oluşturulabilir.
+
+14\. Kulaklık kutularına açıldığında telefonla bağlantı kuran ve konum bildiren takip modülleri eklenebilir.
+
+15\. Günlük kullanılan eşyaların belirli noktalara yerleştirilmesini kolaylaştıran manyetik tutucular tasarlanabilir.
+
+16\. Kaybolan eşyaların bulunmasını kolaylaştırmak için sesli komutlarla çalışan akıllı ev asistanlarından yararlanılabilir.
+
+17\. Cüzdanlara ince yapılı GPS veya uygun başka bir konum takip teknolojisi içeren kartlar yerleştirilebilir.
+
+18\. Eşyaların belirlenen saklama alanında bulunup bulunmadığını algılayan sensörlü kontrol panelleri geliştirilebilir.
+
+19\. Eşyaların en son nerede kullanıldığını kullanıcı alışkanlıklarına göre tahmin eden yapay zekâ destekli bir uygulama tasarlanabilir.
+
+20\. Ortak kullanım alanlarında kaybolan eşyaların sahipleriyle eşleştirilmesini sağlayan dijital kayıp eşya platformu oluşturulabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:45
+SOHBET LİNKİ: https://chatgpt.com/share/6b029045-4544-83eb-b734-0784cd45a4de
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Anahtar, cüzdan ve kulaklık gibi eşyalara Bluetooth takip cihazları takılarak telefon üzerinden konumlarının bulunması sağlanabilir.
+
+2\. Ev girişine anahtar, cüzdan ve diğer günlük eşyalar için özel bölmeleri olan bir düzenleyici yerleştirilebilir.
+
+3\. Eşyaların üzerine yerleştirilen küçük sesli alarmlar, telefon uygulamasından etkinleştirilerek kayıp eşyaların bulunmasını kolaylaştırabilir.
+
+4\. Evden çıkarken gerekli eşyaları hatırlatan akıllı bir kapı sensörü geliştirilebilir.
+
+5\. Günlük eşyaların son bırakıldığı konumu otomatik kaydeden bir mobil uygulama tasarlanabilir.
+
+6\. Cüzdan ve anahtar gibi eşyalara QR kodlu etiketler eklenerek bulan kişilerin sahiplerine ulaşması sağlanabilir.
+
+7\. Sık kullanılan eşyalar için evde renklerle işaretlenmiş sabit saklama alanları oluşturulabilir.
+
+8\. Eşya sahibinden belirli bir mesafeden fazla uzaklaştığında telefonuna uyarı gönderen bir sistem kullanılabilir.
+
+9\. Anahtarlara karanlıkta parlayan fosforlu aksesuarlar takılarak görünürlükleri artırılabilir.
+
+10\. Günlük eşyaların yerini sesli komutlarla sorgulamaya imkân veren bir akıllı asistan geliştirilebilir.
+
+11\. Eşyaların üzerine yapıştırılan NFC etiketleriyle saklama konumlarının telefon üzerinden kaydedilmesi sağlanabilir.
+
+12\. Anahtar ve cüzdan için kablosuz bağlantıyla doluluk durumunu algılayan akıllı bir saklama kutusu tasarlanabilir.
+
+13\. Telefon kamerasıyla evdeki eşyaları tanıyıp konumlarını kaydeden yapay zekâ destekli bir uygulama geliştirilebilir.
+
+14\. Çantalara günlük eşyalar için ayrı ve kolay erişilebilir bölmeler eklenebilir.
+
+15\. Eşyaların unutulmasını önlemek amacıyla kullanıcıların günlük çıkış saatlerinde otomatik kontrol listesi bildirimleri gönderilebilir.
+
+16\. Kaybolan eşyaların yakındaki kullanıcıların cihazları aracılığıyla anonim olarak tespit edilmesini sağlayan ortak bir takip ağı oluşturulabilir.
+
+17\. Anahtar ve cüzdan gibi eşyaların üzerine kişiye özel iletişim bilgileri içeren dayanıklı etiketler yerleştirilebilir.
+
+18\. Evdeki önemli eşyaların yerleştirildiği noktaları algılayıp eksik olanları gösteren akıllı bir kontrol paneli geliştirilebilir.
+
+19\. Kulaklık kutularına, belirli bir süre kullanılmadığında son bilinen konumunu bildiren bir takip özelliği eklenebilir.
+
+20\. Günlük eşyaların konumlarını ve en son ne zaman kullanıldıklarını gösteren dijital bir eşya envanteri uygulaması geliştirilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:45
+SOHBET LİNKİ: https://chatgpt.com/share/6b02905b-d108-83ed-9375-421c8df64298
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Anahtar, cüzdan ve kulaklık gibi eşyalara Bluetooth takip cihazları takılarak telefon üzerinden konumları görüntülenebilir.
+
+2\. Ev girişine anahtar, cüzdan ve diğer günlük eşyalar için özel bölmeleri olan bir düzenleme istasyonu yerleştirilebilir.
+
+3\. Eşyaların üzerine takılan küçük sesli alıcılar, telefon uygulamasından gönderilen komutla alarm çalarak bulunmalarını sağlayabilir.
+
+4\. Kapı girişine yerleştirilen akıllı sensörler, evden çıkarken önemli eşyaların eksik olduğunu kullanıcıya bildirebilir.
+
+5\. Eşyaların son bırakıldığı yerleri kaydeden sesli komut destekli bir mobil uygulama geliştirilebilir.
+
+6\. Cüzdan ve çantalara yerleştirilen GPS takip cihazları, kaybolan eşyaların harita üzerinden bulunmasını sağlayabilir.
+
+7\. Sık kullanılan eşyaların üzerine QR kodlar eklenerek bulan kişilerin sahibine güvenli biçimde ulaşması sağlanabilir.
+
+8\. Akıllı saatler, kullanıcının önemli eşyalarından belirli bir mesafeden fazla uzaklaşması durumunda titreşimle uyarı verebilir.
+
+9\. Evdeki kameralarla çalışan yapay zekâ sistemi, eşyaların en son nerede görüldüğünü belirleyebilir.
+
+10\. Anahtar ve cüzdanlar için kablosuz şarj özellikli akıllı saklama kutuları tasarlanabilir.
+
+11\. Eşyaların üzerine karanlıkta parlayan fosforlu etiketler yapıştırılarak gece kolayca bulunmaları sağlanabilir.
+
+12\. Telefon uygulaması, kullanıcının günlük eşya kontrol alışkanlıklarını analiz ederek kişiselleştirilmiş hatırlatmalar gönderebilir.
+
+13\. Çantalara, önemli eşyaların yerleştirilip yerleştirilmediğini algılayan RFID okuyucular entegre edilebilir.
+
+14\. Kaybolan eşyaların bulunmasını kolaylaştırmak için artırılmış gerçeklik teknolojisiyle telefon ekranında yönlendirme işaretleri gösterilebilir.
+
+15\. Evde belirlenen eşya saklama noktalarına basınç sensörleri yerleştirilerek eşyaların yerinde olup olmadığı kontrol edilebilir.
+
+16\. Anahtar ve kulaklık gibi küçük eşyalar için kıyafetlere veya çantalara sabitlenebilen manyetik tutucular geliştirilebilir.
+
+17\. Kullanıcıların eşyalarını kaybettiklerinde çevredeki kişilere anonim bildirim gönderebilecekleri bir yardımlaşma uygulaması oluşturulabilir.
+
+18\. Ev içerisinde Bluetooth sinyal gücünü analiz eden bir sistem, kayıp eşyanın bulunduğu odanın tahmin edilmesini sağlayabilir.
+
+19\. Günlük kullanılan eşyalar için renk kodlu saklama bölmeleri oluşturularak her eşyanın kolayca hatırlanan sabit bir yeri olması sağlanabilir.
+
+20\. Evden çıkış rutinine entegre edilen sesli asistan, kullanıcıya anahtar, cüzdan ve kulaklığını kontrol etmesini hatırlatabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:45
+SOHBET LİNKİ: https://chatgpt.com/share/6b029072-3510-83eb-bf87-c50346ab2310
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Anahtar, cüzdan ve kulaklık gibi eşyalara Bluetooth takip cihazları takılarak telefon üzerinden konumları belirlenebilir.
+
+2\. Ev girişine anahtar, cüzdan ve diğer günlük eşyalar için özel bölmeleri bulunan bir düzenleyici yerleştirilebilir.
+
+3\. Eşyaların üzerine sesli komutla çalışan küçük alarm cihazları takılarak kaybolduklarında ses çıkarmaları sağlanabilir.
+
+4\. Telefon kamerasıyla eşyaların son bırakıldığı yerleri kaydeden yapay zekâ destekli bir uygulama geliştirilebilir.
+
+5\. Evden çıkarken gerekli eşyaların yanınızda olup olmadığını kontrol eden akıllı kapı sensörleri kullanılabilir.
+
+6\. Cüzdan ve anahtarların unutulmasını önlemek için telefona belirli saatlerde otomatik hatırlatmalar gönderilebilir.
+
+7\. Sık kaybolan eşyaların üzerine QR kodlu etiketler yapıştırılarak bulan kişinin sahibine ulaşması sağlanabilir.
+
+8\. Eşyaların belirlenen güvenli alanın dışına çıkması durumunda telefona anlık bildirim gönderen bir sistem geliştirilebilir.
+
+9\. Anahtar ve cüzdanların çantalara sabitlenmesini sağlayan geri çekilebilir bağlantı mekanizmaları kullanılabilir.
+
+10\. Eşyaların yerini karanlıkta kolayca bulmak için ışıklı anahtarlıklar ve fosforlu etiketler kullanılabilir.
+
+11\. Evdeki eşyaların konumlarını algılayan RFID tabanlı bir takip sistemi kurulabilir.
+
+12\. Kullanıcıların eşyalarını bıraktıkları yerleri sesli not olarak kaydedebilecekleri bir mobil uygulama geliştirilebilir.
+
+13\. Günlük kullanılan eşyaların konulduğu bölmelere ağırlık sensörleri yerleştirilerek eksik eşyalar tespit edilebilir.
+
+14\. Anahtar ve kulaklık gibi küçük eşyaların giysilere tutturulmasını sağlayan mıknatıslı aksesuarlar tasarlanabilir.
+
+15\. Akıllı saat üzerinden kayıp eşyaların takip cihazlarını titreşim veya ses yoluyla etkinleştiren bir özellik geliştirilebilir.
+
+16\. Eşyaların en son hangi odada görüldüğünü belirleyen kamera destekli bir ev içi takip sistemi oluşturulabilir.
+
+17\. Kullanıcıların günlük eşyalarını her zaman aynı yere bırakmalarını teşvik eden puan ve ödül sistemi içeren bir uygulama geliştirilebilir.
+
+18\. Cüzdan, anahtar ve kulaklıkların yerleştirildiğinde otomatik olarak kayıt altına alındığı akıllı saklama kutuları tasarlanabilir.
+
+19\. Kaybolan eşyaları bulan kişilerin anonim biçimde sahiplerine haber verebildiği mahalle tabanlı bir dijital eşya bulma platformu kurulabilir.
+
+20\. Eşyaların son konumlarını ve hareket geçmişlerini analiz ederek muhtemel kayıp yerlerini tahmin eden yapay zekâ destekli bir sistem geliştirilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:46
+SOHBET LİNKİ: https://chatgpt.com/share/6b02908a-d7b4-83ed-90be-d22195b17284
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Anahtar, cüzdan ve kulaklık gibi eşyalara Bluetooth takip cihazları takılarak telefon üzerinden konumları belirlenebilir.
+
+2\. Evin girişine günlük eşyalar için özel bölmeleri bulunan bir düzenleyici yerleştirilebilir.
+
+3\. Eşyalar belirlenen alanların dışına çıkarıldığında sesli uyarı veren akıllı sensörler kullanılabilir.
+
+4\. Telefon kamerasıyla eşyaların en son bırakıldığı yerin fotoğrafını kaydeden bir uygulama geliştirilebilir.
+
+5\. Günlük eşyaların üzerine yapıştırılan QR kodlar sayesinde bulan kişilerin sahiplerine ulaşması sağlanabilir.
+
+6\. Anahtar ve cüzdanların unutulmasını önlemek için kapı açıldığında eksik eşyaları bildiren akıllı bir sistem kurulabilir.
+
+7\. Sesli komutlarla etkinleştirilen küçük alarmlar sayesinde kaybolan eşyaların ses çıkararak bulunması sağlanabilir.
+
+8\. Eşyaların son görüldüğü konumu otomatik kaydeden yapay zekâ destekli bir mobil uygulama geliştirilebilir.
+
+9\. Cüzdan ve anahtar gibi eşyaların üzerine karanlıkta parlayan fosforlu kaplamalar eklenebilir.
+
+10\. Günlük eşyaların kıyafetlere veya çantalara sabitlenmesini sağlayan geri çekilebilir bağlantı ipleri kullanılabilir.
+
+11\. Evdeki kameraların görüntülerini analiz ederek kayıp eşyaların yerini tespit eden bir görüntü işleme sistemi geliştirilebilir.
+
+12\. Eşyaların belirlenen süre boyunca hareket etmemesi durumunda son konumlarını hatırlatan bildirimler gönderilebilir.
+
+13\. Çanta ve ceplere yerleştirilen ağırlık sensörleriyle önemli bir eşyanın eksik olduğu anlaşılabilir.
+
+14\. Eşyaların konulduğu yüzeylere kablosuz tanımlama teknolojisi kullanılarak otomatik kayıt yapan RFID okuyucular yerleştirilebilir.
+
+15\. Kullanıcıların sık kaybettikleri eşyalar için günlük kontrol listesi oluşturan bir mobil uygulama hazırlanabilir.
+
+16\. Akıllı saat ile eşleştirilen eşyalar belirli bir mesafeden uzaklaştığında titreşimli uyarı gönderilebilir.
+
+17\. Evdeki eşyaların bulunduğu konumları artırılmış gerçeklik teknolojisiyle telefon ekranında gösteren bir sistem geliştirilebilir.
+
+18\. Anahtarların kolayca bulunabilmesi için belirli bir ıslık sesine tepki veren sesli anahtarlıklar tasarlanabilir.
+
+19\. Kullanıcıların eşya bırakma alışkanlıklarını analiz ederek en olası kayıp noktalarını öneren bir yapay zekâ asistanı geliştirilebilir.
+
+20\. Eşyaların üzerine yerleştirilen NFC etiketleri sayesinde kullanıcıların telefonlarını dokundurarak eşyanın bırakıldığı konumu kaydetmeleri sağlanabilir.
+--- CEVAP BİTİŞ ---

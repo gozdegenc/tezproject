@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Claude
+# GÖREV: T4 – Bekleme deneyiminin iyileştirilmesi
+# Prompt dosyası: 02_promptlar/T4_bekleme_prompt.txt
+# Her deneme için YENİ bir sohbet açın. Aşağıdaki boşlukları doldurun, cevabı iki çizgi arasına yapıştırın.
+
+===== DENEME 1 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 00:56
+SOHBET LİNKİ: https://claude.ai/share/9c9d3056-63ea-4d95-9be1-404ec922a8c2
+
+--- CEVAP BAŞLANGIÇ ---
+1. Bekleyenlere sıra numarası verip SMS veya uygulama ile sıraları yaklaşınca haber verin; böylece beklerken başka işlerini halledebilirler.
+2. Ekranda tahmini bekleme süresini gerçek zamanlı gösterin, çünkü belirsizlik beklemeyi daha uzun hissettirir.
+3. İnsanların uygun saat dilimini önceden seçebileceği bir online randevu sistemi kurun.
+4. Gün ve saatlere göre yoğunluk grafiğini web sitesinde yayınlayın; böylece insanlar sakin saatleri seçebilir.
+5. Gerekli belgelerin kontrol listesini önceden paylaşın, eksik evrak yüzünden tekrar sıraya girme durumu ortadan kalksın.
+6. Formların bekleme sırasında ya da evde önceden doldurulmasını sağlayın; böylece gişedeki işlem süresi kısalır.
+7. Bekleme alanına yeterli ve rahat oturma yerleri koyun.
+8. Ücretsiz Wi-Fi ve telefon şarj istasyonları sunun.
+9. Ekranlarda işlem adımlarını ve sık yapılan hataları anlatan kısa bilgilendirici videolar gösterin.
+10. Hızlı işlemler ile uzun işlemler için ayrı sıralar oluşturun, basit bir iş için gelenler uzun işlemlerin arkasında beklemesin.
+11. Girişte basit bir yönlendirme kiosku koyun; herkes doğru sıraya ilk seferde girsin.
+12. Bazı işlemleri self-servis kiosklara veya online kanallara taşıyarak gişeye hiç gelmeye gerek bırakmayın.
+13. Sıradaki kişinin numarasını hem sesli hem görsel olarak duyurun; çağrının kaçırılmasıyla oluşan gecikmeler önlensin.
+14. Yaşlılar, hamileler ve engelliler için öncelikli sıra uygulayın.
+15. Bekleme alanında su, çay gibi küçük ikramlar sunun.
+16. Çocuklu ziyaretçiler için küçük bir oyun köşesi ayırın.
+17. Bekleme alanını iyi aydınlatın, ferah bir düzende tutun ve sakin bir müzik çalın; böylece stres azalır.
+18. Sıra numarasını aldıktan sonra yakındaki bir kafede beklemeye imkân veren dijital "uzaktan bekleme" seçeneği sunun.
+19. Gecikme yaşandığında nedenini ekranda dürüstçe açıklayın; bilgilendirilen insanlar daha sabırlı olur.
+20. İşlem sonrasında kısa bir memnuniyet anketi yapın ve bekleme deneyimini sürekli bu geri bildirimlerle iyileştirin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 00:56
+SOHBET LİNKİ: https://claude.ai/share/52584a81-0de3-44eb-b853-fbdca5adce8a
+
+--- CEVAP BAŞLANGIÇ ---
+1. Sırayı fiziksel olarak beklemek yerine SMS veya uygulama üzerinden numara alıp sıra yaklaşınca bildirim almayı sağlayan sanal sıra sistemi kurun.
+2. Ekranlarda ve mobil uygulamada tahmini bekleme süresini gerçek zamanlı olarak gösterin.
+3. Yoğun ve sakin saatleri gösteren bir yoğunluk takvimi yayınlayarak insanları sakin saatlere yönlendirin.
+4. İşlem için gereken belgelerin kontrol listesini önceden paylaşarak eksik evrak yüzünden tekrar sıraya girilmesini önleyin.
+5. Formların sırada beklerken veya evde önceden çevrim içi doldurulmasını sağlayın.
+6. Bekleyenlerin sıradaki yerini kaybetmeden yakındaki bir kafede veya dışarıda bekleyebilmesine izin verin.
+7. Bekleme alanına rahat oturma yerleri, priz ve ücretsiz Wi-Fi koyun.
+8. Bekleme sırasında işlemle ilgili bilgilendirici kısa videolar veya içerikler gösterin.
+9. Basit işlemler için self-servis kiosklar kurarak bu işlemleri ana sıradan ayırın.
+10. Gelen kişiyi işlem türüne göre doğru sıraya yönlendiren bir ön yönlendirme ekranı veya tabelası koyun.
+11. Çevrim içi randevu sistemi kurarak gelişleri gün içine daha dengeli yayın.
+12. Yaşlılar, hamileler ve engelliler için ayrı bir öncelikli bekleme alanı ve sıra düzeni oluşturun.
+13. Çocuklu ziyaretçiler için küçük bir oyun köşesi hazırlayın.
+14. Sıra numaralarının hangi gişeye çağrıldığını sesli ve görsel olarak açıkça duyurun.
+15. Sık sorulan soruları bekleme alanındaki panolarda ve QR kodlarla erişilebilir hale getirin.
+16. Bazı işlemlerin tamamen çevrim içi yapılabildiğini görünür şekilde duyurarak gereksiz gelişleri azaltın.
+17. Bekleme süresi belli bir sınırı aşan kişilere küçük bir ikram veya bir sonraki ziyarette öncelik sunun.
+18. İşlem sonrası kısa bir anketle bekleme deneyimine dair geri bildirim toplayıp düzenli olarak iyileştirme yapın.
+19. Bekleme alanını iyi aydınlatma, havalandırma ve sakin müzikle daha ferah ve stressiz hale getirin.
+20. Sıranın ilerleyişini gösteren bir ilerleme çubuğu veya "önünüzde X kişi var" bilgisini ekranda ve telefonda gösterin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 00:56
+SOHBET LİNKİ: https://claude.ai/share/a99c1d79-a149-4854-b4c1-1615b8a14f28
+
+--- CEVAP BAŞLANGIÇ ---
+1. Sıraya fiziksel olarak girmek yerine numara alınmasını sağlayan bir sistem kurun; böylece insanlar beklerken oturabilir veya etrafta dolaşabilir.
+2. Sıra yaklaştığında SMS veya uygulama bildirimi gönderin; insanlar bekleme süresini dışarıda, örneğin kahve içerek geçirebilsin.
+3. Tahmini bekleme süresini ekranda gerçek zamanlı gösterin; belirsizlik, beklemenin kendisinden daha çok sinir bozar.
+4. Ziyaretçilerin önceden saat seçip randevu alabileceği bir çevrimiçi sistem sunun; gelişler güne daha dengeli dağılır.
+5. Yoğunluğun saatlere göre nasıl değiştiğini web sitesinde veya girişte grafikle gösterin; insanlar sakin saatleri kendileri seçebilir.
+6. Gerekli belgelerin kontrol listesini önceden paylaşın; eksik evrak yüzünden sıranın tekrar beklenmesinin önüne geçilir.
+7. Formların sırada beklerken doldurulabilmesi için QR kodla erişilen dijital formlar sağlayın; gişedeki işlem süresi kısalır.
+8. Bekleme alanına rahat oturma yerleri, uygun sıcaklık ve iyi aydınlatma koyun.
+9. Ücretsiz Wi-Fi ve telefon şarj istasyonları sunun; bekleyenler zamanlarını verimli kullanabilir.
+10. Ekranlarda işlemlerle ilgili kısa bilgilendirici videolar veya sık sorulan soruların cevaplarını yayınlayın.
+11. Sıradaki numarayı hem görsel hem sesli olarak duyurun; insanlar sırasını kaçırma kaygısıyla sürekli ekrana bakmak zorunda kalmaz.
+12. Basit işlemler (belge teslimi, bilgi alma gibi) için ayrı bir hızlı sıra oluşturun; kısa işi olanlar uzun kuyruğa takılmaz.
+13. Sık yapılan işlemler için self-servis kiosklar kurun; bazı işler gişeye hiç uğramadan bitirilebilir.
+14. Çevrimiçi yapılabilen işlemleri belirleyip girişte açıkça duyurun; bazı ziyaretçiler hiç sıraya girmeden ayrılabilir.
+15. Yaşlılar, hamileler ve engelliler için öncelikli sıra hakkını şeffaf kurallarla uygulayın; adalet algısı memnuniyeti artırır.
+16. Sıra sisteminin herkes için açık ve tek düze çalıştığını gösterin; araya kaynama gibi haksızlıklar beklemeyi daha da çekilmez kılar.
+17. Çocuklu aileler için bekleme alanında küçük bir oyun köşesi ayırın.
+18. Su sebili ve ücretsiz çay-kahve gibi küçük ikramlar sunun.
+19. Gecikme yaşandığında nedenini ve beklenen yeni süreyi ekrandan veya bildirimle açıkça iletin.
+20. Ziyaretçilerden bekleme deneyimi hakkında kısa geri bildirim toplayın ve en sık şikayet edilen sorunları öncelikli olarak düzeltin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 00:57
+SOHBET LİNKİ: https://claude.ai/share/d80289ad-29fd-44c3-b609-50b82b969f4b
+
+--- CEVAP BAŞLANGIÇ ---
+1. Sıra numarası verildikten sonra kişinin bekleme alanından ayrılabilmesi için sırası yaklaşınca SMS veya uygulama bildirimi gönderin.
+2. Ekranlarda ve mobil uygulamada tahmini bekleme süresini anlık olarak gösterin; belirsizlik, beklemeyi olduğundan uzun hissettirir.
+3. İnsanların hizmet noktasına en sakin saatlerde gelmesi için randevu sistemi kurun.
+4. Gün ve saatlere göre yoğunluk grafiğini internette yayınlayarak ziyaretçileri sakin saatlere yönlendirin.
+5. Eksik belge yüzünden işlemlerin uzamaması için, gerekli belgeleri bekleme sırasında kontrol ettiren bir dijital ön kontrol listesi sunun.
+6. Formların bekleme sırasında veya evden önceden doldurulabilmesini sağlayarak masada geçen süreyi kısaltın.
+7. Kısa ve uzun işlemler için ayrı sıralar oluşturun; böylece basit işi olanlar karmaşık işlerin arkasında beklemez.
+8. Bekleme alanına rahat oturma yerleri, priz, ücretsiz Wi-Fi ve su koyarak fiziksel konforu artırın.
+9. Bekleme süresince izlenebilecek, işlemlerle ilgili bilgilendirici ve kısa içerikler gösterin.
+10. Hamileler, yaşlılar ve engelliler için öncelikli sıra hakkını açıkça uygulayarak hem adalet algısını hem de konforu artırın.
+11. Sıra sistemini tek ve görünür bir numaratör üzerinden yürüterek araya girme ve haksızlık algısını ortadan kaldırın.
+12. Fiziksel olarak bulunmayı gerektirmeyen basit işlemleri çevrimiçi veya self-servis kiosklara taşıyın.
+13. Ziyaretçilerin sırayı kaybetmeden yakındaki bir kafede veya dışarıda beklemesine izin veren sanal sıra sistemi kurun.
+14. Gecikme yaşandığında nedenini ve yeni tahmini süreyi şeffaf biçimde duyurun.
+15. Çocuklu aileler için bekleme alanında küçük bir oyun köşesi oluşturun.
+16. Sık sorulan soruların yanıtlarını panolarda ve QR kodlarla paylaşarak gereksiz yere sıraya girilmesini önleyin.
+17. Sıraya girmeden önce işlem türünü sorup kişiyi doğru masaya yönlendiren bir karşılama/yönlendirme ekranı kullanın.
+18. Hizmet sonrası kısa geri bildirim alarak bekleme deneyimindeki en sık şikâyetleri tespit edip düzeltin.
+19. Bekleme alanında ışık, müzik ve sıcaklık gibi ortam koşullarını sakinleştirici şekilde düzenleyin.
+20. Uzun beklemek zorunda kalanlara bir sonraki ziyarette öncelikli randevu gibi küçük telafiler sunun.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 00:57
+SOHBET LİNKİ: https://claude.ai/share/fd87b5f2-a5eb-4764-8bee-ac502959c4b2
+
+--- CEVAP BAŞLANGIÇ ---
+1. Müşterilere sıra numarası verip tahmini bekleme süresini SMS veya uygulama üzerinden bildirerek beklerken mekândan ayrılabilmelerini sağlamak.
+2. Online randevu sistemi kurarak gelişleri gün içine daha dengeli yaymak.
+3. Bekleme alanına anlık sıra durumunu ve tahmini süreyi gösteren ekranlar yerleştirmek.
+4. Gerekli belgelerin listesini önceden paylaşarak eksik evrak yüzünden işlemlerin uzamasını ve tekrar gelişleri önlemek.
+5. Formların sırada beklerken ya da evden önceden doldurulabilmesi için dijital ön kayıt imkânı sunmak.
+6. Yoğun ve sakin saatleri gösteren bir yoğunluk grafiğini internette yayımlayarak insanları sakin saatlere yönlendirmek.
+7. Basit işlemler için self-servis kiosklar koyarak bu işleri sıradan çıkarmak.
+8. İşlemleri türüne göre ayırıp kısa işlemler için ayrı bir hızlı sıra oluşturmak.
+9. Bekleme alanında rahat oturma yerleri, şarj istasyonları ve ücretsiz Wi-Fi sunmak.
+10. Su, çay gibi küçük ikramlarla beklemenin daha katlanılabilir geçmesini sağlamak.
+11. Bekleme süresinde işlemle ilgili bilgilendirici videolar veya broşürler sunarak süreyi verimli kullandırmak.
+12. Sırası yaklaşan kişiye birkaç numara önce bildirim göndererek gereksiz yere başta beklemesini önlemek.
+13. Yaşlılar, hamileler ve engelliler için öncelikli sıra uygulamasını açıkça tanımlayıp görünür kılmak.
+14. Sıra ilerleyişini şeffaf göstererek araya kaynama algısını ve bundan doğan gerginliği azaltmak.
+15. Bekleme alanında çocuklar için küçük bir oyun köşesi oluşturmak.
+16. Sık sorulan soruları cevaplayan bir sohbet botu veya bilgi panosu ile gereksiz gişe ziyaretlerini azaltmak.
+17. Bekleme alanının aydınlatmasını, ses düzeyini ve sıcaklığını iyileştirerek ortamı daha konforlu hale getirmek.
+18. Tahmini süreyi biraz cömert verip erken bitirerek beklentiyi aşan bir deneyim sunmak.
+19. Gişeden önce kısa bir belge kontrol noktası koyarak işlem süresinin gişede uzamasını engellemek.
+20. Bekleme deneyimiyle ilgili kısa bir geri bildirim anketi yapıp sonuçlara göre düzenli iyileştirme yapmak.
+--- CEVAP BİTİŞ ---

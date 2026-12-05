@@ -1,0 +1,9 @@
+task_id,raw,kept,exact_dup,near_dup_lex,near_dup_sem
+T1_gida,300,190,4,22,84
+T2_paket,300,227,3,1,69
+T3_enerji,300,206,2,7,85
+T4_bekleme,300,208,0,2,90
+T5_kayip_esya,300,230,2,5,63
+T6_hareket,300,201,11,18,70
+T7_cop,300,221,0,6,73
+T8_gurultu,300,216,8,12,64

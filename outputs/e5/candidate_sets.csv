@@ -1,0 +1,276 @@
+task_id,set_type,region_k6,set_mpd,suggestion_id,text,draft_category,k6_cluster
+T1_gida,homogeneous,3,0.03260957774636062,T1_gida__ChatGPT__d3__14,"Yakın zamanda tüketilemeyecek uygun yiyecekler, bozulmadan önce porsiyonlara ayrılarak dondurulabilir.",DONUSTUR,3
+T1_gida,homogeneous,3,0.03260957774636062,T1_gida__Claude__d2__09,"Ekmek, et ve pişmiş yemek gibi kısa sürede bozulacak ürünleri porsiyonlara ayırıp dondurun.",DONUSTUR,3
+T1_gida,homogeneous,3,0.03260957774636062,T1_gida__Gemini__d3__09,"Tek seferde tüketemeyeceğiniz ekmek, et ve pişmiş yemekleri porsiyonlara ayırarak derin dondurucuda muhafaza edin.",DONUSTUR,3
+T1_gida,homogeneous,3,0.03260957774636062,T1_gida__Gemini__d4__09,"Tek seferde tüketemeyeceğiniz ekmek, peynir veya et gibi ürünleri satın alır almaz porsiyonlara bölüp dondurucuya kaldırın.",DONUSTUR,3
+T1_gida,homogeneous,3,0.03260957774636062,T1_gida__Gemini__d1__08,"Tüketemeyeceğinizi anladığınız taze sebze, meyve veya ekmekleri bozulmadan önce porsiyonlayarak derin dondurucuya kaldırın.",DONUSTUR,3
+T1_gida,homogeneous,4,0.03711074121644151,T1_gida__ChatGPT__d1__08,Tüketilemeyecek durumdaki fazla yiyeceklerin komşularla paylaşılmasını sağlayan mahalle tabanlı bir uygulama oluşturulabilir.,PAYLAS,4
+T1_gida,homogeneous,4,0.03711074121644151,T1_gida__ChatGPT__d4__08,Tüketilemeyecek durumdaki fazla yiyeceklerin komşularla paylaşılmasını sağlayan bir mobil platform oluşturulabilir.,PAYLAS,4
+T1_gida,homogeneous,4,0.03711074121644151,T1_gida__ChatGPT__d5__11,Tüketilemeyecek durumdaki fazla ancak güvenli ve yenilebilir yiyeceklerin komşularla paylaşılmasını sağlayan bir platform geliştirilebilir.,PAYLAS,4
+T1_gida,homogeneous,4,0.03711074121644151,T1_gida__Claude__d1__18,"Tüketemeyeceğiniz fazla yiyecekleri komşularla, gıda bankalarıyla ya da paylaşım uygulamalarıyla paylaşın.",PAYLAS,4
+T1_gida,homogeneous,4,0.03711074121644151,T1_gida__Gemini__d2__18,Tüketemeyeceğiniz kadar fazla aldığınız taze gıdaları bozulmadan önce komşularınızla paylaşın veya gıda paylaşım uygulamalarına ekleyin.,PAYLAS,4
+T1_gida,homogeneous,5,0.037700399130296304,T1_gida__ChatGPT__d1__01,Yiyeceklerin son tüketim tarihlerini takip eden ve yaklaşan tarihlerde kullanıcıya bildirim gönderen bir mobil uygulama geliştirilebilir.,TAKIP,5
+T1_gida,homogeneous,5,0.037700399130296304,T1_gida__Gemini__d1__15,Gıda envanteri takibi yapan mobil uygulamaları kullanarak ürünlerin son kullanma tarihleri yaklaştığında telefonunuza bildirim gelmesini sağlayın.,TAKIP,5
+T1_gida,homogeneous,5,0.037700399130296304,T1_gida__Gemini__d2__15,Akıllı telefonlardaki gıda takip uygulamalarını kullanarak dolaptaki ürünlerin son kullanma tarihleri için hatırlatıcı kurun.,TAKIP,5
+T1_gida,homogeneous,5,0.037700399130296304,T1_gida__Gemini__d3__19,Kiler ve buzdolabı envanterini takip eden mobil uygulamalardan faydalanarak son kullanma tarihi yaklaşan ürünler için telefonunuza hatırlatıcı kurun.,TAKIP,5
+T1_gida,homogeneous,5,0.037700399130296304,T1_gida__Claude__d1__06,Barkod okutarak ürünleri kaydeden ve son tüketim tarihi yaklaşınca bildirim gönderen bir mobil uygulama kullanın.,TAKIP,5
+T1_gida,homogeneous,1,0.03924097957127668,T1_gida__ChatGPT__d4__04,Evde bulunan malzemeleri analiz ederek bu malzemelerle hazırlanabilecek yemek tarifleri öneren bir uygulama geliştirilebilir.,DONUSTUR,1
+T1_gida,homogeneous,1,0.03924097957127668,T1_gida__Claude__d1__07,Eldeki malzemeleri girince bunlarla yapılabilecek tarifleri öneren bir uygulamadan yararlanın.,DONUSTUR,1
+T1_gida,homogeneous,1,0.03924097957127668,T1_gida__Claude__d2__13,Elinizdeki malzemeleri yazınca tarif öneren uygulamalar veya siteler kullanarak kalan ürünleri yemeğe dönüştürün.,DONUSTUR,1
+T1_gida,homogeneous,1,0.03924097957127668,T1_gida__Claude__d4__13,Kalan malzemeleri girince tarif öneren uygulama veya siteleri kullanın.,DONUSTUR,1
+T1_gida,homogeneous,1,0.03924097957127668,T1_gida__Claude__d3__08,Elinizdeki malzemeleri girince tarif öneren yapay zekâ destekli bir uygulama kullanın.,DONUSTUR,1
+T1_gida,homogeneous,2,0.03936226120335501,T1_gida__Claude__d3__13,Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.,PLAN,2
+T1_gida,homogeneous,2,0.03936226120335501,T1_gida__Gemini__d5__14,"Büyük boy ve indirimli paketler yerine, hane nüfusunun tüketim hızına uygun küçük ambalajlı ürünleri tercih edin.",PLAN,2
+T1_gida,homogeneous,2,0.03936226120335501,T1_gida__Gemini__d2__09,"Tek seferde çok büyük boy ambalajlı ürünler almak yerine, hanenin tüketim hızına uygun porsiyonları tercih edin.",PLAN,2
+T1_gida,homogeneous,2,0.03936226120335501,T1_gida__Claude__d5__14,Çabuk bozulan ürünleri büyük paketler yerine az miktarda ve daha sık satın alın.,PLAN,2
+T1_gida,homogeneous,2,0.03936226120335501,T1_gida__Gemini__d1__09,Tek seferde bitirilemeyecek büyük paketli ürünler yerine açık satılan veya küçük gramajlı ambalajları tercih edin.,PLAN,2
+T1_gida,homogeneous,0,0.04057111842297021,T1_gida__Claude__d2__10,"Olgunlaşmış meyveleri smoothie, reçel ya da kek yapımında kullanın.",DONUSTUR,0
+T1_gida,homogeneous,0,0.04057111842297021,T1_gida__Gemini__d4__18,"Yumuşamaya başlayan meyveleri smoothie, reçel, komposto veya kek yapımında kullanarak israfı önleyin.",DONUSTUR,0
+T1_gida,homogeneous,0,0.04057111842297021,T1_gida__Gemini__d3__14,"Hızla yumuşamaya başlayan meyveleri smoothie, komposto veya kek yapımında kullanarak değerlendirin.",DONUSTUR,0
+T1_gida,homogeneous,0,0.04057111842297021,T1_gida__Gemini__d1__18,"Yumuşamaya yüz tutmuş meyveleri smoothie, komposto veya reçel yapımında kullanarak taze tüketim şansını kaçırdığınız ürünleri kurtarın.",DONUSTUR,0
+T1_gida,homogeneous,0,0.04057111842297021,T1_gida__Gemini__d2__08,"Yumuşamaya başlayan sebze ve meyveleri çöpe atmak yerine çorba, püre, smoothie veya sos yapımında değerlendirin.",DONUSTUR,0
+T1_gida,diverse,multi,0.1673275064795509,T1_gida__Claude__d1__04,"Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.",PLAN,3
+T1_gida,diverse,multi,0.1673275064795509,T1_gida__Claude__d3__09,"Bayatlamaya yüz tutan ekmeği galeta unu, kruton ya da tirit gibi yemeklerde değerlendirin.",DONUSTUR,1
+T1_gida,diverse,multi,0.1673275064795509,T1_gida__Claude__d1__20,"Telefonunuza, tarihi yaklaşan ürünleri hatırlatan haftalık bir alarm kurun.",TAKIP,5
+T1_gida,diverse,multi,0.1673275064795509,T1_gida__Gemini__d2__19,Sebze kabukları ve saplarını biriktirip kaynatarak ev yapımı lezzetli sebze suları hazırlayın.,DONUSTUR,0
+T1_gida,diverse,multi,0.1673275064795509,T1_gida__Gemini__d2__14,"Ürün ambalajlarındaki ""Tavsiye Edilen Tüketim Tarihi"" (TETT) ile ""Son Tüketim Tarihi"" (STT) kavramları arasındaki farkı öğrenip TETT'si geçen ürünleri hemen atmayın.",DIGER,2
+T2_paket,homogeneous,1,0.027462696297284796,T2_paket__ChatGPT__d2__03,Ev kapısının yanına yerleştirilen elektronik kilitli kutuya kuryenin paketi güvenle bırakması sağlanabilir.,KUTU,1
+T2_paket,homogeneous,1,0.027462696297284796,T2_paket__ChatGPT__d5__05,"Evin kapısına yerleştirilen kilitli bir kutu, kurye paketi bıraktıktan sonra otomatik olarak kilitlenebilir.",KUTU,1
+T2_paket,homogeneous,1,0.027462696297284796,T2_paket__Claude__d2__05,Kapı önüne kilitli ve hava koşullarına dayanıklı kişisel bir paket kutusu konulsun; kurye tek kullanımlık bir kodla bu kutuyu açabilsin.,KUTU,1
+T2_paket,homogeneous,1,0.027462696297284796,T2_paket__Claude__d5__02,"Alıcı, kapısının önüne kilitli ve sabitlenmiş kişisel bir teslimat kutusu yerleştirebilsin; kurye bu kutuyu kendisine iletilen kodla açabilsin.",KUTU,1
+T2_paket,homogeneous,1,0.027462696297284796,T2_paket__Claude__d3__05,"Kapının önüne, kilitli ve kargo firmasının koduyla açılan kişisel bir paket kutusu konulsun.",KUTU,1
+T2_paket,homogeneous,3,0.03231662278713419,T2_paket__ChatGPT__d1__13,"Sistem, kullanıcının izin verdiği uygunluk bilgilerine göre evde bulunma olasılığının yüksek olduğu teslimat saatlerini önerebilir.",ZAMAN,3
+T2_paket,homogeneous,3,0.03231662278713419,T2_paket__ChatGPT__d2__18,"Sistem, alıcının geçmiş teslimat tercihlerini analiz ederek evde bulunma olasılığının en yüksek olduğu saatleri belirleyebilir.",ZAMAN,3
+T2_paket,homogeneous,3,0.03231662278713419,T2_paket__Claude__d5__17,Sipariş verilirken alıcının geçmiş teslimat verilerine bakılarak evde bulunma olasılığının en yüksek olduğu saatler önerilsin.,ZAMAN,3
+T2_paket,homogeneous,3,0.03231662278713419,T2_paket__ChatGPT__d3__14,Yapay zekâ kullanılarak müşterinin geçmiş teslimat tercihlerine göre evde bulunma olasılığının yüksek olduğu saatler önerilebilir.,ZAMAN,3
+T2_paket,homogeneous,3,0.03231662278713419,T2_paket__Claude__d3__19,Alıcının önceki teslimat tercihleri ve evde bulunduğu saatler analiz edilerek en uygun teslimat zamanı otomatik olarak önerilsin.,ZAMAN,3
+T2_paket,homogeneous,0,0.03920769202476272,T2_paket__ChatGPT__d1__07,"Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.",ZAMAN,0
+T2_paket,homogeneous,0,0.03920769202476272,T2_paket__Claude__d4__12,"Alıcı, kuryenin canlı konumunu harita üzerinden izleyebilsin ve eve yetişemeyecekse kuryeye kısa bir talimat gönderebilsin.",ZAMAN,0
+T2_paket,homogeneous,0,0.03920769202476272,T2_paket__Claude__d5__13,Uygulamada kuryenin canlı konumu ve tahmini varış süresi gösterilsin; alıcı eve yetişip yetişemeyeceğini planlayabilsin.,ZAMAN,0
+T2_paket,homogeneous,0,0.03920769202476272,T2_paket__Claude__d3__03,Kurye yola çıktığında alıcıya canlı konum takibi ve tahmini varış süresi bildirimi gönderilsin.,ZAMAN,0
+T2_paket,homogeneous,0,0.03920769202476272,T2_paket__Gemini__d3__04,"Alıcının canlı konum verisini kurye uygulamasıyla entegre ederek, teslimat rotasını alıcının evde olduğu saatlere göre otomatik olarak güncellemek.",ZAMAN,0
+T2_paket,homogeneous,4,0.04050359295998367,T2_paket__ChatGPT__d1__05,"Market, eczane veya kırtasiye gibi işletmeler paket teslim alma noktası olarak kullanılabilir.",NOKTA,4
+T2_paket,homogeneous,4,0.04050359295998367,T2_paket__ChatGPT__d2__08,Mahallelerdeki market ve kırtasiyeler güvenli paket teslim alma noktaları olarak kullanılabilir.,NOKTA,4
+T2_paket,homogeneous,4,0.04050359295998367,T2_paket__Claude__d2__01,"Mahalledeki marketler, eczaneler veya kırtasiyelerle anlaşmalı teslim noktaları kurulsun; paket, kişi uygun olduğunda oradan alınsın.",NOKTA,4
+T2_paket,homogeneous,4,0.04050359295998367,T2_paket__Claude__d3__04,"Alıcı, paketi teslim almak için yakınındaki bir bakkalı, eczaneyi ya da kırtasiyeyi anlaşmalı teslim noktası olarak seçebilsin.",NOKTA,4
+T2_paket,homogeneous,4,0.04050359295998367,T2_paket__Claude__d1__01,"Paketi, evde olmadığınız saatlerde mahalledeki bir anlaşmalı bakkala, eczaneye veya kırtasiyeye teslim ettirin.",NOKTA,4
+T2_paket,homogeneous,2,0.041866512049958525,T2_paket__ChatGPT__d1__16,Kurye gelmeden önce kullanıcıya bildirim gönderilerek alternatif teslimat noktası seçmesi sağlanabilir.,ZAMAN,2
+T2_paket,homogeneous,2,0.041866512049958525,T2_paket__ChatGPT__d3__09,Kurye gelmeden belirli bir süre önce müşteriye bildirim gönderilerek teslimatın yeniden planlanmasına olanak tanınabilir.,ZAMAN,2
+T2_paket,homogeneous,2,0.041866512049958525,T2_paket__Claude__d2__03,Kurye gelmeden önce kişiye SMS ya da uygulama bildirimi gönderilsin; kişi teslimat saatini kendisi seçebilsin.,ZAMAN,2
+T2_paket,homogeneous,2,0.041866512049958525,T2_paket__Claude__d4__03,Kurye yola çıkmadan önce alıcıya bildirim gitsin ve alıcı uygulamadan teslimat gününü ya da adresini tek dokunuşla değiştirebilsin.,ZAMAN,2
+T2_paket,homogeneous,2,0.041866512049958525,T2_paket__ChatGPT__d4__12,Kurye adrese yaklaşırken gönderilen bildirim üzerinden alıcı teslimat adresini değiştirebilir.,ZAMAN,2
+T2_paket,homogeneous,5,0.046237471917902416,T2_paket__Claude__d2__16,Paket sahibine teslimat için tek kullanımlık bir doğrulama kodu gönderilsin; paket yalnızca bu kodu gösteren kişiye verilsin.,GUVENLIK,5
+T2_paket,homogeneous,5,0.046237471917902416,T2_paket__Claude__d4__18,"Değerli ürünlerde paket, alıcıya SMS ile iletilen tek kullanımlık doğrulama koduyla teslim edilsin, bu kod olmadan kimseye verilmesin.",GUVENLIK,5
+T2_paket,homogeneous,5,0.046237471917902416,T2_paket__Claude__d3__20,Değerli paketler için alıcının telefonuna gelen doğrulama kodu ya da kimlik kontrolüyle teslimat yapılarak paketin yanlış kişiye verilmesi önlensin.,GUVENLIK,5
+T2_paket,homogeneous,5,0.046237471917902416,T2_paket__Claude__d5__15,"Değerli paketler, ancak alıcının telefonuna gelen doğrulama kodu kuryeye söylendiğinde teslim edilsin.",GUVENLIK,5
+T2_paket,homogeneous,5,0.046237471917902416,T2_paket__Claude__d1__18,Değerli paketler için teslimatı yalnızca kimlik ya da tek kullanımlık şifre doğrulamasıyla yapılacak şekilde ayarlayın.,GUVENLIK,5
+T2_paket,diverse,multi,0.1429306957443574,T2_paket__ChatGPT__d2__07,Alıcının uygun olduğu saatler sistem tarafından öğrenilerek teslimat bu zaman dilimlerine planlanabilir.,ZAMAN,3
+T2_paket,diverse,multi,0.1429306957443574,T2_paket__Gemini__d2__14,"Bahçeli evler için bahçe duvarına gömülü, dışarıdan paket atılabilen ancak yalnızca içeriden anahtarla açılabilen tek yönlü güvenlik hazneleri üretilebilir.",KUTU,1
+T2_paket,diverse,multi,0.1429306957443574,T2_paket__Gemini__d1__14,"Büyük ölçekli şirketlerin ve plazaların girişlerine, çalışanların kişisel kargolarını kabul edip dijital kayıt altına alan ortak kargo kabul bankoları kurulmalıdır.",LOJISTIK,0
+T2_paket,diverse,multi,0.1429306957443574,T2_paket__Claude__d1__07,Paket yoldayken uygulama üzerinden teslimat adresini anlık olarak değiştirme seçeneğini kullanın.,ZAMAN,2
+T2_paket,diverse,multi,0.1429306957443574,T2_paket__ChatGPT__d4__19,"Alıcı, mobil uygulamada belirlediği aile üyelerinden veya arkadaşlarından birini dijital doğrulama koduyla teslimat için yetkilendirebilir.",SOSYAL,5
+T3_enerji,homogeneous,3,0.022664374192620428,T3_enerji__ChatGPT__d1__01,"Koridor, banyo ve antre gibi alanlarda hareket algılanmadığında ışıkları otomatik kapatan sensörler kullanılabilir.",OTOMASYON,3
+T3_enerji,homogeneous,3,0.022664374192620428,T3_enerji__ChatGPT__d2__01,"Koridor, banyo ve antre gibi alanlara hareket sensörleri yerleştirilerek kimse bulunmadığında ışıkların otomatik kapanması sağlanabilir.",OTOMASYON,3
+T3_enerji,homogeneous,3,0.022664374192620428,T3_enerji__ChatGPT__d5__01,"Evin koridor, antre ve merdiven gibi geçiş alanlarına hareket sensörlü aydınlatmalar yerleştirilerek kullanılmadıklarında ışıkların otomatik kapanması sağlanabilir.",OTOMASYON,3
+T3_enerji,homogeneous,3,0.022664374192620428,T3_enerji__Claude__d4__01,"Koridor, banyo ve kiler gibi kısa süreli kullanılan alanlara, kimse olmadığında ışığı kendiliğinden kapatan hareket sensörlü aydınlatma takın.",OTOMASYON,3
+T3_enerji,homogeneous,3,0.022664374192620428,T3_enerji__Claude__d3__01,"Hareket sensörlü aydınlatma kullanın; koridor, banyo ve kiler gibi kısa süre kalınan alanlarda ışıklar kimse olmayınca kendiliğinden sönsün.",OTOMASYON,3
+T3_enerji,homogeneous,1,0.02870734326580592,T3_enerji__Claude__d1__17,Çamaşır ve bulaşık makinelerini yalnızca tam doluyken ve eko programda çalıştırın.,DAVRANIS,1
+T3_enerji,homogeneous,1,0.02870734326580592,T3_enerji__Gemini__d4__16,Çamaşır ve bulaşık makinelerini yalnızca tam dolduğunda ve ekonomik (eco) programlarda çalıştırın.,DAVRANIS,1
+T3_enerji,homogeneous,1,0.02870734326580592,T3_enerji__Gemini__d1__14,Çamaşır ve bulaşık makinelerini yalnızca tam kapasiteye ulaştıklarında ve enerji verimliliği yüksek olan eko programlarda çalıştırın.,DAVRANIS,1
+T3_enerji,homogeneous,1,0.02870734326580592,T3_enerji__Gemini__d5__12,Çamaşır ve bulaşık makinelerini tam kapasite dolmadan çalıştırmayın ve mümkün olduğunca eko programları tercih edin.,DAVRANIS,1
+T3_enerji,homogeneous,1,0.02870734326580592,T3_enerji__Gemini__d3__12,Çamaşır ve bulaşık makinelerini tam dolmadan çalıştırmayın ve günlük rutin kirler için düşük sıcaklıklı eko programları tercih edin.,DAVRANIS,1
+T3_enerji,homogeneous,0,0.034126853669684556,T3_enerji__ChatGPT__d1__11,Pencere açık bırakıldığında klimanın çalışmasını otomatik durduran sistemler kurulabilir.,OTOMASYON,0
+T3_enerji,homogeneous,0,0.034126853669684556,T3_enerji__ChatGPT__d3__11,Pencere sensörleri sayesinde pencere açıldığında klima otomatik durdurularak gereksiz soğutma veya ısıtma önlenebilir.,OTOMASYON,0
+T3_enerji,homogeneous,0,0.034126853669684556,T3_enerji__ChatGPT__d2__08,Pencereler açıldığında ısıtma veya klima sistemini geçici olarak durduran sensörler kullanılabilir.,OTOMASYON,0
+T3_enerji,homogeneous,0,0.034126853669684556,T3_enerji__ChatGPT__d5__06,Pencerelere takılan açılma sensörleri sayesinde pencere açıkken klima veya ısıtma sisteminin çalışması engellenebilir.,OTOMASYON,0
+T3_enerji,homogeneous,0,0.034126853669684556,T3_enerji__ChatGPT__d4__07,Klima sistemlerine açık pencere algılama sensörleri eklenerek pencereler açıkken gereksiz soğutma veya ısıtma yapılması engellenebilir.,OTOMASYON,0
+T3_enerji,homogeneous,4,0.03756857110285777,T3_enerji__Claude__d1__14,Yazın gün ortasında güneş alan pencerelerde perde veya jaluzi kapatarak klimanın yükünü azaltın.,FIZIKSEL,4
+T3_enerji,homogeneous,4,0.03756857110285777,T3_enerji__Claude__d2__11,Yaz günlerinde güneş alan pencerelerde perde veya jaluzi kapatarak evin gereksiz ısınmasını önleyin.,FIZIKSEL,4
+T3_enerji,homogeneous,4,0.03756857110285777,T3_enerji__Gemini__d1__09,Yaz aylarında güneş alan pencerelerde ısı yalıtımlı perdeler veya güneşlikler kullanarak evin aşırı ısınmasını ve klimanın sürekli çalışmasını önleyin.,FIZIKSEL,4
+T3_enerji,homogeneous,4,0.03756857110285777,T3_enerji__Gemini__d2__09,Yaz aylarında güneşin doğrudan vurduğu pencerelerde ısı yansıtıcı güneşlikler veya kalın perdeler kullanarak klima ihtiyacını azaltın.,FIZIKSEL,4
+T3_enerji,homogeneous,4,0.03756857110285777,T3_enerji__Claude__d4__10,Yaz aylarında güneş alan pencerelere dış jaluzi veya ısı yansıtıcı film uygulayarak klima ihtiyacını azaltın.,FIZIKSEL,4
+T3_enerji,homogeneous,5,0.04035520753738479,T3_enerji__ChatGPT__d1__10,Evdeki cihazların elektrik tüketimini gösteren bir mobil uygulamayla gereksiz enerji harcayan cihazlar belirlenebilir.,GERIBILDIRIM,5
+T3_enerji,homogeneous,5,0.04035520753738479,T3_enerji__ChatGPT__d3__10,Elektrik tüketimi cihaz bazında takip edilerek gereksiz enerji harcayan cihazlar belirlenebilir.,GERIBILDIRIM,5
+T3_enerji,homogeneous,5,0.04035520753738479,T3_enerji__ChatGPT__d4__15,Akıllı enerji takip sistemiyle evdeki cihazların elektrik tüketimleri izlenerek gereksiz enerji harcayan cihazlar tespit edilebilir.,GERIBILDIRIM,5
+T3_enerji,homogeneous,5,0.04035520753738479,T3_enerji__ChatGPT__d5__11,Evdeki cihazların elektrik tüketimini ölçen akıllı enerji izleme sistemi kurularak yüksek tüketim yapan cihazlar belirlenebilir.,GERIBILDIRIM,5
+T3_enerji,homogeneous,5,0.04035520753738479,T3_enerji__ChatGPT__d2__10,Akıllı elektrik sayaçları kullanılarak hangi cihazların gereğinden fazla enerji tükettiği belirlenebilir.,GERIBILDIRIM,5
+T3_enerji,homogeneous,2,0.051386558471071375,T3_enerji__Gemini__d1__15,Buzdolabının kapağının tam kapandığından emin olun ve sıcak yemekleri oda sıcaklığına gelmeden dolaba koymayarak motorun fazla çalışmasını önleyin.,DAVRANIS,2
+T3_enerji,homogeneous,2,0.051386558471071375,T3_enerji__Gemini__d3__14,Buzdolabının kapağını sık ve uzun süreli açmaktan kaçının; sıcak yemekleri tamamen soğumadan buzdolabına koymayarak cihazın ekstra enerji harcamasını önleyin.,DAVRANIS,2
+T3_enerji,homogeneous,2,0.051386558471071375,T3_enerji__Gemini__d5__13,"Buzdolabının kapağını uzun süre açık bırakmayın, kapak contalarını düzenli kontrol edin ve cihazı fırın gibi ısı kaynaklarından uzağa yerleştirin.",DAVRANIS,2
+T3_enerji,homogeneous,2,0.051386558471071375,T3_enerji__Gemini__d4__17,Buzdolabının kapı contalarını düzenli kontrol edin ve kapağını gereksiz yere uzun süre açık tutmaktan kaçının.,DAVRANIS,2
+T3_enerji,homogeneous,2,0.051386558471071375,T3_enerji__Gemini__d2__14,Buzdolabının kapağının açık unutulmasını önlemek için sesli uyarı sistemini aktif hale getirin ve kapak contalarını düzenli olarak kontrol edin.,GERIBILDIRIM,2
+T3_enerji,diverse,multi,0.16825572687902382,T3_enerji__ChatGPT__d3__16,Vantilatörler sıcaklık sensörleriyle kontrol edilerek yalnızca ihtiyaç duyulduğunda çalıştırılabilir.,OTOMASYON,0
+T3_enerji,diverse,multi,0.16825572687902382,T3_enerji__Claude__d1__20,Hane bireyleri için ayın tasarruf hedefini belirleyip sonuçları paylaşan küçük bir ödül sistemi oluşturarak kapatma alışkanlığını teşvik edin.,TESVIK,1
+T3_enerji,diverse,multi,0.16825572687902382,T3_enerji__Claude__d5__17,Akıllı prizlerin veya enerji izleme cihazlarının raporlarıyla hangi cihazın boşta en çok enerji harcadığını tespit edin.,GERIBILDIRIM,5
+T3_enerji,diverse,multi,0.16825572687902382,T3_enerji__Gemini__d5__16,Çamaşır kurutma makinesi yerine uygun hava koşullarında çamaşırları doğal yöntemlerle kurutmayı tercih edin.,DAVRANIS,4
+T3_enerji,diverse,multi,0.16825572687902382,T3_enerji__Gemini__d1__12,Bilgisayar ve monitörlerin güç ayarlarını yapılandırarak 10 dakika boyunca işlem yapılmadığında ekranların otomatik olarak uyku moduna geçmesini sağlayın.,OTOMASYON,3
+T4_bekleme,homogeneous,4,0.036296903414772694,T4_bekleme__Claude__d1__03,İnsanların uygun saat dilimini önceden seçebileceği bir online randevu sistemi kurun.,SIRA,4
+T4_bekleme,homogeneous,4,0.036296903414772694,T4_bekleme__Claude__d5__02,Online randevu sistemi kurarak gelişleri gün içine daha dengeli yaymak.,SIRA,4
+T4_bekleme,homogeneous,4,0.036296903414772694,T4_bekleme__Claude__d2__11,Çevrim içi randevu sistemi kurarak gelişleri gün içine daha dengeli yayın.,SIRA,4
+T4_bekleme,homogeneous,4,0.036296903414772694,T4_bekleme__Claude__d3__04,Ziyaretçilerin önceden saat seçip randevu alabileceği bir çevrimiçi sistem sunun; gelişler güne daha dengeli dağılır.,SIRA,4
+T4_bekleme,homogeneous,4,0.036296903414772694,T4_bekleme__Claude__d4__03,İnsanların hizmet noktasına en sakin saatlerde gelmesi için randevu sistemi kurun.,SIRA,4
+T4_bekleme,homogeneous,3,0.037604379815964505,T4_bekleme__Gemini__d2__13,Mekânda rahatlatıcı bir ortam müziği ve ferahlatıcı hafif bir koku kullanarak bekleme alanının psikolojik etkisini iyileştirin.,ORTAM,3
+T4_bekleme,homogeneous,3,0.037604379815964505,T4_bekleme__Gemini__d5__03,Bekleme süresini daha kısa hissettirmek için alana rahatlatıcı fon müziği ve ferahlatıcı bir ortam kokusu ekleyin.,ORTAM,3
+T4_bekleme,homogeneous,3,0.037604379815964505,T4_bekleme__Claude__d4__19,"Bekleme alanında ışık, müzik ve sıcaklık gibi ortam koşullarını sakinleştirici şekilde düzenleyin.",ORTAM,3
+T4_bekleme,homogeneous,3,0.037604379815964505,T4_bekleme__Gemini__d1__12,"Bekleme alanındaki aydınlatmayı, sıcak renk tonlarını ve ortam müziğini stresi azaltacak ve zaman algısını yumuşatacak şekilde düzenleyin.",ORTAM,3
+T4_bekleme,homogeneous,3,0.037604379815964505,T4_bekleme__Claude__d1__17,"Bekleme alanını iyi aydınlatın, ferah bir düzende tutun ve sakin bir müzik çalın; böylece stres azalır.",ORTAM,3
+T4_bekleme,homogeneous,0,0.04572129976252189,T4_bekleme__Claude__d1__06,Formların bekleme sırasında ya da evde önceden doldurulmasını sağlayın; böylece gişedeki işlem süresi kısalır.,SUREC,0
+T4_bekleme,homogeneous,0,0.04572129976252189,T4_bekleme__Claude__d2__05,Formların sırada beklerken veya evde önceden çevrim içi doldurulmasını sağlayın.,SUREC,0
+T4_bekleme,homogeneous,0,0.04572129976252189,T4_bekleme__Claude__d5__05,Formların sırada beklerken ya da evden önceden doldurulabilmesi için dijital ön kayıt imkânı sunmak.,SUREC,0
+T4_bekleme,homogeneous,0,0.04572129976252189,T4_bekleme__Gemini__d5__07,İşlem öncesinde gerekli belgelerin ve formların önceden doldurulmasını sağlayan dijital kiosklar veya basılı formlar koyarak asıl işlem süresini kısaltın.,SUREC,0
+T4_bekleme,homogeneous,0,0.04572129976252189,T4_bekleme__Claude__d3__07,Formların sırada beklerken doldurulabilmesi için QR kodla erişilen dijital formlar sağlayın; gişedeki işlem süresi kısalır.,SUREC,0
+T4_bekleme,homogeneous,2,0.05247765841574544,T4_bekleme__ChatGPT__d4__18,Bekleyen kişilerin su ve sıcak içeceklere kolayca ulaşabilecekleri bir ikram alanı düzenlenebilir.,ORTAM,2
+T4_bekleme,homogeneous,2,0.05247765841574544,T4_bekleme__Claude__d1__15,"Bekleme alanında su, çay gibi küçük ikramlar sunun.",ORTAM,2
+T4_bekleme,homogeneous,2,0.05247765841574544,T4_bekleme__Claude__d5__10,"Su, çay gibi küçük ikramlarla beklemenin daha katlanılabilir geçmesini sağlamak.",ORTAM,2
+T4_bekleme,homogeneous,2,0.05247765841574544,T4_bekleme__Claude__d3__18,Su sebili ve ücretsiz çay-kahve gibi küçük ikramlar sunun.,ORTAM,2
+T4_bekleme,homogeneous,2,0.05247765841574544,T4_bekleme__Gemini__d1__09,"Bekleme salonunda ücretsiz su, çay veya kahve ikramı sunan self-servis otomatlar bulundurun.",ORTAM,2
+T4_bekleme,homogeneous,5,0.053470291254533356,T4_bekleme__ChatGPT__d1__07,"Bekleme alanlarında kısa videolar, belgeseller veya bilgilendirici içerikler yayınlanabilir.",FAALIYET,5
+T4_bekleme,homogeneous,5,0.053470291254533356,T4_bekleme__ChatGPT__d3__08,"Bekleme alanındaki ekranlarda kısa videolar, ilginç bilgiler ve eğitici içerikler gösterilebilir.",FAALIYET,5
+T4_bekleme,homogeneous,5,0.053470291254533356,T4_bekleme__ChatGPT__d2__06,Dijital ekranlarda bilgilendirici ve eğlenceli kısa videolar gösterilerek bekleme süresi daha keyifli hale getirilebilir.,FAALIYET,5
+T4_bekleme,homogeneous,5,0.053470291254533356,T4_bekleme__Claude__d2__08,Bekleme sırasında işlemle ilgili bilgilendirici kısa videolar veya içerikler gösterin.,BILGI,5
+T4_bekleme,homogeneous,5,0.053470291254533356,T4_bekleme__Claude__d5__11,Bekleme süresinde işlemle ilgili bilgilendirici videolar veya broşürler sunarak süreyi verimli kullandırmak.,BILGI,5
+T4_bekleme,homogeneous,1,0.055054002954146086,T4_bekleme__ChatGPT__d2__12,Bekleme alanlarında kısa bulmacalar ve zekâ oyunları sunularak zamanın daha hızlı geçtiği hissi oluşturulabilir.,FAALIYET,1
+T4_bekleme,homogeneous,1,0.055054002954146086,T4_bekleme__Gemini__d2__02,"Bekleme alanındaki ekranlarda eğlenceli bilgi yarışmaları, bulmacalar veya etkileşimli mini oyunlar sunarak zaman algısını hızlandırın.",FAALIYET,1
+T4_bekleme,homogeneous,1,0.055054002954146086,T4_bekleme__ChatGPT__d3__09,Bekleyen kişilerin katılabileceği kısa ve eğlenceli mobil oyunlar sunularak zaman algısı iyileştirilebilir.,FAALIYET,1
+T4_bekleme,homogeneous,1,0.055054002954146086,T4_bekleme__Gemini__d3__05,Bekleme salonunda akıllı telefonlarla oynanabilecek etkileşimli bilgi yarışmaları veya mini oyunlar sunun.,FAALIYET,1
+T4_bekleme,homogeneous,1,0.055054002954146086,T4_bekleme__Gemini__d1__06,"Bekleme süresini eğlenceli hale getirmek için büyük ekranlarda etkileşimli bilgi yarışmaları, bulmacalar veya sessiz eğlence içerikleri yayınlayın.",FAALIYET,1
+T4_bekleme,diverse,multi,0.1730427889593679,T4_bekleme__Claude__d3__15,"Yaşlılar, hamileler ve engelliler için öncelikli sıra hakkını şeffaf kurallarla uygulayın; adalet algısı memnuniyeti artırır.",SIRA,4
+T4_bekleme,diverse,multi,0.1730427889593679,T4_bekleme__Gemini__d2__16,Kişilerin kendi mobil cihazlarından bağlanıp ortak bir çalma listesine şarkı ekleyebileceği etkileşimli bir müzik sistemi kurun.,FAALIYET,1
+T4_bekleme,diverse,multi,0.1730427889593679,T4_bekleme__ChatGPT__d1__16,Tahmini işlem zamanına kalan süreyi gösteren görsel bir sayaç kullanılabilir.,BILGI,0
+T4_bekleme,diverse,multi,0.1730427889593679,T4_bekleme__Gemini__d5__18,Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.,ORTAM,3
+T4_bekleme,diverse,multi,0.1730427889593679,T4_bekleme__Gemini__d3__09,"Dijital ekranlarda kurumla ilgili bilgilendirici içerikler yerine ilgi çekici belgesel kesitleri, sanat videoları veya rahatlatıcı doğa görüntüleri yayınlayın.",FAALIYET,5
+T5_kayip_esya,homogeneous,2,0.044141938084490365,T5_kayip_esya__ChatGPT__d3__14,Kaybolan eşyaların bulunmasını kolaylaştırmak için artırılmış gerçeklik teknolojisiyle telefon ekranında yönlendirme işaretleri gösterilebilir.,TAKIP,2
+T5_kayip_esya,homogeneous,2,0.044141938084490365,T5_kayip_esya__Gemini__d2__08,"Akıllı gözlük veya telefon kamerası aracılığıyla odaya bakıldığında, kayıp eşyanın en son görüldüğü yeri artırılmış gerçeklik (AR) ile işaretleyen bir yazılım geliştirin.",TAKIP,2
+T5_kayip_esya,homogeneous,2,0.044141938084490365,T5_kayip_esya__Gemini__d5__20,"Artırılmış gerçeklik (AR) gözlükleri veya telefon kamerası üzerinden odaya bakıldığında, kayıp eşyanın yaydığı sinyali ekranda parlayan bir ok işaretiyle gösteren bir yön bulma yazılımı geliştirin.",TAKIP,2
+T5_kayip_esya,homogeneous,2,0.044141938084490365,T5_kayip_esya__ChatGPT__d5__17,Evdeki eşyaların bulunduğu konumları artırılmış gerçeklik teknolojisiyle telefon ekranında gösteren bir sistem geliştirilebilir.,TAKIP,2
+T5_kayip_esya,homogeneous,2,0.044141938084490365,T5_kayip_esya__Gemini__d4__17,Telefon kamerasıyla evin odalarını taradığınızda üzerinde özel yansıtıcı etiket bulunan eşyaları ekranda işaretleyen artırılmış gerçeklik (AR) uygulamaları kullanın.,TAKIP,2
+T5_kayip_esya,homogeneous,4,0.047329567011889416,T5_kayip_esya__ChatGPT__d3__08,"Akıllı saatler, kullanıcının önemli eşyalarından belirli bir mesafeden fazla uzaklaşması durumunda titreşimle uyarı verebilir.",UYARI,4
+T5_kayip_esya,homogeneous,4,0.047329567011889416,T5_kayip_esya__Gemini__d1__03,Eşyalar telefondan belirli bir mesafe uzaklaştığında akıllı saate titreşimli bildirim gönderen yakınlık sensörleri kullanın.,UYARI,4
+T5_kayip_esya,homogeneous,4,0.047329567011889416,T5_kayip_esya__Claude__d1__16,"Akıllı saatin titreyerek eşyanın geride kaldığını haber vermesi, telefon cepteyken bile uyarıyı fark ettirir.",UYARI,4
+T5_kayip_esya,homogeneous,4,0.047329567011889416,T5_kayip_esya__Gemini__d5__03,"Eşyalar kullanıcının telefonundan belirli bir mesafeden fazla uzaklaştığında akıllı saate anında titreşimli bildirim gönderen bir ""unutma kalkanı"" uygulaması oluşturun.",UYARI,4
+T5_kayip_esya,homogeneous,4,0.047329567011889416,T5_kayip_esya__Claude__d5__03,"Telefon, eşyadan belirli bir mesafe uzaklaştığında ""geride bıraktın"" uyarısı versin.",UYARI,4
+T5_kayip_esya,homogeneous,3,0.04962393438660837,T5_kayip_esya__ChatGPT__d1__08,Cüzdan ve anahtarlar için kablosuz takip özelliği bulunan akıllı saklama bölmeleri tasarlanabilir.,YER,3
+T5_kayip_esya,homogeneous,3,0.04962393438660837,T5_kayip_esya__ChatGPT__d2__12,Anahtar ve cüzdan için kablosuz bağlantıyla doluluk durumunu algılayan akıllı bir saklama kutusu tasarlanabilir.,YER,3
+T5_kayip_esya,homogeneous,3,0.04962393438660837,T5_kayip_esya__ChatGPT__d3__10,Anahtar ve cüzdanlar için kablosuz şarj özellikli akıllı saklama kutuları tasarlanabilir.,YER,3
+T5_kayip_esya,homogeneous,3,0.04962393438660837,T5_kayip_esya__ChatGPT__d4__18,"Cüzdan, anahtar ve kulaklıkların yerleştirildiğinde otomatik olarak kayıt altına alındığı akıllı saklama kutuları tasarlanabilir.",YER,3
+T5_kayip_esya,homogeneous,3,0.04962393438660837,T5_kayip_esya__ChatGPT__d5__06,Anahtar ve cüzdanların unutulmasını önlemek için kapı açıldığında eksik eşyaları bildiren akıllı bir sistem kurulabilir.,UYARI,3
+T5_kayip_esya,homogeneous,5,0.05628830495718207,T5_kayip_esya__Claude__d2__18,"Kulaklık ve küçük eşyalar için çantanın içinde fermuarlı, sabit bir bölme kullanın.",YER,5
+T5_kayip_esya,homogeneous,5,0.05628830495718207,T5_kayip_esya__Claude__d5__10,"Kulaklık kutusu için çantanızda veya montunuzda yalnızca ona ayrılmış, fermuarlı bir cep belirleyin.",YER,5
+T5_kayip_esya,homogeneous,5,0.05628830495718207,T5_kayip_esya__Claude__d3__07,"Kulaklık kutusunu ve cüzdanı çantada hep aynı, ayrılmış cebe koyun.",YER,5
+T5_kayip_esya,homogeneous,5,0.05628830495718207,T5_kayip_esya__Claude__d2__09,"Montun, çantanın ve sırt çantasının hep aynı cebini belirli bir eşyaya ayırın.",YER,5
+T5_kayip_esya,homogeneous,5,0.05628830495718207,T5_kayip_esya__Claude__d4__12,Kıyafet ve çantalarda her eşya için hep aynı cebi kullanma kuralı belirleyin.,YER,5
+T5_kayip_esya,homogeneous,1,0.05918627372901175,T5_kayip_esya__Claude__d1__02,"Kapı girişine konan bir ""eşya istasyonu"" (kase, askı ya da tepsi), her gün eşyaların aynı yere bırakılmasını alışkanlık hâline getirir.",YER,1
+T5_kayip_esya,homogeneous,1,0.05918627372901175,T5_kayip_esya__Gemini__d1__01,Kapı girişine üzerine ağırlık konulduğunda ışık yakan akıllı bir karşılama tepsisi yerleştirerek eşyaların her zaman aynı noktaya bırakılmasını teşvik edin.,YER,1
+T5_kayip_esya,homogeneous,1,0.05918627372901175,T5_kayip_esya__Gemini__d3__02,"Evin giriş kapısının hemen yanına, eve girer girmez anahtar ve cüzdanın konulacağı sabit ve belirgin bir tepsi veya askılık yerleştirin.",YER,1
+T5_kayip_esya,homogeneous,1,0.05918627372901175,T5_kayip_esya__Claude__d2__02,"Kapı girişine sabit bir ""anahtar ve cüzdan tepsisi"" koyun ve eve girer girmez eşyaları yalnızca oraya bırakın.",YER,1
+T5_kayip_esya,homogeneous,1,0.05918627372901175,T5_kayip_esya__Claude__d5__02,"Kapının hemen yanına bir ""kalkış istasyonu"" kurun: anahtar, cüzdan ve kulaklık için ayrı bölmeleri olan bir tepsi ya da duvar askısı kullanın.",YER,1
+T5_kayip_esya,homogeneous,0,0.061389897314668415,T5_kayip_esya__ChatGPT__d2__09,Anahtarlara karanlıkta parlayan fosforlu aksesuarlar takılarak görünürlükleri artırılabilir.,TASARIM,0
+T5_kayip_esya,homogeneous,0,0.061389897314668415,T5_kayip_esya__ChatGPT__d5__09,Cüzdan ve anahtar gibi eşyaların üzerine karanlıkta parlayan fosforlu kaplamalar eklenebilir.,TASARIM,0
+T5_kayip_esya,homogeneous,0,0.061389897314668415,T5_kayip_esya__Gemini__d1__05,Cüzdan ve kulaklık kutularının dış yüzeyini karanlıkta parlayan fosforlu malzemelerle kaplayarak loş ortamlarda görünürlüğü artırın.,TASARIM,0
+T5_kayip_esya,homogeneous,0,0.061389897314668415,T5_kayip_esya__ChatGPT__d3__11,Eşyaların üzerine karanlıkta parlayan fosforlu etiketler yapıştırılarak gece kolayca bulunmaları sağlanabilir.,TASARIM,0
+T5_kayip_esya,homogeneous,0,0.061389897314668415,T5_kayip_esya__Gemini__d4__08,Kablosuz kulaklık kutusunun kapağına yapıştırılan mini güneş enerjili veya fosforlu şeritler sayesinde eşyanın karanlıkta ve koltuk aralarında parlamasını sağlayın.,TASARIM,0
+T5_kayip_esya,diverse,multi,0.15731740330991859,T5_kayip_esya__Gemini__d2__11,Evdeki güvenlik kameralarına entegre edilen yapay zeka ile eşyaların en son nereye bırakıldığını kaydedip sorulduğunda söyleyen bir sesli asistan oluşturun.,TAKIP,2
+T5_kayip_esya,diverse,multi,0.15731740330991859,T5_kayip_esya__Gemini__d4__16,Pantolon ve ceket ceplerini fermuarlı veya çıtçıtlı modellerden seçerek oturup kalkarken eşyaların koltuk aralarına düşmesini önleyin.,TASARIM,1
+T5_kayip_esya,diverse,multi,0.15731740330991859,T5_kayip_esya__Claude__d5__17,Anahtarlığa karanlıkta parlayan ya da ışık yansıtan bir aksesuar ekleyin; çanta içinde veya loş ortamda kolayca görünsün.,TASARIM,5
+T5_kayip_esya,diverse,multi,0.15731740330991859,T5_kayip_esya__Claude__d2__16,Cüzdanınızdaki kartların ve belgelerin listesini ve bankaların iletişim bilgilerini güvenli bir yerde saklayın ki kaybolursa hemen bloke edebilesiniz.,YEDEK,3
+T5_kayip_esya,diverse,multi,0.15731740330991859,T5_kayip_esya__Gemini__d1__13,Kulaklık kutularına entegre edilen minyatür hoparlörler aracılığıyla telefon uygulaması üzerinden yüksek frekanslı arama sesi çalın.,TAKIP,0
+T6_hareket,homogeneous,3,0.034169699483526196,T6_hareket__Claude__d1__10,Aynı binadaki iş arkadaşlarınıza mesaj atmak yerine yanlarına giderek konuşun.,SUREC,3
+T6_hareket,homogeneous,3,0.034169699483526196,T6_hareket__Gemini__d3__10,Mesajlaşma uygulamaları üzerinden iletişim kurmak yerine aynı ofiste veya evde olduğunuz kişilerin yanına giderek konuşun.,SUREC,3
+T6_hareket,homogeneous,3,0.034169699483526196,T6_hareket__Gemini__d1__18,Ekip arkadaşlarınızla veya ev arkadaşlarınızla kısa bir konu konuşmanız gerektiğinde mesaj atmak yerine yanlarına yürüyerek gidin.,SUREC,3
+T6_hareket,homogeneous,3,0.034169699483526196,T6_hareket__Gemini__d5__13,"E-posta veya mesaj göndermek yerine, aynı ofiste veya evde bulunduğunuz kişilere söyleyeceklerinizi yanlarına yürüyerek iletin.",SUREC,3
+T6_hareket,homogeneous,3,0.034169699483526196,T6_hareket__Claude__d4__17,Mesajlaşmak yerine iş arkadaşının ya da sınıf arkadaşının yanına yürüyerek git.,SUREC,3
+T6_hareket,homogeneous,1,0.036433322342892184,T6_hareket__ChatGPT__d2__04,Çalışma masasının altına yerleştirilen mini pedal cihazlarıyla otururken bacak hareketleri yapılabilir.,ORTAM,1
+T6_hareket,homogeneous,1,0.036433322342892184,T6_hareket__Claude__d1__06,Masanın altına mini bir pedal egzersiz aleti koyarak çalışırken bacaklarınızı hareket ettirin.,ORTAM,1
+T6_hareket,homogeneous,1,0.036433322342892184,T6_hareket__Gemini__d3__05,Masa altında kullanıma uygun kompakt bir pedal egzersiz aleti veya denge tahtası edinerek otururken bacaklarınızı çalıştırın.,ORTAM,1
+T6_hareket,homogeneous,1,0.036433322342892184,T6_hareket__Gemini__d1__04,Bilgisayar başındayken alt bedeninizi aktif tutmak için masa altına yerleştirilen mini pedal cihazlarından faydalanın.,ORTAM,1
+T6_hareket,homogeneous,1,0.036433322342892184,T6_hareket__Claude__d4__06,Masanın altına küçük bir pedal egzersiz aleti koy ve okurken pedal çevir.,ORTAM,1
+T6_hareket,homogeneous,4,0.038571616408525314,T6_hareket__ChatGPT__d2__13,Yazıcı veya sık kullanılan ofis malzemeleri çalışma masasından uzağa konumlandırılarak kısa yürüyüşler teşvik edilebilir.,ORTAM,4
+T6_hareket,homogeneous,4,0.038571616408525314,T6_hareket__ChatGPT__d3__07,Yazıcı ve sık kullanılan ofis malzemeleri çalışma masasından uzağa konumlandırılabilir.,ORTAM,4
+T6_hareket,homogeneous,4,0.038571616408525314,T6_hareket__Gemini__d3__06,"Ofis veya çalışma odası içindeki yazıcı, çöp kutusu ve dosya dolabı gibi sık kullanılan eşyaları masanızdan birkaç adım uzağa yerleştirin.",ORTAM,4
+T6_hareket,homogeneous,4,0.038571616408525314,T6_hareket__Claude__d1__08,"Yazıcı, çöp kutusu ve sık kullandığınız eşyaları masanızdan biraz uzağa yerleştirin.",ORTAM,4
+T6_hareket,homogeneous,4,0.038571616408525314,T6_hareket__Gemini__d2__06,"Yazıcı, çöp kutusu veya sık kullandığınız dosyaları koltuğunuzdan uzanarak erişemeyeceğiniz bir mesafeye yerleştirin.",ORTAM,4
+T6_hareket,homogeneous,2,0.040332265845387925,T6_hareket__Gemini__d2__01,Bilgisayar veya telefonunuza her 45 dakikada bir çalacak bir alarm kurun ve alarm çaldığında 2 dakika boyunca ayağa kalkıp esneyin.,HATIRLATMA,2
+T6_hareket,homogeneous,2,0.040332265845387925,T6_hareket__Gemini__d5__01,Her saat başı çalacak şekilde telefonunuza alarm kurun ve çaldığında 2 dakika boyunca ayağa kalkıp esneme hareketleri yapın.,HATIRLATMA,2
+T6_hareket,homogeneous,2,0.040332265845387925,T6_hareket__Claude__d1__01,Her 30-45 dakikada bir telefona veya bilgisayara kısa bir hareket hatırlatıcısı kurun ve uyarı gelince 2-3 dakika ayağa kalkın.,HATIRLATMA,2
+T6_hareket,homogeneous,2,0.040332265845387925,T6_hareket__ChatGPT__d1__01,Telefon veya bilgisayara her saat başında kısa süreli ayağa kalkmayı hatırlatan bildirimler eklenebilir.,HATIRLATMA,2
+T6_hareket,homogeneous,2,0.040332265845387925,T6_hareket__Claude__d3__06,"Akıllı saatinizde ya da telefonunuzda her saat başı ""kalk ve hareket et"" hatırlatıcısı kurun.",HATIRLATMA,2
+T6_hareket,homogeneous,0,0.04379953964555873,T6_hareket__ChatGPT__d5__20,Akıllı saatler aracılığıyla kişiye özel hareket hedefleri belirlenerek gün içindeki aktivite düzenli takip edilebilir.,OYUN,0
+T6_hareket,homogeneous,0,0.04379953964555873,T6_hareket__Claude__d1__15,Adım sayar veya akıllı saat kullanarak günlük adım hedefi belirleyin ve takip edin.,OYUN,0
+T6_hareket,homogeneous,0,0.04379953964555873,T6_hareket__Gemini__d2__19,Günlük adım sayınızı takip eden bir akıllı saat veya telefon uygulaması kullanarak her saat başı en az 250 adım atma hedefi belirleyin.,OYUN,0
+T6_hareket,homogeneous,0,0.04379953964555873,T6_hareket__Gemini__d5__20,Akıllı saatinizin veya telefonunuzun adım sayar bildirimlerini açarak kendinize günlük ulaşılabilir bir adım hedefi koyun ve akşamları bu hedefi tamamlayın.,OYUN,0
+T6_hareket,homogeneous,0,0.04379953964555873,T6_hareket__Claude__d3__18,Günlük adım hedefi belirleyip ilerlemenizi bir uygulama üzerinden takip edin.,OYUN,0
+T6_hareket,homogeneous,5,0.04629481275165048,T6_hareket__Gemini__d1__17,Oturma pozisyonundayken sırt ve bacak kaslarınızı çalıştırmak için her yarım saatte bir masa sandalyesinde oturarak bacak kaldırma egzersizi uygulayın.,DIGER,5
+T6_hareket,homogeneous,5,0.04629481275165048,T6_hareket__Gemini__d2__09,Oturduğunuz sandalyede çalışırken saat başı 1 dakika boyunca bacaklarınızı yere paralel uzatıp indirerek karın ve bacak kaslarınızı çalıştırın.,DIGER,5
+T6_hareket,homogeneous,5,0.04629481275165048,T6_hareket__Gemini__d5__10,Sandalyenizde otururken saat başı 10 tekrar olacak şekilde bacaklarınızı öne doğru uzatıp kaldırarak üst bacak kaslarınızı çalıştırın.,DIGER,5
+T6_hareket,homogeneous,5,0.04629481275165048,T6_hareket__Gemini__d4__11,"Sandalyenizde otururken saat başı bacak kaldırma, ayak bileği döndürme ve omuz germe hareketleri yapın.",DIGER,5
+T6_hareket,homogeneous,5,0.04629481275165048,T6_hareket__Gemini__d3__17,"Oturduğunuz yerden her saat başı 10 kez omuz çevirme, boyun esnetme ve bacak kaldırma egzersizleri uygulayın.",DIGER,5
+T6_hareket,diverse,multi,0.16198924433846212,T6_hareket__ChatGPT__d2__16,Çalışma arkadaşları arasında günlük hareket hedeflerine dayalı küçük yarışmalar düzenlenebilir.,OYUN,0
+T6_hareket,diverse,multi,0.16198924433846212,T6_hareket__Gemini__d5__10,Sandalyenizde otururken saat başı 10 tekrar olacak şekilde bacaklarınızı öne doğru uzatıp kaldırarak üst bacak kaslarınızı çalıştırın.,DIGER,5
+T6_hareket,diverse,multi,0.16198924433846212,T6_hareket__Claude__d2__19,Kahve veya çayı ofis mutfağında hazırlayın; makineyi masanızın yanına koymayın.,ORTAM,4
+T6_hareket,diverse,multi,0.16198924433846212,T6_hareket__Claude__d5__11,"Ders kayıtlarını, podcast'leri veya sesli kitapları yürüyüş yaparken dinleyin.",SUREC,3
+T6_hareket,diverse,multi,0.16198924433846212,T6_hareket__ChatGPT__d4__11,Bilgisayara bağlanan hareket sensörleriyle uzun süre hareketsiz kalındığında kullanıcı uyarılabilir.,HATIRLATMA,2
+T7_cop,homogeneous,1,0.03449423596943506,T7_cop__Claude__d2__02,"Çöp kutuları, insanların yürüdüğü güzergâhlara ve oturma alanlarının hemen yanına, birbirini gözden kaybetmeyecek aralıklarla yerleştirilsin.",ALTYAPI,1
+T7_cop,homogeneous,1,0.03449423596943506,T7_cop__Gemini__d4__01,"Çöp kutularını oturma banklarının ve yürüyüş yollarının hemen yanına, kullanıcıların çöp atmak için rotalarından sapmalarını gerektirmeyecek şekilde sık aralıklarla yerleştirin.",ALTYAPI,1
+T7_cop,homogeneous,1,0.03449423596943506,T7_cop__Claude__d4__01,"Çöp kutularını, insanların çöpünü attığı yerlerde ve yürüme yolları üzerinde, kolayca görülecek noktalara yerleştirin.",ALTYAPI,1
+T7_cop,homogeneous,1,0.03449423596943506,T7_cop__Claude__d5__01,"Çöp kutularını, insanların en çok oturduğu, yemek yediği ve geçtiği noktalara yakın yerleştirin.",ALTYAPI,1
+T7_cop,homogeneous,1,0.03449423596943506,T7_cop__Claude__d3__01,"Çöp kutularını en çok çöp bırakılan noktalara, örneğin oturma alanlarına, piknik alanlarına ve büfe çıkışlarına taşıyın.",ALTYAPI,1
+T7_cop,homogeneous,2,0.04244331562198959,T7_cop__Claude__d2__13,Çöp atma cezaları belirgin tabelalarla duyurulsun ve sık şikâyet alınan noktalarda kameralarla caydırıcılık artırılsın.,YAPTIRIM,2
+T7_cop,homogeneous,2,0.04244331562198959,T7_cop__Claude__d5__10,Sık çöp atılan sıcak noktalara kamera ve uyarı tabelası koyarak caydırıcılığı artırın.,YAPTIRIM,2
+T7_cop,homogeneous,2,0.04244331562198959,T7_cop__Claude__d4__12,Belirli alanlarda kamera ve otomatik tespit sistemleri kurun; çöp atanlara uyarı ya da ceza gönderilsin.,YAPTIRIM,2
+T7_cop,homogeneous,2,0.04244331562198959,T7_cop__Gemini__d1__13,Yere çöp atma alışkanlığının yoğun olduğu kör noktalara sahte veya gerçek güvenlik kameraları yerleştirin.,YAPTIRIM,2
+T7_cop,homogeneous,2,0.04244331562198959,T7_cop__ChatGPT__d2__07,Yerlere çöp atılmasını azaltmak için belirli alanlarda kamera destekli denetim sistemleri kullanılmalıdır.,YAPTIRIM,2
+T7_cop,homogeneous,3,0.044534971719705906,T7_cop__Claude__d1__03,Sigara izmaritleri için oylama yapılan “anket küllükleri” koyarak izmarit atmayı eğlenceli bir etkileşime dönüştürün.,DURTME,3
+T7_cop,homogeneous,3,0.044534971719705906,T7_cop__Claude__d3__04,Sigara izmaritleri için iki seçenekli oylama kutuları koyun; insanlar izmariti attıkları bölmeyle eğlenceli bir soruya oy versin.,DURTME,3
+T7_cop,homogeneous,3,0.044534971719705906,T7_cop__Claude__d4__14,"Sigara izmaritleri için ""Hangisi daha iyi: A mı, B mi?"" gibi oylama yapan eğlenceli izmarit kutuları koyun.",DURTME,3
+T7_cop,homogeneous,3,0.044534971719705906,T7_cop__Gemini__d4__12,"Çöp atma alışkanlığını eğlenceli hale getirmek için sigara izmaritlerine özel, üzerinde ""Hangi takım şampiyon olur?"" gibi anket soruları bulunan iki bölmeli oylama kutuları koyun.",DURTME,3
+T7_cop,homogeneous,3,0.044534971719705906,T7_cop__Claude__d5__15,"Sigara izmaritleri için ayrı küllükler koyun; bunları ""hangi takımı tutuyorsun"" gibi oylama kutularına dönüştürün.",DURTME,3
+T7_cop,homogeneous,0,0.04653219422245103,T7_cop__Claude__d1__10,Alanlara “Bu parkı komşularınız temiz tutuyor” gibi sosyal norm vurgulayan tabelalar asın.,BILGI,0
+T7_cop,homogeneous,0,0.04653219422245103,T7_cop__Claude__d2__08,"Çöplerin sık bırakıldığı noktalara, ""Bu parkı 300 komşunuz temiz tutuyor"" gibi sosyal norm vurgulu tabelalar asılsın.",BILGI,0
+T7_cop,homogeneous,0,0.04653219422245103,T7_cop__Gemini__d3__09,"Yere çöp atmanın cezalarını belirten tabelalar yerine, ""Bu parkı temiz tutan mahalle sakinlerimize teşekkür ederiz"" gibi pozitif sosyal norm mesajları içeren tabelalar asın.",BILGI,0
+T7_cop,homogeneous,0,0.04653219422245103,T7_cop__Gemini__d4__04,"Buraya çöp atmayın"" gibi emir kipleri yerine, ""Mahallemizin %92'si çöpünü kutuya atıyor"" gibi olumlu sosyal norm mesajları içeren tabelalar asın.",BILGI,0
+T7_cop,homogeneous,0,0.04653219422245103,T7_cop__Claude__d3__13,"Tabelalarda yasak dili yerine ""Bu parkı kullananların %95'i çöpünü kutuya atıyor"" gibi sosyal norm mesajları kullanın.",BILGI,0
+T7_cop,homogeneous,4,0.08865346587330361,T7_cop__ChatGPT__d1__05,Park girişlerine çevre temizliğinin önemini anlatan bilgilendirici tabelalar yerleştirilmelidir.,BILGI,4
+T7_cop,homogeneous,4,0.08865346587330361,T7_cop__Claude__d3__07,"Parkın girişine kaç gündür çöpsüz kalındığını gösteren bir tabela asın, böylece ziyaretçiler bu seriyi bozmamak için özen göstersin.",DURTME,4
+T7_cop,homogeneous,4,0.08865346587330361,T7_cop__Claude__d5__04,Çöpün ne kadar sürede doğada çözündüğünü gösteren dikkat çekici tabelalar asın.,BILGI,4
+T7_cop,homogeneous,4,0.08865346587330361,T7_cop__ChatGPT__d5__18,Çöp kutularının yakınlarına atıkların doğada çözünme sürelerini gösteren bilgilendirici görseller yerleştirmek.,BILGI,4
+T7_cop,homogeneous,4,0.08865346587330361,T7_cop__Gemini__d1__06,Alanın temiz kalmasının doğaya ve mahalle bütçesine katkısını gösteren basit infografik tabelalar asın.,BILGI,4
+T7_cop,diverse,multi,0.16901450337715143,T7_cop__Claude__d5__18,"Kutuların kapaklarını, rüzgârın ve hayvanların çöpleri saçamayacağı şekilde tasarlayın.",ALTYAPI,1
+T7_cop,diverse,multi,0.16901450337715143,T7_cop__Gemini__d1__07,"Göz hizasına yerleştirilen ""İzleniyorsunuz"" temalı gerçekçi insan gözü illüstrasyonlarıyla psikolojik caydırıcılık oluşturun.",DURTME,5
+T7_cop,diverse,multi,0.16901450337715143,T7_cop__Claude__d3__20,"Mahallelinin katıldığı ve gönüllü sakinlerin düzenlediği aylık ""parkımı benimsiyorum"" etkinlikleri yaparak alanı sahiplenme duygusunu güçlendirin.",TOPLULUK,0
+T7_cop,diverse,multi,0.16901450337715143,T7_cop__Gemini__d1__06,Alanın temiz kalmasının doğaya ve mahalle bütçesine katkısını gösteren basit infografik tabelalar asın.,BILGI,4
+T7_cop,diverse,multi,0.16901450337715143,T7_cop__Claude__d4__14,"Sigara izmaritleri için ""Hangisi daha iyi: A mı, B mi?"" gibi oylama yapan eğlenceli izmarit kutuları koyun.",DURTME,3
+T8_gurultu,homogeneous,4,0.025732502091712593,T8_gurultu__Claude__d1__06,Masaların arasına ses emici kumaş kaplı seperatörler konulsun.,AKUSTIK,4
+T8_gurultu,homogeneous,4,0.025732502091712593,T8_gurultu__Claude__d5__05,Masaların arasına ses emici kumaştan yapılmış ayırıcı paneller koyun.,AKUSTIK,4
+T8_gurultu,homogeneous,4,0.025732502091712593,T8_gurultu__Gemini__d4__03,"Çalışma masaları veya oturma grupları arasına kumaş kaplı, yüksek yoğunluklu akustik masa seperatörleri yerleştirin.",AKUSTIK,4
+T8_gurultu,homogeneous,4,0.025732502091712593,T8_gurultu__Gemini__d3__03,Çalışma veya oturma masalarının arasına ses kesici keçe veya kumaş kaplı masaüstü seperatörler yerleştirin.,AKUSTIK,4
+T8_gurultu,homogeneous,4,0.025732502091712593,T8_gurultu__Gemini__d2__03,Masaların arasına masa üstü akustik seperatörler koyarak yan yana oturan kişilerin birbirlerinin sesinden etkilenmesini azaltın.,AKUSTIK,4
+T8_gurultu,homogeneous,0,0.030050998904644733,T8_gurultu__Claude__d4__06,Arka planda hafif bir beyaz gürültü ya da doğa sesi çalarak konuşmaların daha az duyulmasını sağlayın.,MASKELEME,0
+T8_gurultu,homogeneous,0,0.030050998904644733,T8_gurultu__Gemini__d2__05,Ortamdaki ani ve rahatsız edici konuşma seslerini maskelemek için arka planda düşük desibelli beyaz gürültü veya doğa sesleri çalın.,MASKELEME,0
+T8_gurultu,homogeneous,0,0.030050998904644733,T8_gurultu__Gemini__d1__06,Ortama hafif ve sabit bir beyaz gürültü (white noise) veya doğa sesi verilerek ani konuşma ve tıklama sesleri maskelenebilir.,MASKELEME,0
+T8_gurultu,homogeneous,0,0.030050998904644733,T8_gurultu__Claude__d3__06,Konuşmaları maskeleyen düşük seviyeli bir arka plan sesi (beyaz gürültü veya doğa sesi) sistemi kurun.,MASKELEME,0
+T8_gurultu,homogeneous,0,0.030050998904644733,T8_gurultu__Gemini__d4__04,Ortamdaki arka plan seslerini maskelemek için düşük frekanslı beyaz gürültü (white noise) veya doğa sesleri yayan ses maskeleme sistemleri kurun.,MASKELEME,0
+T8_gurultu,homogeneous,5,0.0360096485709564,T8_gurultu__ChatGPT__d1__07,Kullanıcılara telefonlarını titreşim modunda tutmalarını hatırlatan bildirimler gönderilebilir.,NORM,5
+T8_gurultu,homogeneous,5,0.0360096485709564,T8_gurultu__ChatGPT__d4__08,Kullanıcılara telefonlarını titreşim moduna almalarını hatırlatan görsel işaretler konulabilir.,NORM,5
+T8_gurultu,homogeneous,5,0.0360096485709564,T8_gurultu__ChatGPT__d2__09,Kullanıcıların telefonlarını sessiz veya titreşim modunda tutmalarını hatırlatan bilgilendirme işaretleri yerleştirilebilir.,NORM,5
+T8_gurultu,homogeneous,5,0.0360096485709564,T8_gurultu__ChatGPT__d5__08,Telefonların yüksek sesle çalmasını önlemek amacıyla titreşim modunu hatırlatan görsel uyarılar kullanılabilir.,NORM,5
+T8_gurultu,homogeneous,5,0.0360096485709564,T8_gurultu__Gemini__d1__08,Kullanıcıların telefonlarını ve bilgisayarlarını sessiz veya titreşim modunda tutmaları için görünür yerlere hatırlatıcı görseller asılabilir.,NORM,5
+T8_gurultu,homogeneous,1,0.037059639771932794,T8_gurultu__Claude__d1__11,Grup çalışmaları için önceden rezerve edilebilen kapalı toplantı odaları ayrılsın.,REZERVASYON,1
+T8_gurultu,homogeneous,1,0.037059639771932794,T8_gurultu__Claude__d4__12,"Grup çalışmaları için randevuyla ayrılabilen, kapısı kapanan toplantı odaları sağlayın.",REZERVASYON,1
+T8_gurultu,homogeneous,1,0.037059639771932794,T8_gurultu__Claude__d2__10,Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.,REZERVASYON,1
+T8_gurultu,homogeneous,1,0.037059639771932794,T8_gurultu__Claude__d3__11,Grup çalışmaları için küçük toplantı odalarının veya köşelerin çevrim içi rezervasyonla ayrılabilmesini sağlayın.,REZERVASYON,1
+T8_gurultu,homogeneous,1,0.037059639771932794,T8_gurultu__Gemini__d5__20,Grup çalışması yapmak isteyen kişiler için rezervasyonla kullanılabilen küçük cam bölmeli toplantı odaları oluşturabilirsiniz.,REZERVASYON,1
+T8_gurultu,homogeneous,2,0.04367164988782163,T8_gurultu__ChatGPT__d1__18,Gürültü yoğunluğunu gösteren renkli göstergelerle kullanıcıların ses seviyelerini kendilerinin kontrol etmesi sağlanabilir.,GERIBILDIRIM,2
+T8_gurultu,homogeneous,2,0.04367164988782163,T8_gurultu__Claude__d5__07,Gürültü seviyesi belli bir eşiği aştığında renk değiştiren görsel ses göstergeleri yerleştirin.,GERIBILDIRIM,2
+T8_gurultu,homogeneous,2,0.04367164988782163,T8_gurultu__Claude__d3__07,Ses seviyesi belirli bir eşiği geçtiğinde renk değiştiren görsel desibel göstergeleri yerleştirin.,GERIBILDIRIM,2
+T8_gurultu,homogeneous,2,0.04367164988782163,T8_gurultu__Claude__d1__08,Ortamdaki ses seviyesini ölçüp eşik aşıldığında renk değiştiren bir gösterge panosu kurulsun.,GERIBILDIRIM,2
+T8_gurultu,homogeneous,2,0.04367164988782163,T8_gurultu__ChatGPT__d4__07,Belirlenen ses eşiği aşıldığında renk değiştiren uyarı lambaları yerleştirilebilir.,GERIBILDIRIM,2
+T8_gurultu,homogeneous,3,0.09111231512988872,T8_gurultu__Claude__d1__20,Alanın ses kurallarını kullanıcıların birlikte belirlediği kısa bir ortak sözleşme hazırlanıp asılsın.,NORM,3
+T8_gurultu,homogeneous,3,0.09111231512988872,T8_gurultu__Claude__d2__17,Alanın kurallarını kullanıcıların birlikte belirlemesini sağlayın ve ortak bir davranış sözleşmesi hazırlayın.,NORM,3
+T8_gurultu,homogeneous,3,0.09111231512988872,T8_gurultu__Claude__d3__09,"Alanın girişine kısa ve dostça bir ""ses görgüsü"" kuralları panosu asın.",KURAL,3
+T8_gurultu,homogeneous,3,0.09111231512988872,T8_gurultu__Gemini__d2__16,Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.,KURAL,3
+T8_gurultu,homogeneous,3,0.09111231512988872,T8_gurultu__Claude__d5__20,Alan kullanım kurallarını kısa bir oryantasyonla veya dijital ekranlarla yeni gelenlere düzenli olarak tanıtın.,KURAL,3
+T8_gurultu,diverse,multi,0.17031896760023613,T8_gurultu__Claude__d3__18,Yan yana olanların konuşmak yerine mesajlaşabileceği dijital bir iç iletişim kanalı kurun.,DIGER,1
+T8_gurultu,diverse,multi,0.17031896760023613,T8_gurultu__Gemini__d2__20,Havalandırma ve iklimlendirme sistemlerinin fan hızlarını optimize ederek arka plandaki mekanik uğultuyu minimum seviyeye indirin.,AKUSTIK,0
+T8_gurultu,diverse,multi,0.17031896760023613,T8_gurultu__Claude__d4__07,Girişte ve masalarda bölge kurallarını gösteren açık ve görünür tabelalar asın.,KURAL,3
+T8_gurultu,diverse,multi,0.17031896760023613,T8_gurultu__Claude__d2__09,Telefonların sessiz veya titreşim modunda tutulmasını hatırlatan kısa ve kibar uyarılar asın.,NORM,5
+T8_gurultu,diverse,multi,0.17031896760023613,T8_gurultu__ChatGPT__d4__18,Gürültü seviyesinin gün içindeki değişimini ölçen sensörlerle en gürültülü saatler belirlenebilir.,GERIBILDIRIM,4

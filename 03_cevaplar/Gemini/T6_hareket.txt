@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Gemini
+# GÖREV: T6 – Masa başında hareketsizliğin azaltılması
+# Prompt dosyası: 02_promptlar/T6_hareket_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 10:42
+SOHBET LİNKİ: https://share.gemini.google/4jmsIirIIXEb
+
+--- CEVAP BAŞLANGIÇ ---
+1. Telefon görüşmelerinizi ve sesli toplantılarınızı koltukta oturmak yerine oda veya ofis içinde yürüyerek yapın.
+2. Sürekli su doldurmak için kalkmanızı sağlayacak küçük hacimli bir su bardağı veya matara kullanın.
+3. Çalışma zamanlayıcınızı Pomodoro tekniğine göre ayarlayın ve her 25 dakikalık odaklanmanın ardından 5 dakika boyunca esneme hareketleri yapın.
+4. Bilgisayar başındayken alt bedeninizi aktif tutmak için masa altına yerleştirilen mini pedal cihazlarından faydalanın.
+5. Okuma, video izleme veya beyin fırtınası yapma gibi klavye gerektirmeyen işlerinizde yüksekliği ayarlanabilir bir masa kullanarak ayakta çalışın.
+6. Gün içinde tuvalet veya mutfak ihtiyaçlarınız için bulunduğunuz kattaki yerine bir alt veya bir üst kattaki alanları merdiven kullanarak tercih edin.
+7. İş veya ders molalarında kahve hazırlarken tezgah başında beklemek yerine birkaç set baldır yükseltme (calf raise) hareketi yapın.
+8. Büyük ekranlı bir sürahi veya termosu masanızın hemen yanına koymak yerine odanın en uzak köşesine yerleştirin.
+9. Oturduğunuz sandalyeyi günün belirli saatlerinde denge topu (pilates topu) ile değiştirerek karın ve sırt kaslarınızı sürekli aktif tutun.
+10. Dinlediğiniz sesli kitapları, ders kayıtlarını veya sektörel podcast'leri masa başında değil, dışarıda tempolu yürüyüş yaparken dinleyin.
+11. Mesajlaşma uygulamaları üzerinden yanıt verebileceğiniz kısa işleri masanızda otururken değil, ayakta esnerken telefonunuzdan halledin.
+12. Çalışma masanızın altına bir ayak masaj rulosu koyarak işinize odaklandığınız anlarda bile ayaklarınızı ve bileklerinizi sürekli hareket ettirin.
+13. Yazıcı, çöp kutusu ve sık kullandığınız kırtasiye malzemelerini kol mesafenizden çıkarıp ayağa kalkmanızı gerektirecek bir noktaya taşıyın.
+14. Bilgisayarınıza her saat başı ekranda beliren ve sizi 2 dakikalık basit ofis egzersizlerine yönlendiren bir hatırlatıcı uygulaması kurun.
+15. Öğle yemeği veya kahve molalarınızda sipariş vermek yerine restoran ya da kafeye yürüyerek gidip gelmeyi tercih edin.
+16. Bir dosyayı yüklerken, bilgisayarınız güncellenirken veya bir sayfanın açılmasını beklerken oturduğunuz yerden kalkıp birkaç squat yapın.
+17. Oturma pozisyonundayken sırt ve bacak kaslarınızı çalıştırmak için her yarım saatte bir masa sandalyesinde oturarak bacak kaldırma egzersizi uygulayın.
+18. Ekip arkadaşlarınızla veya ev arkadaşlarınızla kısa bir konu konuşmanız gerektiğinde mesaj atmak yerine yanlarına yürüyerek gidin.
+19. Günlük adım hedefinize ulaşmak için sabah işe veya derse başlamadan önce evin içinde ya da sokakta 10 dakikalık bir ısınma yürüyüşü rutini oluşturun.
+20. Klasik bir sandalye yerine diz çökmeli (ergonomik kneeling) sandalye veya aktif oturma taburesi kullanarak otururken bile postürünüzü ve kaslarınızı dinamik tutun.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 10:43
+SOHBET LİNKİ: https://share.gemini.google/4FyFxCDaeKW4
+
+--- CEVAP BAŞLANGIÇ ---
+1. Bilgisayar veya telefonunuza her 45 dakikada bir çalacak bir alarm kurun ve alarm çaldığında 2 dakika boyunca ayağa kalkıp esneyin.
+2. Telefon görüşmelerinizi ve sesli toplantılarınızı mutlaka odanın içinde yürüyerek gerçekleştirin.
+3. Su şişenizi büyük bir sürahi yerine küçük bir bardakla değiştirerek su almak için daha sık ayağa kalkmak zorunda kalın.
+4. Çalışma masanızın yüksekliğini ayarlayabiliyorsanız günün belirli saatlerinde işlerinizi ayakta yapın.
+5. Pomodorodaki 5 dakikalık kısa molaları ekrana bakmak yerine yerinde zıplama veya şınav çekme gibi mini egzersizlerle değerlendirin.
+6. Yazıcı, çöp kutusu veya sık kullandığınız dosyaları koltuğunuzdan uzanarak erişemeyeceğiniz bir mesafeye yerleştirin.
+7. Öğle aralarınızda yemek yedikten sonra masanıza dönmeden önce açık havada veya bina içinde 10 dakikalık tempolu bir yürüyüş yapın.
+8. Okumanız gereken uzun metinleri veya ders notlarını sesli olarak dinleyerek odada tur atın.
+9. Oturduğunuz sandalyede çalışırken saat başı 1 dakika boyunca bacaklarınızı yere paralel uzatıp indirerek karın ve bacak kaslarınızı çalıştırın.
+10. Masanızın altına taşınabilir bir mini pedal bisikleti yerleştirerek çalışırken aynı anda pedal çevirin.
+11. Asansör veya yürüyen merdiven kullanmak yerine bina içindeki tüm kat geçişlerinde merdivenleri tercih edin.
+12. Tuvalet ihtiyacınız için her zaman çalıştığınız kata en uzak olan lavaboyu kullanın.
+13. Klasik ofis sandalyesi yerine günün birkaç saati denge topu (pilates topu) üzerinde oturarak merkez bölgesi kaslarınızı aktif tutun.
+14. Akşam ertesi gün için kıyafet hazırlamak veya çanta toplamak gibi küçük ev işlerini çalışma molalarınıza dağıtın.
+15. Beyin fırtınası yaparken veya zor bir problem üzerinde düşünürken koltukta oturmak yerine ayakta volta atın.
+16. E-postalarınızı veya mesajlarınızı kontrol etmeden önce kendinize 10 adet squat (çömelme) yapma kuralı koyun.
+17. Masanızın üzerine bir kum saati koyun ve kum her bittiğinde ayağa kalkıp omuzlarınızı ve boynunuzu esnetin.
+18. Evden çalışıyorsanız kahve veya çay demleme süreçlerinde mutfakta beklerken baldır yükseltme (calf raise) egzersizi yapın.
+19. Günlük adım sayınızı takip eden bir akıllı saat veya telefon uygulaması kullanarak her saat başı en az 250 adım atma hedefi belirleyin.
+20. İş veya ders bitiminde masadan kalkar kalkmaz 5 dakikalık temel bir germe rutini uygulayarak gün boyu kasılan kaslarınızı rahatlatın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 10:43
+SOHBET LİNKİ: https://share.gemini.google/RuMtbFI3P7rT
+
+--- CEVAP BAŞLANGIÇ ---
+1. Çalışma masanızın yüksekliğini ayarlayarak veya ayakta çalışmaya uygun bir stand kullanarak günün belirli saatlerini ayakta geçirin.
+2. Telefon görüşmelerinizi ve sesli toplantılarınızı mutlaka odanın içinde yürüyerek gerçekleştirin.
+3. Su ihtiyacınızı büyük bir sürahi yerine küçük bir bardakla karşılayarak su doldurmak için sık sık kalkın.
+4. Bilgisayarınıza her 45-50 dakikada bir 2 dakikalık esneme veya yürüme molası hatırlatıcısı kuran bir uygulama yükleyin.
+5. Masa altında kullanıma uygun kompakt bir pedal egzersiz aleti veya denge tahtası edinerek otururken bacaklarınızı çalıştırın.
+6. Ofis veya çalışma odası içindeki yazıcı, çöp kutusu ve dosya dolabı gibi sık kullanılan eşyaları masanızdan birkaç adım uzağa yerleştirin.
+7. İş veya ders molalarında sosyal medyada gezinmek yerine 10 adet squat, şınav veya duvar şınavı yapın.
+8. Kahve veya çay demlenirken mutfakta beklemek yerine baldır yükseltme (calf raise) veya hafif esneme hareketleri yapın.
+9. Geleneksel ofis koltuğu yerine karın ve sırt kaslarınızı sürekli aktif tutacak bir pilates topu üzerinde oturun.
+10. Mesajlaşma uygulamaları üzerinden iletişim kurmak yerine aynı ofiste veya evde olduğunuz kişilerin yanına giderek konuşun.
+11. Öğle yemeği molalarınızda yemeğinizi masada yemek yerine dışarıda kısa bir yürüyüş yaparak farklı bir mekanda yiyin.
+12. Masanızın altına bir direnç bandı sabitleyerek okuma yaparken veya video izlerken kol ve omuz egzersizleri yapın.
+13. Sesli kitap dinleme veya ders tekrarlarını kulaklığınızı takıp açık havada ya da ev içinde yürüyerek yapın.
+14. Bina içi ulaşımda asansör ve yürüyen merdiven yerine her zaman normal merdivenleri tercih edin.
+15. Akıllı saatinizin veya telefonunuzun hareketsizlik uyarılarını aktif hale getirerek saatlik adım hedeflerinizi tamamlamaya çalışın.
+16. İşe veya kütüphaneye giderken toplu taşıma kullanıyorsanız bir veya iki durak önce inip kalan mesafeyi tempolu yürüyün.
+17. Oturduğunuz yerden her saat başı 10 kez omuz çevirme, boyun esnetme ve bacak kaldırma egzersizleri uygulayın.
+18. Uzun metinleri veya ders notlarını ekrandan okumak yerine çıktısını alıp ev veya ofis içinde dolaşarak okuyun.
+19. Çalışma masanızın altına ayaklarınızla yuvarlayabileceğiniz bir masaj topu koyarak ayak tabanlarınızı ve bileklerinizi sürekli hareket ettirin.
+20. Tuvalet ihtiyacınız için bulunduğunuz kattaki yerine bir alt veya üst kattaki tuvaleti kullanarak ekstra merdiven çıkın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 10:43
+SOHBET LİNKİ: https://share.gemini.google/O61ZrD9Wavl5
+
+--- CEVAP BAŞLANGIÇ ---
+1. Telefon görüşmelerini oturarak yapmak yerine oda içinde yürüyerek gerçekleştirin.
+2. Her 45 dakikalık odaklanma seansının ardından 5 dakikalık zorunlu esneme ve yürüme molası ayarlayın.
+3. Çalışma masanızın yüksekliğini ayarlayarak günün belirli saatlerinde ayakta çalışmaya geçin.
+4. Su içmek için büyük bir sürahi yerine küçük bir bardak kullanın ve su bittikçe mutfağa yürüyün.
+5. Asansör veya yürüyen merdiven kullanmak yerine her fırsatta merdivenleri tercih edin.
+6. Gün içinde en uzak konumdaki tuvaleti veya ortak alanı kullanarak adım sayınızı artırın.
+7. Ders veya iş arası verdiğinizde sosyal medyaya bakmak yerine 10 adet squat veya şınav çekin.
+8. Sesli kitap veya podcast dinleyerek takip edebileceğiniz işleri açık havada yürüyüş yaparken tamamlayın.
+9. Masanızın altına taşınabilir bir mini pedal egzersiz aleti yerleştirerek çalışırken pedal çevirin.
+10. Toplantılarınızı veya beyin fırtınası seanslarınızı ofis içinde ya da dışarıda yürüyerek yapın.
+11. Sandalyenizde otururken saat başı bacak kaldırma, ayak bileği döndürme ve omuz germe hareketleri yapın.
+12. Çöp kutusunu masanızın hemen yanından kaldırıp odanın diğer köşesine koyarak her atıkta ayağa kalkın.
+13. Kısa mesafeli ulaşım ihtiyaçlarınızda araç veya toplu taşıma kullanmak yerine yürümeyi seçin.
+14. Bilgisayarınızda bir dosya yüklenirken veya sayfa açılırken geçen kısa sürelerde ayağa kalkıp gerinin.
+15. Klasik çalışma sandalyesi yerine denge topu kullanarak gün boyu karın ve sırt kaslarınızı aktif tutun.
+16. İş veya ders bitiminde masadan kalkar kalkmaz 15 dakikalık tempolu bir yürüyüş rutini oluşturun.
+17. Notlarınızı veya ders materyallerinizi yüksek bir rafın üzerine koyun ve her ihtiyacınız olduğunda uzanarak alın.
+18. Öğle yemeğini masanızda yemek yerine yürüyerek ulaşabileceğiniz bir kafeye veya parka gidin.
+19. Akıllı saatinize veya telefonunuza saatlik hareketsizlik uyarıları kurarak bildirim geldiğinde 2 dakika yürüyün.
+20. Masa altındaki ayak destek aparatını hareketli bir modelle değiştirerek ayak kaslarınızı sürekli çalıştırın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 10:43
+SOHBET LİNKİ: https://share.gemini.google/Oxaz0Yzak8VG
+
+--- CEVAP BAŞLANGIÇ ---
+1. Her saat başı çalacak şekilde telefonunuza alarm kurun ve çaldığında 2 dakika boyunca ayağa kalkıp esneme hareketleri yapın.
+2. Telefon görüşmelerinizi ve sesli toplantılarınızı mutlaka odanın içinde yürüyerek gerçekleştirin.
+3. Masanızda büyük bir sürahi yerine küçük bir bardak bulundurun; böylece su içmek için sık sık mutfağa yürümek zorunda kalırsınız.
+4. Bilgisayar başındayken alt bedeninizi aktif tutmak için masa altına yerleştirilen mini pedal cihazlarından kullanın.
+5. Asansör yerine her zaman merdivenleri tercih ederek gün içine doğal bir kardiyo egzersizi ekleyin.
+6. Gün içinde belirli saatlerde ayakta çalışabilmek için yüksekliği ayarlanabilir bir masa veya masa yükseltici aparat edinin.
+7. Pomodoro tekniğini uygulayın ve her 25 dakikalık odaklanma süresinin ardından verilen 5 dakikalık molalarda oturduğunuz yerden kalkıp dolaşın.
+8. Kişisel çöp kutunuzu masanızın hemen yanından kaldırıp odanın en uzak köşesine yerleştirin.
+9. Okuma yaparken veya ders notlarını gözden geçirirken metni elinize alıp oda içinde volta atarak okuyun.
+10. Sandalyenizde otururken saat başı 10 tekrar olacak şekilde bacaklarınızı öne doğru uzatıp kaldırarak üst bacak kaslarınızı çalıştırın.
+11. Masa başı sandalyenizi günün belirli saatlerinde denge topu (pilates topu) ile değiştirerek otururken bile karın ve sırt kaslarınızı aktif tutun.
+12. Tuvalet veya mutfak molası verdiğiniz her seferde yerinize dönmeden önce 10 adet squat (çömelme) yapmayı alışkanlık haline getirin.
+13. E-posta veya mesaj göndermek yerine, aynı ofiste veya evde bulunduğunuz kişilere söyleyeceklerinizi yanlarına yürüyerek iletin.
+14. Masa altında ayak bileklerinizi dairesel hareketlerle çevirerek ve parmak uçlarınızda yükselip alçalarak kan dolaşımını hızlandırın.
+15. Öğle yemeklerini masanızda yemek yerine mutlaka dışarı çıkın veya en azından binanın farklı bir katındaki yemek alanına yürüyün.
+16. Bir şeyler izlerken veya çevrimiçi bir seminer dinlerken oturmak yerine ayakta durun ve hafifçe yerinizde adımlayın.
+17. Kalem, defter, şarj aleti gibi sık kullandığınız eşyaları uzanıp alabileceğiniz mesafeden biraz uzağa koyarak kalkmanızı gerektirecek bir düzen kurun.
+18. Evden çalışıyorsanız veya ders çalışıyorsanız, güne başlamadan önce ve işi bitirdikten sonra 10 dakikalık "sanal işe gidiş-geliş" yürüyüşleri yapın.
+19. Kahve veya çay demlenmesini beklerken mutfak tezgahına tutunarak şınav çekin ya da baldır esnetme hareketleri yapın.
+20. Akıllı saatinizin veya telefonunuzun adım sayar bildirimlerini açarak kendinize günlük ulaşılabilir bir adım hedefi koyun ve akşamları bu hedefi tamamlayın.
+--- CEVAP BİTİŞ ---

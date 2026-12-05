@@ -1,0 +1,9 @@
+Aşağıdaki problem için çözüm önerileri yaz.
+
+Problem: Birçok kişinin aynı anda kullandığı kapalı bir ortak alanda konuşma, telefon ve diğer seslerin insanları rahatsız etmesi sorununu düşünün. Kimsenin alanı kullanmasını engellemeden gürültüyü azaltacak çözümler üretin.
+
+Kurallar:
+- 20 öneri yaz.
+- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.
+- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.
+- Türkçe yaz.

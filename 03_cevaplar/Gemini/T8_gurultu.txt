@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Gemini
+# GÖREV: T8 – Ortak kullanım alanlarında gürültünün azaltılması
+# Prompt dosyası: 02_promptlar/T8_gurultu_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:50
+SOHBET LİNKİ: https://share.gemini.google/AfipjHUAbhPC
+
+--- CEVAP BAŞLANGIÇ ---
+1. Ortak alana ses yalıtımlı, tek kişilik telefon görüşmesi kabinleri yerleştirilerek sesli görüşmelerin dışarı taşması engellenebilir.
+2. Tavanlara ve duvarlara ses emici akustik paneller monte edilerek mekândaki yankı ve uğultu seviyesi düşürülebilir.
+3. Zeminler ses yutan halı veya kauçuk kaplamalarla döşenerek adım ve sandalye çekme gürültüleri azaltılabilir.
+4. Alan; tam sessiz bölge, alçak sesle sohbet bölgesi ve serbest çalışma bölgesi şeklinde farklı ses seviyelerine göre ayrılabilir.
+5. Gürültü seviyesi belirli bir desibel sınırını aştığında uyarı ışığı yakan akıllı ses sensörleri kullanılabilir.
+6. Ortama hafif ve sabit bir beyaz gürültü (white noise) veya doğa sesi verilerek ani konuşma ve tıklama sesleri maskelenebilir.
+7. Masaların arasına ses kesici özellikte masa üstü akustik paravanlar yerleştirilebilir.
+8. Kullanıcıların telefonlarını ve bilgisayarlarını sessiz veya titreşim modunda tutmaları için görünür yerlere hatırlatıcı görseller asılabilir.
+9. Girişte veya danışmada ihtiyaç duyan kullanıcılara ücretsiz tek kullanımlık kulak tıkaçları veya ödünç gürültü engelleyici kulaklıklar sunulabilir.
+10. Mekân içine bol miktarda geniş yapraklı iç mekân bitkisi yerleştirilerek ses dalgalarının doğal yollarla kırılması sağlanabilir.
+11. Kalabalık grupların ortak alanda konuşması yerine, kısa süreli toplantılar için rezervasyonsuz kullanılabilen küçük cam bölmeler oluşturulabilir.
+12. Ortak alandaki yazıcı, kahve makinesi gibi gürültülü cihazlar ana oturma düzeninden uzak, izole bir köşeye taşınabilir.
+13. Masa ve sandalyelerin ayaklarına keçe pedler takılarak hareket halindeki sürtünme sesleri ortadan kaldırılabilir.
+14. Sesin doğrudan yayılmasını önlemek için oturma düzeni, insanların birbirine sırtı dönük veya açılı oturacağı şekilde yeniden tasarlanabilir.
+15. Alanın akustiğini yumuşatmak için tavanlara ses emici kumaş bulutlar veya sarkıt akustik elemanlar asılabilir.
+16. Çevrimiçi toplantılara katılanlar için yalnızca kulaklık ve mikrofon kullanımının zorunlu olduğu özel bir masa sırası belirlenebilir.
+17. Kapıların çarpma sesini önlemek amacıyla tüm giriş ve çıkış kapılarına hidrolik yavaşlatıcı mekanizmalar takılabilir.
+18. Ortak alanın duvarlarına yerleştirilen kitaplıklar ve raflar, ses dalgalarını dağıtan doğal birer difüzör olarak kullanılabilir.
+19. Kullanıcıların birbirini sözlü olarak uyarmasına gerek kalmaması için masa üzerindeki QR kodlar aracılığıyla sessiz uyarı bildirimi gönderilebilen bir sistem kurulabilir.
+20. Pencerelere kalın ve ses emici akustik perdeler takılarak hem dışarıdan gelen hem de içeride yansıyan sesler absorbe edilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:50
+SOHBET LİNKİ: https://share.gemini.google/fX4iDuEshSn5
+
+--- CEVAP BAŞLANGIÇ ---
+1. Ortak alana ses yalıtımlı ve tek kişilik telefon görüşmesi kabinleri yerleştirerek yüksek sesli konuşmaların dışarı sızmasını engelleyin.
+2. Tavanlara ve duvarlara ses dalgalarını emen akustik paneller monte ederek ortam içindeki yankılanmayı en aza indirin.
+3. Masaların arasına masa üstü akustik seperatörler koyarak yan yana oturan kişilerin birbirlerinin sesinden etkilenmesini azaltın.
+4. Alanı "tam sessiz çalışma bölgesi" ve "iletişime açık sosyal bölge" olarak ikiye ayırıp renk kodlarıyla sınırlandırın.
+5. Ortamdaki ani ve rahatsız edici konuşma seslerini maskelemek için arka planda düşük desibelli beyaz gürültü veya doğa sesleri çalın.
+6. Zeminleri sert yüzeyler yerine adım seslerini ve sandalye gıcırtılarını yutan kalın halı veya akustik vinil ile kaplayın.
+7. Giriş kapısına akıllı bir desibel ölçer ekranı asarak ortam gürültüsü belirli bir sınırı aştığında görsel ışık uyarısı verin.
+8. Kullanıcılara girişte tek kullanımlık kulak tıkaçları veya depozitolu aktif gürültü engelleyici kulaklıklar sunun.
+9. Masa ve sandalye ayaklarının altına keçe pedler yapıştırarak mobilya hareketlerinden kaynaklanan sürtünme seslerini ortadan kaldırın.
+10. Alan içinde telefonların sessiz veya titreşim modunda tutulmasını zorunlu kılan nazik hatırlatma tabelaları yerleştirin.
+11. Kısa süreli grup toplantıları için açık alan yerine rezervasyonla kullanılan yarı kapalı akustik bölmeler oluşturun.
+12. Ortama bol miktarda geniş yapraklı iç mekan bitkisi yerleştirerek ses dalgalarının doğal yollarla kırılmasını ve emilmesini sağlayın.
+13. Kahve makinesi, yazıcı ve su sebili gibi gürültülü cihazları ana çalışma alanından uzak, kapalı bir niş içine taşıyın.
+14. Kalabalık ve sesli grup sohbetlerinin odaklanma alanından uzak durması için oturma düzenini tekli veya ikili masalar ağırlıklı planlayın.
+15. Pencere ve cam bölmelerde ağır akustik perdeler kullanarak hem dış gürültüyü kesin hem de iç mekandaki ses yansımasını azaltın.
+16. Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.
+17. Kapı menteşelerini düzenli olarak yağlayın ve yavaş kapanma mekanizmaları ekleyerek kapı çarpma seslerini önleyin.
+18. Aydınlatmayı doğrudan masalara odaklanan loş ve sıcak tonlarda ayarlayarak insanların psikolojik olarak daha alçak sesle konuşmasını teşvik edin.
+19. Klavye ve fare seslerinden rahatsız olanlar için sessiz tuş takımına sahip ekipmanların bulunduğu özel bir masa sırası ayırın.
+20. Havalandırma ve iklimlendirme sistemlerinin fan hızlarını optimize ederek arka plandaki mekanik uğultuyu minimum seviyeye indirin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:50
+SOHBET LİNKİ: https://share.gemini.google/aVRkshCOiWTD
+
+--- CEVAP BAŞLANGIÇ ---
+1. Tavan ve duvarlara yüksek emiciliğe sahip akustik paneller monte ederek ses yankısını azaltın.
+2. Zeminleri sert yüzeyler yerine ses yutucu kalın halılar veya akustik vinil kaplamalarla kaplayın.
+3. Çalışma veya oturma masalarının arasına ses kesici keçe veya kumaş kaplı masaüstü seperatörler yerleştirin.
+4. Telefon görüşmeleri için alanın uygun köşelerine ses yalıtımlı mini telefon kabinleri kurun.
+5. Ortamı konuşmaya izin verilen sosyal bölge ve tamamen sessiz odaklanma bölgesi olarak ikiye ayırın.
+6. Alanın belirli noktalarına anlık desibel seviyesini gösteren görsel ses ölçer ekranlar yerleştirerek farkındalık yaratın.
+7. Arka planda düşük frekanslı ve sabit bir beyaz gürültü (white noise) sistemi çalıştırarak ani konuşma seslerini maskeleyin.
+8. Masa ve sandalye ayaklarının altına kauçuk veya keçe pedler takarak sürtünme ve çarpma seslerini önleyin.
+9. Giriş kapılarına ve duvarlara telefonların sessiz moda alınmasını ve kulaklık kullanılmasını hatırlatan nazik görsel uyarılar asın.
+10. Alan içinde ses emici özelliği yüksek büyük yapraklı iç mekan bitkileri kullanarak doğal akustik bariyerler oluşturun.
+11. Kullanıcıların ihtiyaç duyduğunda ödünç alabileceği gürültü engelleyici kulaklık veya tek kullanımlık kulak tıkacı istasyonu kurun.
+12. Çöp kutusu, kapı ve dolap kapaklarına yavaş kapanma (frenli) mekanizması ekleyerek çarpma gürültüsünü ortadan kaldırın.
+13. Kahve makinesi ve yazıcı gibi gürültülü cihazları ses yalıtımlı ayrı bir bölmeye veya odaya taşıyın.
+14. Çok kişilik grup görüşmeleri için önceden rezerve edilebilen küçük ve ses yalıtımlı toplantı odacıkları oluşturun.
+15. Ses dalgalarını kırmak ve yankıyı önlemek amacıyla açık raflı kitaplıkları alan bölücü olarak kullanın.
+16. Pencerelere ses yalıtımını artıran kalın akustik perdeler takarak hem dış sesi kesin hem de iç yankıyı azaltın.
+17. Uzun telefon görüşmeleri veya çevrimiçi toplantılar için maksimum süre sınırı koyarak ortak alanın sürekli meşgul edilmesini önleyin.
+18. Aydınlatmayı bölgelere göre ayarlayarak loş ışıklı alanlarda insanların doğal olarak daha alçak sesle konuşmasını teşvik edin.
+19. Mobilyaları birbirine çok yakın konumlandırmak yerine gruplar arasında sesin dağılmasını sağlayacak yeterli mesafe bırakın.
+20. Tavandan sarkan akustik baffle (ses kırıcı levha) sistemleri kullanarak yüksek tavanlı alanlardaki ses dağılımını kontrol altına alın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:50
+SOHBET LİNKİ: https://share.gemini.google/uFDY1K3s4E5M
+
+--- CEVAP BAŞLANGIÇ ---
+1. Tavana asılan akustik ses emici paneller (baffle) yerleştirerek ortamdaki yankıyı ve ses dalgalarının yayılmasını azaltın.
+2. Zeminleri sert yüzeyler yerine ses yutucu kalın halı karoları veya mantar kaplamalarla kaplayarak ayak seslerini ve eşya sürtünmelerini engelleyin.
+3. Çalışma masaları veya oturma grupları arasına kumaş kaplı, yüksek yoğunluklu akustik masa seperatörleri yerleştirin.
+4. Ortamdaki arka plan seslerini maskelemek için düşük frekanslı beyaz gürültü (white noise) veya doğa sesleri yayan ses maskeleme sistemleri kurun.
+5. Uzun süreli telefon görüşmeleri ve çevrimiçi toplantılar için alanın köşelerine ses yalıtımlı tek kişilik telefon kabinleri ekleyin.
+6. Sert ve ses yansıtan duvar yüzeylerini akustik keçe paneller veya ahşap çıtalı ses yalıtım kaplamaları ile kaplayın.
+7. Mekânı ses seviyesine göre "tam sessiz bölge", "fısıltı bölgesi" ve "iş birliği/sohbet bölgesi" olarak renk kodlarıyla farklı alanlara ayırın.
+8. Ortamın farklı noktalarına anlık desibel seviyesini ölçen ve sınır aşıldığında sarı/kırmızı ışık yakan görsel gürültü sensörleri yerleştirin.
+9. Mekân içine bol miktarda geniş yapraklı canlı bitki ve dikey bahçe üniteleri yerleştirerek ses dalgalarının doğal yollarla kırılmasını sağlayın.
+10. Sandalye ve masa ayaklarının altına keçe veya kauçuk pabuçlar takarak hareket halindeki gürültüyü ortadan kaldırın.
+11. Kullanıcıların kendi kulaklıklarını kullanmalarını teşvik etmek amacıyla girişte ücretsiz veya depozitolu gürültü engelleyici (ANC) kulaklık ödünç verme istasyonu kurun.
+12. Kahve makinesi, yazıcı ve su sebili gibi gürültü çıkaran ortak cihazları ana oturma alanından uzak, kapılı bir yan bölmeye taşıyın.
+13. Mekâna girişte tüm elektronik cihazların sessiz veya titreşim moduna alınmasını hatırlatan dikkat çekici görsel uyarı tabelaları asın.
+14. İki kişinin kısa süreli konuşmalar yapabilmesi için yüksek sırtlı ve yanları kapalı akustik koltuk modülleri kullanın.
+15. Tavan ve duvar birleşim noktalarındaki köşelere bas tuzakları (bass traps) yerleştirerek alçak frekanslı uğultuların birikmesini önleyin.
+16. Büyük pencerelerin önüne ağır dokulu akustik perdeler asarak cam yüzeylerden yansıyan sesleri absorbe edin.
+17. Kitaplık veya depolama ünitelerini alanın ortasında oda bölücü olarak konumlandırarak doğrudan ses geçişini kesen fiziksel bariyerler oluşturun.
+18. Kullanıcıların birbirini uyarmak zorunda kalmadan rahatsızlıklarını bildirebilmeleri için masa numaraları üzerinden anonim bildirim gönderen bir mobil uygulama veya QR kod sistemi geliştirin.
+19. Kapıların çarpma sesini önlemek için tüm kapılara yavaşlatıcı hidrolik mekanizmalar ve ses yalıtım fitilleri takın.
+20. Havalandırma ve iklimlendirme sistemlerinin fan hızlarını optimize ederek cihazların arka planda yarattığı mekanik uğultuyu minimuma indirin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:50
+SOHBET LİNKİ: https://share.gemini.google/QdUrzas6t0kb
+
+--- CEVAP BAŞLANGIÇ ---
+1. Mekanın tavanına ve duvarlarına ses emici akustik paneller yerleştirerek yankılanmayı önemli ölçüde azaltabilirsiniz.
+2. Telefon görüşmeleri ve online toplantılar için mekanın köşelerine ses yalıtımlı mini telefon kabinleri kurabilirsiniz.
+3. Çalışma masalarının arasına ses kesici keçe veya kumaş kaplı masaüstü separatörler ekleyebilirsiniz.
+4. Alanı "tamamen sessiz bölge" ve "sohbet/iş birliği bölgesi" olarak renk kodlarıyla ikiye ayırabilirsiniz.
+5. Zemini sert parke veya seramik yerine ses yutucu kalın halı karolarıyla kaplayabilirsiniz.
+6. Ortam gürültüsünü maskelemek ve konuşmaların anlaşılırlığını azaltmak için düşük seviyeli beyaz gürültü (sound masking) sistemleri kullanabilirsiniz.
+7. Mekana girişte tüm telefonların sessize veya titreşime alınmasını hatırlatan nazik görsel uyarı levhaları asabilirsiniz.
+8. Kullanıcılara ücretsiz veya depozitolu olarak gürültü önleyici (ANC) kulaklık ödünç verebilirsiniz.
+9. Sandalyelerin ve masaların ayaklarına sürtünme sesini engelleyen keçe pedler takabilirsiniz.
+10. İçerideki kapılara yavaş kapanmayı sağlayan hidrolik mekanizmalar ekleyerek çarpma seslerini önleyebilirsiniz.
+11. Ortamın desibel seviyesini ölçen ve ses yükseldiğinde yeşil, sarı veya kırmızı ışık yakan görsel bir gürültü sensörü yerleştirebilirsiniz.
+12. Masaların üzerine kullanıcıların rahatsız edilmek istemediklerini gösterecek küçük masa bayrakları veya ışıklı göstergeler koyabilirsiniz.
+13. Mekanın akustik dağılımını iyileştirmek ve ses dalgalarını kırmak için büyük yapraklı canlı bitkiler konumlandırabilirsiniz.
+14. Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.
+15. Kahve makinesi, yazıcı ve su sebili gibi gürültülü cihazları ana oturma alanından ayrı, kapılı bir bölmeye taşıyabilirsiniz.
+16. Video ve sesli içeriklerin hoparlörden dinlenmesini kesin olarak yasaklayıp kulaklık kullanımını zorunlu tutabilirsiniz.
+17. Duvarlara dekoratif görünüm de sağlayan ahşap akustik çıtalar veya kitaplıklar yerleştirerek ses geçişini engelleyebilirsiniz.
+18. Pencerelere dışarıdan gelen sokak gürültüsünü ve içerideki ses yansımasını azaltan kalın akustik perdeler asabilirsiniz.
+19. Ses dalgalarının doğrudan karşı tarafa iletilmesini zorlaştırmak için masaları birbirine paralel değil, açılı ve dağınık bir düzende yerleştirebilirsiniz.
+20. Grup çalışması yapmak isteyen kişiler için rezervasyonla kullanılabilen küçük cam bölmeli toplantı odaları oluşturabilirsiniz.
+--- CEVAP BİTİŞ ---

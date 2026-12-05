@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Claude
+# GÖREV: T2 – Evde olunmadığında paket teslimatı
+# Prompt dosyası: 02_promptlar/T2_paket_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 21.11.2026 - 23:18
+SOHBET LİNKİ: https://claude.ai/share/9d726704-4e05-4927-a2d9-e6e27b7c77d3
+
+--- CEVAP BAŞLANGIÇ ---
+1. Paketi, evde olmadığınız saatlerde mahalledeki bir anlaşmalı bakkala, eczaneye veya kırtasiyeye teslim ettirin.
+2. Apartman girişine ya da bahçeye, şifreyle açılan akıllı bir teslimat kutusu koyun.
+3. Siparişi doğrudan, 7/24 açık bir kargo dolabına (otomat) gönderilecek şekilde verin.
+4. Paketi işyeri adresinize gönderin ve orada resepsiyon ya da posta odası teslim alsın.
+5. Kurye geldiğinde kapıyı uzaktan açıp paketi içeri bırakmasını izlemenizi sağlayan akıllı kilit ve kamera sistemi kurun.
+6. Kargo uygulamasından teslimat günü ve saat aralığını kendi programınıza göre seçin.
+7. Paket yoldayken uygulama üzerinden teslimat adresini anlık olarak değiştirme seçeneğini kullanın.
+8. Kurye yaklaştığında gelen bildirimle, paketi evde olan bir komşuya bırakmasını onaylayın.
+9. Apartman yönetimiyle anlaşıp bina girişine ortak ve kilitli bir paket dolabı koydurun.
+10. Siteniz varsa güvenlik ya da kapıcının paketleri imzayla teslim alıp kayıt tutmasını sağlayın.
+11. Paketin, bildirdiğiniz gizli bir noktaya bırakılıp kuryenin fotoğrafla teslimatı belgelemesini isteyin.
+12. Teslimatı akşam saatlerinde ya da hafta sonu yapan kargo firmalarını tercih edin.
+13. Kapıya, kuryenin paketi yalnızca tek kullanımlık bir kodla açabildiği bir posta kutusu taktırın.
+14. Paketi, mağazanın şubesinden kendiniz teslim alacağınız "mağazadan teslim" seçeneğini seçin.
+15. Kurye ile gerçek zamanlı mesajlaşarak teslimat sırasında ona özel talimat verin.
+16. Birkaç siparişi tek seferde, evde olacağınız bir günde teslim edilecek şekilde birleştirin.
+17. Teslim edilemeyen paketin hemen iade edilmesi yerine en yakın şubede birkaç gün bekletilmesi seçeneğini işaretleyin.
+18. Değerli paketler için teslimatı yalnızca kimlik ya da tek kullanımlık şifre doğrulamasıyla yapılacak şekilde ayarlayın.
+19. Akraba ya da arkadaşınızı, sizin yerinize paketi teslim alabilecek yetkili kişi olarak sisteme tanımlayın.
+20. Paketi, takip numarasıyla teslim alabileceğiniz bir benzin istasyonu veya market zincirindeki teslim noktasına yönlendirin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 21.11.2026 - 23:18
+SOHBET LİNKİ: https://claude.ai/share/1ee15adf-c4ff-4fa1-ba80-1efe9b751218
+
+--- CEVAP BAŞLANGIÇ ---
+1. Mahalledeki marketler, eczaneler veya kırtasiyelerle anlaşmalı teslim noktaları kurulsun; paket, kişi uygun olduğunda oradan alınsın.
+2. Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+3. Kurye gelmeden önce kişiye SMS ya da uygulama bildirimi gönderilsin; kişi teslimat saatini kendisi seçebilsin.
+4. Teslimat, kişinin işyeri gibi o gün bulunacağı başka bir adrese anlık olarak yönlendirilebilsin.
+5. Kapı önüne kilitli ve hava koşullarına dayanıklı kişisel bir paket kutusu konulsun; kurye tek kullanımlık bir kodla bu kutuyu açabilsin.
+6. Kişi uygulama üzerinden komşusunu veya kapıcıyı yetkili teslim alıcı olarak tanımlayabilsin.
+7. Akşam ve hafta sonu teslimat seçenekleri yaygınlaştırılsın.
+8. Kurye, kişinin önceden yazdığı "kapıya bırak" talimatına uyup teslimatı fotoğrafla belgelesin.
+9. Kargo şirketi, gerçek zamanlı haritada kuryenin konumunu ve tahmini varış süresini göstersin.
+10. Akıllı kapı kilidi olan evlerde kurye, kamera kaydı altında paketi yalnızca girişe bırakacak geçici bir erişim izni alsın.
+11. Teslim edilemeyen paketler depoya geri gönderilmek yerine en yakın teslim noktasında birkaç gün bekletilsin.
+12. Kişi "bugün evde değilim" butonuyla teslimatı tek tıkla başka bir güne erteleyebilsin.
+13. Görüntülü kapı zili sayesinde kişi, uzaktan kuryeyle konuşarak paketin nereye bırakılacağını söyleyebilsin.
+14. Büyük sitelerde güvenlik görevlilerinin paketleri kayıt altına alarak teslim aldığı ortak bir kargo odası oluşturulsun.
+15. Metro ve otobüs duraklarına paket teslim istasyonları kurulsun; kişi işten dönerken paketini alabilsin.
+16. Paket sahibine teslimat için tek kullanımlık bir doğrulama kodu gönderilsin; paket yalnızca bu kodu gösteren kişiye verilsin.
+17. Farklı kargo firmaları ortak bir teslim noktası ağı kullansın, böylece kişi tüm paketlerini tek yerden alabilsin.
+18. Kişi uygulamada haftalık "evde olduğum saatler" takvimi oluştursun; sistem teslimatları buna göre planlasın.
+19. Teslimat başarısız olursa kişiye otomatik bir mesajla yeni seçenekler sunulsun, paket hemen iade sürecine girmesin.
+20. Değerli paketler için kişi, gün içinde kendisinin seçeceği bir saatte gelecek ücretli ve kısa süreli bir "randevulu teslimat" hizmeti seçebilsin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 211.11.2026 - 23:18
+SOHBET LİNKİ: https://claude.ai/share/4aedda91-77a1-4ca3-b821-c9d4c690bffe
+
+--- CEVAP BAŞLANGIÇ ---
+1. Apartman girişlerine veya mahallelere şifreyle açılan akıllı paket dolapları kurulsun; kurye paketi dolaba bıraksın, alıcıya bir açılış kodu gönderilsin.
+2. Alıcı, sipariş verirken teslimatın yapılacağı saat aralığını kendisi seçebilsin.
+3. Kurye yola çıktığında alıcıya canlı konum takibi ve tahmini varış süresi bildirimi gönderilsin.
+4. Alıcı, paketi teslim almak için yakınındaki bir bakkalı, eczaneyi ya da kırtasiyeyi anlaşmalı teslim noktası olarak seçebilsin.
+5. Kapının önüne, kilitli ve kargo firmasının koduyla açılan kişisel bir paket kutusu konulsun.
+6. Alıcı, teslimat sırasında evde olmayacağını uygulamadan bildirip teslimatı tek dokunuşla başka bir güne erteleyebilsin.
+7. Alıcı, kendi yerine paketi teslim alabilecek bir komşuyu ya da yakınını önceden yetkili kişi olarak tanımlayabilsin.
+8. Site ve apartman güvenlik görevlilerinin ya da kapıcıların paketleri kayıt altına alıp saklayacağı bir resepsiyon sistemi oluşturulsun.
+9. Teslimat adresi, kargo yoldaysa bile uygulama üzerinden iş yeri ya da başka bir adres olarak değiştirilebilsin.
+10. Kurye, paketi alıcının belirttiği güvenli bir yere bırakıp teslimatın fotoğrafını alıcıya göndersin.
+11. Akıllı kapı kilidi olan evlerde kurye, alıcının o an için verdiği tek kullanımlık izinle paketi kapının hemen içine bırakabilsin.
+12. Teslimatlar akşam saatlerinde ve hafta sonları da yapılarak çalışan kişilerin evde olduğu zamanlara uyum sağlansın.
+13. Alıcıya teslimattan bir gün önce hatırlatma gönderilsin ve evde olup olmayacağını onaylaması istensin.
+14. Metro istasyonları, alışveriş merkezleri ve benzin istasyonları gibi yoğun noktalara 7/24 açık teslim alma noktaları kurulsun.
+15. İş yerlerinde çalışanların kişisel kargolarını alabileceği ortak paket teslim alanları oluşturulsun.
+16. Teslim edilemeyen paket hemen geri gönderilmesin, en yakın şubede belirli bir süre bekletilsin ve alıcıya haber verilsin.
+17. Kurye ile alıcı arasında, teslimat anında hızlıca iletişim kurmayı sağlayan uygulama içi mesajlaşma ya da arama özelliği sunulsun.
+18. Bozulabilir ürünler için soğutmalı teslim dolapları kurularak gıda ve ilaç gibi paketlerin güvenle beklemesi sağlansın.
+19. Alıcının önceki teslimat tercihleri ve evde bulunduğu saatler analiz edilerek en uygun teslimat zamanı otomatik olarak önerilsin.
+20. Değerli paketler için alıcının telefonuna gelen doğrulama kodu ya da kimlik kontrolüyle teslimat yapılarak paketin yanlış kişiye verilmesi önlensin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 21.11.2026 - 23:18
+SOHBET LİNKİ: https://claude.ai/share/c6f89de3-851b-4e2e-a53c-7ed4396c5ab8
+
+--- CEVAP BAŞLANGIÇ ---
+1. Kargo şirketinin ya da mahalledeki bir kargo noktasının otomatik teslimat dolaplarına teslimat seçeneği sunulsun; alıcı paketi kendisine gönderilen kodla dilediği saatte alsın.
+2. Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.
+3. Kurye yola çıkmadan önce alıcıya bildirim gitsin ve alıcı uygulamadan teslimat gününü ya da adresini tek dokunuşla değiştirebilsin.
+4. Apartman girişlerine, sakinlerin ortak kullanacağı ve şifreyle açılan akıllı kargo dolapları kurulsun.
+5. Kapının önüne, yalnızca kuryeye verilen tek kullanımlık kodla açılan kilitli bir paket kutusu yerleştirilsin.
+6. Alıcı, paketin teslim edilebileceği bir komşuyu ya da kapıcıyı önceden yetkili kişi olarak tanımlasın.
+7. Bakkal, eczane veya kırtasiye gibi mahalle esnafı anlaşmalı teslim noktası olarak çalışsın ve paketleri ücret karşılığında saklasın.
+8. Paket iş yerine teslim edilsin ve şirketler çalışanlarına ait kargoları teslim alan bir posta odası kursun.
+9. Kurye, alıcının izniyle paketi belirlenen güvenli bir noktaya bırakıp fotoğrafını ve konumunu anında alıcıya göndersin.
+10. Akıllı kapı kilidi olan evlerde kurye, uzaktan tek seferlik açılan kapıdan paketi girişe bıraksın ve bu sırada kamera kaydı alınsın.
+11. Akşam ve hafta sonu teslimat seçeneği yaygınlaştırılsın, böylece çalışanlar paketlerini evdeyken alabilsin.
+12. Alıcı, kuryenin canlı konumunu harita üzerinden izleyebilsin ve eve yetişemeyecekse kuryeye kısa bir talimat gönderebilsin.
+13. Teslim edilemeyen paket depoya dönmek yerine alıcıya en yakın teslim noktasına bırakılsın ve alıcı bundan anında haberdar edilsin.
+14. Alıcı, paketin teslim edilebileceği "güvenli bölge" tercihlerini (balkon, bahçe, kapıcı gibi) profilinde kalıcı olarak kaydetsin.
+15. Alıcı tatildeyken teslimatları belirli bir tarihe kadar bekletebilsin.
+16. Teslimat sırasında alıcı görüntülü arama ile kimliğini doğrulayıp kapıdaki yetkili kişiye teslimi uzaktan onaylayabilsin.
+17. Siteler ve rezidanslar, güvenlik görevlisinin paketleri kayıt altına alıp sakinlere dijital bildirim gönderdiği bir resepsiyon sistemi kursun.
+18. Değerli ürünlerde paket, alıcıya SMS ile iletilen tek kullanımlık doğrulama koduyla teslim edilsin, bu kod olmadan kimseye verilmesin.
+19. Tüm kargo firmalarının paketlerini tek bir uygulamada toplayan ve teslimat tercihlerini her firmaya aynı anda bildiren ortak bir platform kurulsun.
+20. Sık sipariş veren alıcılar için paketler birkaç gün biriktirilip alıcının seçtiği tek bir günde toplu teslim edilsin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 21.11.2026 - 23:18
+SOHBET LİNKİ: https://claude.ai/share/db9153cd-76de-4968-ad53-f98cb2730195
+
+--- CEVAP BAŞLANGIÇ ---
+1. Kargo şirketinin akıllı kilitli teslimat dolaplarına teslim seçeneği sunulsun; alıcı paketi kendisine gönderilen tek kullanımlık kodla dilediği saatte alabilsin.
+2. Alıcı, kapısının önüne kilitli ve sabitlenmiş kişisel bir teslimat kutusu yerleştirebilsin; kurye bu kutuyu kendisine iletilen kodla açabilsin.
+3. Sipariş sırasında alıcı, teslimatın yapılacağı kesin saat aralığını kendisi seçebilsin.
+4. Kurye yola çıkmadan önce alıcıya bildirim gönderilsin; alıcı uygulamadan teslimatı tek dokunuşla başka bir güne erteleyebilsin.
+5. Alıcı, teslimat günü sabahına kadar teslim adresini iş yeri gibi başka bir adresle değiştirebilsin.
+6. Bakkal, eczane ve kırtasiye gibi mahalle esnafı anlaşmalı teslim noktası olsun; paket orada bırakılıp alıcıya bilgi verilsin.
+7. Alıcı, uygulama üzerinden güvendiği bir komşusunu yedek teslim alıcı olarak önceden kaydedebilsin.
+8. Apartman ve sitelerde güvenliğin ya da kapıcının kontrolünde ortak bir paket odası kurulsun; her giriş ve çıkış kayıt altına alınsın.
+9. Alıcı onay verirse kurye paketi kapıya bıraksın, bıraktığı yerin fotoğrafını ve konumunu alıcıya anında göndersin.
+10. Akıllı kapı kilidi olan alıcılar kuryeye tek seferlik ve süreli bir giriş izni tanımlayabilsin; paket kapının hemen içine bırakılsın.
+11. Kapıdaki görüntülü zil, kurye geldiğinde alıcının telefonuna bağlansın; alıcı kuryeyle canlı konuşup nereye bırakılacağını söyleyebilsin.
+12. Akşam ve hafta sonu teslimat seçenekleri yaygınlaştırılsın; böylece çalışan kişiler evdeyken teslim alabilsin.
+13. Uygulamada kuryenin canlı konumu ve tahmini varış süresi gösterilsin; alıcı eve yetişip yetişemeyeceğini planlayabilsin.
+14. Alıcı, teslim edilemeyen paketini ertesi gün kargo şubesinden almak yerine yakınındaki bir teslim noktasına yönlendirilmesini isteyebilsin.
+15. Değerli paketler, ancak alıcının telefonuna gelen doğrulama kodu kuryeye söylendiğinde teslim edilsin.
+16. Alıcı, adres kaydına "arka kapıya bırakın" gibi kalıcı teslimat notları ekleyebilsin; kurye bu notları her seferinde görsün.
+17. Sipariş verilirken alıcının geçmiş teslimat verilerine bakılarak evde bulunma olasılığının en yüksek olduğu saatler önerilsin.
+18. Toplu taşıma istasyonlarında 7/24 açık teslimat dolapları kurulsun; insanlar paketlerini işe gidip gelirken alabilsin.
+19. Kurye adreste kimseyi bulamazsa paket otomatik olarak en yakın teslimat dolabına götürülsün ve alıcıya kod gönderilsin.
+20. Paketlere takip çipi ya da QR kodu eklensin; paketin her el değiştirmesi kaydedilsin ve kaybolma riski azalsın.
+--- CEVAP BİTİŞ ---

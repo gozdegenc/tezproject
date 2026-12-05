@@ -1,0 +1,239 @@
+# YAPAY ZEKA: ChatGPT
+# GÖREV: T1 – Evde gıda israfının azaltılması
+# Prompt dosyası: 02_promptlar/T1_gida_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 15.30
+SOHBET LİNKİ: https://chatgpt.com/share/6b019083-1a6c-83ed-9d0a-00857429c573
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Son Kullanma Tarihi Hatırlatıcısı:** Yiyeceklerin son tüketim tarihlerini takip eden ve yaklaşan tarihlerde kullanıcıya bildirim gönderen bir mobil uygulama geliştirilebilir.
+
+2\. **Akıllı Buzdolabı Kamerası:** Buzdolabının içine yerleştirilen bir kamera ile mevcut yiyecekler görüntülenerek unutulan ürünler kullanıcıya hatırlatılabilir.
+
+3\. **Önce Tüket Rafı:** Buzdolabında kısa sürede tüketilmesi gereken yiyecekler için özel bir raf oluşturulabilir.
+
+4\. **Yapay Zekâ Destekli Tarif Önerileri:** Evde bulunan malzemeleri kullanarak hazırlanabilecek yemek tariflerini öneren bir yapay zekâ sistemi geliştirilebilir.
+
+5\. **Haftalık Yemek Planlayıcısı:** Evdeki mevcut yiyecekleri dikkate alarak haftalık yemek planı hazırlayan bir uygulama oluşturulabilir.
+
+6\. **Akıllı Alışveriş Listesi:** Evde hâlihazırda bulunan ürünleri dikkate alarak gereksiz satın almaları önleyen bir alışveriş listesi sistemi geliştirilebilir.
+
+7\. **Renkli Tarih Etiketleri:** Yiyeceklerin üzerine tüketim önceliğine göre yeşil, sarı ve kırmızı renkli etiketler yapıştırılabilir.
+
+8\. **Komşularla Gıda Paylaşımı:** Tüketilemeyecek durumdaki fazla yiyeceklerin komşularla paylaşılmasını sağlayan mahalle tabanlı bir uygulama oluşturulabilir.
+
+9\. **Porsiyon Hesaplama Sistemi:** Evde yaşayan kişi sayısına göre yemeklerde kullanılacak malzeme miktarlarını hesaplayan bir uygulama geliştirilebilir.
+
+10\. **Buzdolabı Envanter Sistemi:** Evdeki tüm yiyeceklerin miktarlarını ve saklandıkları yerleri gösteren dijital bir envanter oluşturulabilir.
+
+11\. **Artan Yemek Dönüştürücüsü:** Önceki öğünlerden kalan yemeklerin farklı yemeklere dönüştürülmesini sağlayan tarif önerileri sunulabilir.
+
+12\. **Akıllı Saklama Kabı:** İçindeki yiyeceğin saklanma süresini takip eden ve belirlenen süre sonunda uyarı veren saklama kapları tasarlanabilir.
+
+13\. **Gıda İsrafı Puan Sistemi:** Kullanıcıların çöpe atmadıkları yiyecekleri kaydederek puan kazandığı oyunlaştırılmış bir uygulama geliştirilebilir.
+
+14\. **Dondurucuya Aktarma Hatırlatıcısı:** Yakın zamanda tüketilmeyecek ve dondurulmaya uygun yiyeceklerin dondurucuya kaldırılmasını hatırlatan bir sistem oluşturulabilir.
+
+15\. **Barkodla Ürün Kaydı:** Marketten alınan yiyeceklerin barkodları okutularak evdeki dijital gıda listesine hızlıca eklenmesi sağlanabilir.
+
+16\. **Gıda İsrafı Maliyet Raporu:** Çöpe atılan yiyeceklerin parasal değerini hesaplayarak aylık israf maliyetini gösteren bir uygulama hazırlanabilir.
+
+17\. **Akıllı Alışveriş Miktarı Önerisi:** Önceki tüketim alışkanlıklarını analiz ederek her üründen ne kadar satın alınması gerektiğini öneren bir sistem geliştirilebilir.
+
+18\. **Aile İçi Ortak Gıda Takibi:** Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.
+
+19\. **Günlük Tüketim Bildirimi:** Her sabah öncelikli olarak tüketilmesi gereken yiyecekleri gösteren otomatik bir bildirim sistemi hazırlanabilir.
+
+20\. **Akıllı Gıda Yerleşim Rehberi:** Meyve, sebze ve diğer yiyeceklerin daha uzun süre taze kalabilmesi için uygun saklama koşullarını öneren dijital bir rehber geliştirilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 15.30
+SOHBET LİNKİ: https://chatgpt.com/share/6b0190a4-5c88-83ed-a725-4b97b42017e0
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Akıllı Buzdolabı Takip Sistemi:** Buzdolabındaki yiyeceklerin son tüketim tarihlerini takip eden ve yaklaşan tarihlerde kullanıcıya bildirim gönderen bir uygulama geliştirilebilir.
+
+2\. **Önce Tüket Rafı:** Buzdolabında kısa sürede tüketilmesi gereken yiyecekler için özel bir raf ayrılabilir.
+
+3\. **Haftalık Yemek Planı:** Evde bulunan malzemelere göre haftalık yemek planı hazırlanarak gereksiz alışveriş önlenebilir.
+
+4\. **Akıllı Alışveriş Listesi:** Evdeki mevcut yiyecekleri dikkate alarak yalnızca ihtiyaç duyulan ürünleri listeleyen bir uygulama kullanılabilir.
+
+5\. **Barkodla Ürün Kaydı:** Satın alınan yiyecekler barkodları okutularak dijital bir envanter sistemine eklenebilir.
+
+6\. **Artan Yemek Tarifleri:** Önceki öğünlerden kalan yiyeceklerle hazırlanabilecek yeni tarifler öneren bir sistem oluşturulabilir.
+
+7\. **Renkli Etiketleme Sistemi:** Yiyecekler tüketim önceliklerine göre yeşil, sarı ve kırmızı etiketlerle işaretlenebilir.
+
+8\. **Porsiyon Hesaplama Uygulaması:** Evdeki kişi sayısına göre hazırlanması gereken yemek miktarını hesaplayan bir uygulama geliştirilebilir.
+
+9\. **Haftalık Buzdolabı Kontrolü:** Haftanın belirli bir günü buzdolabındaki yiyecekler kontrol edilerek tüketilmesi gereken ürünler belirlenebilir.
+
+10\. **Dondurucu Hatırlatma Sistemi:** Dondurucuya konulan yiyeceklerin isimlerini ve saklama tarihlerini kaydeden dijital bir liste oluşturulabilir.
+
+11\. **Yapay Zekâ Destekli Tarif Önerisi:** Kullanıcıların evdeki malzemelerini girdiği ve bu malzemelere uygun yemek tarifleri sunan bir yapay zekâ uygulaması geliştirilebilir.
+
+12\. **İhtiyaca Göre Küçük Paketler:** Marketlerde tek kişilik veya küçük ailelere uygun porsiyonlarda gıda ürünleri sunulabilir.
+
+13\. **Gıda Paylaşım Platformu:** Tüketilemeyecek durumdaki fazla yiyeceklerin komşularla paylaşılmasını sağlayan bir mobil uygulama oluşturulabilir.
+
+14\. **Akıllı Saklama Kapları:** İçerisindeki yiyeceğin saklama tarihini gösteren dijital ekranlı saklama kapları kullanılabilir.
+
+15\. **Alışveriş Öncesi Stok Kontrolü:** Markete gitmeden önce evde bulunan yiyeceklerin fotoğrafı çekilerek gereksiz ürün alımı önlenebilir.
+
+16\. **Tüketim Önceliği Bildirimleri:** Yakın zamanda tüketilmesi gereken yiyecekler için telefonlara günlük hatırlatmalar gönderilebilir.
+
+17\. **Gıda İsrafı Puan Sistemi:** Kullanıcıların çöpe atmadıkları yiyecekler üzerinden puan kazandıkları oyunlaştırılmış bir uygulama geliştirilebilir.
+
+18\. **Akıllı Buzdolabı Kamerası:** Buzdolabının içerisini görüntüleyen bir kamera sayesinde kullanıcılar alışveriş sırasında mevcut yiyecekleri kontrol edebilir.
+
+19\. **Gıda İsrafı Maliyet Hesaplayıcısı:** Çöpe atılan yiyeceklerin ekonomik değerini hesaplayarak aylık israf maliyetini gösteren bir uygulama hazırlanabilir.
+
+20\. **Haftalık Artanları Değerlendirme Günü:** Haftanın bir günü evde kalan ve güvenle tüketilebilecek yiyeceklerden yeni yemekler hazırlanması alışkanlık haline getirilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 15.30
+SOHBET LİNKİ: https://chatgpt.com/share/6b0190c4-bf20-83ed-bca1-338bf8eebe6b
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Akıllı Buzdolabı Takibi:** Buzdolabındaki yiyeceklerin son tüketim tarihlerini takip eden ve yaklaşan tarihler için bildirim gönderen bir mobil uygulama geliştirilebilir.
+
+2\. **Önce Tüket Rafı:** Buzdolabında kısa sürede tüketilmesi gereken yiyecekler için özel bir raf ayrılabilir.
+
+3\. **Haftalık Yemek Planlaması:** Evde bulunan malzemeler dikkate alınarak haftalık yemek listeleri hazırlanabilir.
+
+4\. **Akıllı Alışveriş Listesi:** Evdeki mevcut yiyecekleri kayıt altında tutarak gereksiz ürün alımını engelleyen dijital alışveriş listeleri oluşturulabilir.
+
+5\. **Artan Yemek Tarifleri:** Önceki öğünlerden kalan yemekleri yeni tariflere dönüştüren bir tarif öneri sistemi geliştirilebilir.
+
+6\. **Renkli Tarih Etiketleri:** Yiyeceklerin üzerine tüketim önceliğini gösteren yeşil, sarı ve kırmızı etiketler yapıştırılabilir.
+
+7\. **Porsiyon Hesaplama Sistemi:** Evde yaşayan kişi sayısına göre hazırlanması gereken yemek miktarını hesaplayan bir uygulama tasarlanabilir.
+
+8\. **Gıda Paylaşım Platformu:** Tüketilemeyecek durumdaki fazla yiyeceklerin komşularla paylaşılmasını sağlayan mahalle tabanlı bir platform oluşturulabilir.
+
+9\. **Buzdolabı Kamera Sistemi:** Buzdolabının içini görüntüleyerek alışveriş sırasında mevcut ürünlerin kontrol edilmesini sağlayan bir kamera sistemi kurulabilir.
+
+10\. **Haftalık Tüketim Günü:** Haftanın belirli bir günü, yeni yemek hazırlamak yerine evdeki kalan yiyeceklerin tüketilmesine ayrılabilir.
+
+11\. **Akıllı Saklama Kapları:** İçerisindeki yiyeceğin saklanma süresini takip eden dijital göstergeli saklama kapları geliştirilebilir.
+
+12\. **Yapay Zekâ Destekli Tarif Önerileri:** Evde bulunan malzemelere göre hazırlanabilecek yemekleri öneren yapay zekâ destekli bir sistem kullanılabilir.
+
+13\. **Küçük Ambalaj Tercihi:** Özellikle çabuk bozulan yiyecekler, hane halkının tüketim miktarına uygun küçük paketlerde satın alınabilir.
+
+14\. **Dondurucu Kullanım Planı:** Yakın zamanda tüketilemeyecek uygun yiyecekler, bozulmadan önce porsiyonlara ayrılarak dondurulabilir.
+
+15\. **Alışveriş Öncesi Stok Kontrolü:** Market alışverişine çıkmadan önce evdeki yiyeceklerin kontrol edilmesi alışkanlık hâline getirilebilir.
+
+16\. **Gıda İsrafı Puan Sistemi:** Kullanıcıların israf etmeden tükettikleri yiyecekler üzerinden puan kazandıkları bir oyunlaştırma uygulaması geliştirilebilir.
+
+17\. **Sesli Hatırlatma Asistanı:** Akıllı ev asistanlarının, tüketilmesi gereken yiyecekleri belirli aralıklarla sesli olarak hatırlatması sağlanabilir.
+
+18\. **Şeffaf Saklama Kapları:** Yiyeceklerin kolayca görülebilmesi ve unutulmaması için şeffaf saklama kapları kullanılabilir.
+
+19\. **Kişisel Tüketim Analizi:** Hangi yiyeceklerin sıklıkla çöpe atıldığını analiz ederek gelecekteki alışveriş miktarlarını öneren bir sistem geliştirilebilir.
+
+20\. **Gıda Kurtarma Sepeti:** Mutfakta kısa sürede tüketilmesi gereken yiyeceklerin toplandığı özel bir sepet oluşturularak bu ürünlerin öncelikle kullanılması sağlanabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 15.30
+SOHBET LİNKİ: https://chatgpt.com/share/6b0190e0-da04-83eb-a457-1b3d69355151
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Son Kullanma Tarihi Hatırlatıcısı:** Yiyeceklerin son tüketim tarihlerini takip eden ve yaklaşan tarihlerde bildirim gönderen bir mobil uygulama geliştirilebilir.
+
+2\. **Akıllı Buzdolabı Sistemi:** Buzdolabındaki ürünleri takip ederek uzun süredir kullanılmayan yiyecekler hakkında kullanıcıyı uyaran bir sistem tasarlanabilir.
+
+3\. **Önce Tüket Rafı:** Buzdolabında son tüketim tarihi yaklaşan yiyecekler için özel bir raf oluşturulabilir.
+
+4\. **Yapay Zekâ Destekli Tarif Önericisi:** Evde bulunan malzemeleri analiz ederek bu malzemelerle hazırlanabilecek yemek tarifleri öneren bir uygulama geliştirilebilir.
+
+5\. **Haftalık Yemek Planlayıcısı:** Evdeki mevcut yiyecekleri dikkate alarak haftalık yemek programı oluşturan bir sistem kullanılabilir.
+
+6\. **Akıllı Alışveriş Listesi:** Evde bulunan ürünleri kontrol ederek gereksiz veya tekrarlanan alışverişleri önleyen dijital bir liste hazırlanabilir.
+
+7\. **Renkli Etiketleme Sistemi:** Yiyecekler, tüketim önceliklerine göre yeşil, sarı ve kırmızı etiketlerle işaretlenebilir.
+
+8\. **Gıda Paylaşım Platformu:** Tüketilemeyecek durumdaki fazla yiyeceklerin komşularla paylaşılmasını sağlayan bir mobil platform oluşturulabilir.
+
+9\. **Porsiyon Hesaplama Uygulaması:** Evdeki kişi sayısına göre yemeklerde kullanılması gereken malzeme miktarını hesaplayan bir uygulama geliştirilebilir.
+
+10\. **Buzdolabı Fotoğraf Analizi:** Kullanıcıların buzdolabının fotoğrafını çekerek içerisindeki yiyeceklerin listesini oluşturmasını sağlayan yapay zekâ sistemi geliştirilebilir.
+
+11\. **Haftalık İsraf Raporu:** Çöpe atılan yiyeceklerin miktarını ve tahmini maliyetini gösteren haftalık raporlama sistemi hazırlanabilir.
+
+12\. **Artan Yemekleri Dönüştürme:** Önceki öğünlerden kalan yemekleri farklı yemeklere dönüştüren tarifler sunan bir platform geliştirilebilir.
+
+13\. **Akıllı Saklama Kabı:** İçerisindeki yiyeceğin saklanma tarihini gösteren dijital ekranlı saklama kapları tasarlanabilir.
+
+14\. **QR Kodlu Gıda Takibi:** Yiyeceklere yerleştirilen QR kodlar sayesinde ürünlerin satın alınma ve açılma tarihleri dijital ortamda takip edilebilir.
+
+15\. **Gıda Kurtarma Oyunu:** İsraf edilmeyen her yiyecek için kullanıcılara puan kazandıran oyunlaştırılmış bir uygulama geliştirilebilir.
+
+16\. **Otomatik Dondurma Hatırlatıcısı:** Zamanında tüketilemeyecek ve dondurulmaya uygun yiyecekler için kullanıcılara dondurma önerisi gönderen bir sistem oluşturulabilir.
+
+17\. **Akıllı Mutfak Asistanı:** Kullanıcıların sesli komutlarla evdeki yiyecekleri sorgulayabildiği bir dijital asistan geliştirilebilir.
+
+18\. **İhtiyaca Göre Alışveriş Tahmini:** Geçmiş tüketim alışkanlıklarını analiz ederek gelecek hafta ihtiyaç duyulacak yiyecek miktarını tahmin eden bir sistem geliştirilebilir.
+
+19\. **Gıda Tazelik Sensörü:** Uygun yiyeceklerin saklama koşullarını veya bozulma belirtilerini izleyerek kullanıcıyı uyaran sensörlü bir sistem tasarlanabilir.
+
+20\. **İsrafsız Gün Uygulaması:** Haftanın belirli bir gününde yeni yemek malzemesi satın almak yerine evdeki mevcut yiyeceklerin kullanılmasını teşvik eden bir uygulama başlatılabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 15.30
+SOHBET LİNKİ: https://chatgpt.com/share/6b0190fb-c608-83eb-bc1c-e8c2b6dc5cc6
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Akıllı Buzdolabı Takibi:** Buzdolabındaki ürünlerin son tüketim tarihlerini takip eden ve yaklaşan tarihler için bildirim gönderen bir mobil uygulama geliştirilebilir.
+
+2\. **Önce Tüket Rafı:** Buzdolabında son tüketim tarihi yaklaşan ürünler için özel bir raf oluşturularak bu yiyeceklerin öncelikle tüketilmesi sağlanabilir.
+
+3\. **Haftalık Yemek Planlaması:** Evde bulunan malzemelere göre haftalık yemek planları hazırlanarak gereksiz gıda alışverişi önlenebilir.
+
+4\. **Akıllı Alışveriş Listesi:** Evdeki mevcut yiyecekleri dikkate alarak yalnızca ihtiyaç duyulan ürünleri listeleyen bir sistem oluşturulabilir.
+
+5\. **Artan Yemek Tarifleri:** Önceki öğünlerden kalan yemekleri farklı tariflere dönüştüren bir mobil uygulama geliştirilebilir.
+
+6\. **Barkodla Ürün Kaydı:** Satın alınan ürünlerin barkodları okutularak dijital bir mutfak envanteri oluşturulabilir.
+
+7\. **Renkli Tarih Etiketleri:** Yiyeceklerin üzerine tüketim önceliğini gösteren yeşil, sarı ve kırmızı etiketler yapıştırılabilir.
+
+8\. **Günlük Tüketim Hatırlatıcısı:** Her sabah tüketilmesi gereken yiyecekleri hatırlatan otomatik bildirim sistemi kurulabilir.
+
+9\. **Porsiyon Hesaplama Uygulaması:** Evde yaşayan kişi sayısına göre yemeklerde kullanılacak malzeme miktarını hesaplayan bir uygulama geliştirilebilir.
+
+10\. **Dondurucu Planlama Sistemi:** Kısa sürede tüketilemeyecek uygun yiyeceklerin zamanında dondurulmasını hatırlatan bir sistem oluşturulabilir.
+
+11\. **Gıda Paylaşım Platformu:** Tüketilemeyecek durumdaki fazla ancak güvenli ve yenilebilir yiyeceklerin komşularla paylaşılmasını sağlayan bir platform geliştirilebilir.
+
+12\. **Buzdolabı Kamera Sistemi:** Buzdolabının içini uzaktan görüntülemeyi sağlayan bir kamera kullanılarak alışveriş sırasında mevcut ürünler kontrol edilebilir.
+
+13\. **Akıllı Tarif Önericisi:** Evde bulunan ve tüketim tarihi yaklaşan malzemeleri önceliklendirerek yemek tarifleri öneren yapay zekâ destekli bir sistem geliştirilebilir.
+
+14\. **Gıda İsrafı Maliyet Hesaplayıcısı:** Çöpe atılan yiyeceklerin parasal değerini hesaplayan bir uygulama ile kullanıcıların israf konusunda farkındalığı artırılabilir.
+
+15\. **Haftalık Buzdolabı Kontrolü:** Haftanın belirli bir günü buzdolabındaki yiyecekler kontrol edilerek unutulmuş ürünlerin tespit edilmesi sağlanabilir.
+
+16\. **Akıllı Saklama Önerileri:** Yiyeceklerin türüne göre en uygun saklama koşullarını öneren dijital bir rehber hazırlanabilir.
+
+17\. **Tüketim Alışkanlığı Analizi:** Kullanıcının en sık çöpe attığı yiyecekleri analiz ederek gelecekteki alışveriş miktarlarını azaltmasını öneren bir sistem geliştirilebilir.
+
+18\. **Dinamik Alışveriş Miktarı Önerisi:** Önceki tüketim verilerine göre her üründen ne kadar satın alınması gerektiğini tahmin eden bir uygulama oluşturulabilir.
+
+19\. **Aile İçi Ortak Mutfak Takvimi:** Evde yaşayan herkesin tüketilmesi gereken yiyecekleri görebildiği ortak bir dijital takvim hazırlanabilir.
+
+20\. **Gıda Kurtarma Oyunlaştırması:** Kullanıcıların israfı önledikleri her yiyecek için puan kazandıkları ve haftalık hedefleri tamamladıkları bir mobil uygulama geliştirilebilir.
+--- CEVAP BİTİŞ ---

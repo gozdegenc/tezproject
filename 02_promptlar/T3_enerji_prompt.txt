@@ -1,0 +1,9 @@
+Aşağıdaki problem için çözüm önerileri yaz.
+
+Problem: Bir evde, kullanılmadığı halde açık kalan ışıklar, cihazlar ve gereksiz ısıtma veya soğutma nedeniyle enerjinin boşa harcanması sorununu düşünün. Günlük konforu belirgin biçimde azaltmadan bu gereksiz tüketimi azaltacak çözümler üretin.
+
+Kurallar:
+- 20 öneri yaz.
+- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.
+- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.
+- Türkçe yaz.

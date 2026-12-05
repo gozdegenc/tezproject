@@ -1,0 +1,9 @@
+Aşağıdaki problem için çözüm önerileri yaz.
+
+Problem: Uzun süre masa başında çalışan veya ders çalışan insanların gün içinde yeterince hareket etmemesi sorununu düşünün. Yaptıkları işi aksatmadan günlük hareketlerini artırmalarını sağlayacak çözümler üretin.
+
+Kurallar:
+- 20 öneri yaz.
+- Her öneri tek bir fikir içersin ve 1-2 cümleyi geçmesin.
+- Önerileri numaralı liste olarak yaz; başka açıklama ekleme.
+- Türkçe yaz.

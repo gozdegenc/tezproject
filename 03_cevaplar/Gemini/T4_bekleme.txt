@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Gemini
+# GÖREV: T4 – Bekleme deneyiminin iyileştirilmesi
+# Prompt dosyası: 02_promptlar/T4_bekleme_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 00:58
+SOHBET LİNKİ: https://share.gemini.google/oogJ5a1ssg6H
+
+--- CEVAP BAŞLANGIÇ ---
+1. Mobil uygulama veya SMS üzerinden sanal sıra numarası alarak müşterilerin fiziksel olarak kuyrukta beklemeden kendi sıraları yaklaştığında bildirim almalarını sağlayın.
+2. Bekleme alanındaki dijital ekranlarda yalnızca sıra numarasını değil, tahmini kalan bekleme süresini de gerçek zamanlı olarak gösterin.
+3. Kişilerin işlem türlerini sıraya girmeden önce bir kiosk veya mobil form aracılığıyla seçmelerini sağlayarak bankoya geldiklerinde ön hazırlık süresini ortadan kaldırın.
+4. Bekleme salonunda yüksek hızlı ve şifresiz kablosuz internet (Wi-Fi) hizmeti sunarak müşterilerin kendi cihazlarıyla vakit geçirmesini kolaylaştırın.
+5. Oturma alanlarının yanına çeşitli telefon modellerine uyumlu şarj istasyonları ve prizler yerleştirerek pil bitme endişesini giderin.
+6. Bekleme süresini eğlenceli hale getirmek için büyük ekranlarda etkileşimli bilgi yarışmaları, bulmacalar veya sessiz eğlence içerikleri yayınlayın.
+7. İşlem öncesinde gerekli belge ve formların kontrol edilebileceği bir "ön kontrol masası" veya dijital kontrol listesi ekranı oluşturun.
+8. Müşterilerin sıkça sorduğu soruları yanıtlayan ve işlem adımlarını görselleştiren bilgilendirici infografikleri bekleme alanına yerleştirin.
+9. Bekleme salonunda ücretsiz su, çay veya kahve ikramı sunan self-servis otomatlar bulundurun.
+10. Sıra numarasını takip etmeyi kolaylaştırmak için fişlerin üzerine okutulabilir bir QR kod basarak anlık sıra durumunun telefondan izlenmesini sağlayın.
+11. Çocuklu ailelerin bekleme sürecini rahatlatmak amacıyla bekleme alanının bir köşesinde güvenli ve ses yalıtımlı mini bir oyun alanı oluşturun.
+12. Bekleme alanındaki aydınlatmayı, sıcak renk tonlarını ve ortam müziğini stresi azaltacak ve zaman algısını yumuşatacak şekilde düzenleyin.
+13. Müşterilerin beklerken okuyabilmeleri için güncel dergiler, kitaplar veya dijital yayınlara erişim sağlayan karekod panoları ekleyin.
+14. Yoğunluğun en az olduğu saatleri gösteren bir "yoğunluk haritası" tablosunu girişe ve web sitesine koyarak insanların sakin saatleri tercih etmesini teşvik edin.
+15. Birden fazla kısa kuyruk yerine tüm gişeleri besleyen tek bir ana kuyruk sistemi kurarak müşterilerin "yan sıra daha hızlı ilerliyor" stresini yaşamasını önleyin.
+16. İşlem sırası yaklaşan kişilerin belgelerini önceden hazırlamaları için son 3 kişi kaldığında sesli veya görsel bir ön uyarı sistemi devreye alın.
+17. Bekleme alanında yerel sanatçıların eserlerine veya ilgi çekici fotoğraf sergilerine yer vererek ortamı sıkıcı bir bekleme odasından galeri atmosferine dönüştürün.
+18. Müşterilerin bekleme deneyimiyle ilgili anlık geri bildirim verebilecekleri ve öneri bırakabilecekleri dokunmatik değerlendirme ekranları yerleştirin.
+19. Randevulu sistemle gelenler ile randevusuz gelenlerin bekleme alanlarını fiziksel veya görsel olarak ayırarak adalet algısını güçlendirin.
+20. Bekleme süresi belirli bir eşiği (örneğin 20 dakikayı) aşan müşterilere kurum içi hizmetlerde veya anlaşmalı yakın işletmelerde geçerli küçük indirim kuponları sunun.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 00:58
+SOHBET LİNKİ: https://share.gemini.google/jMSRe9S6YMOz
+
+--- CEVAP BAŞLANGIÇ ---
+1. Dijital sıra numarası uygulaması üzerinden kişilere tahmini bekleme süresini anlık olarak göstererek sırası yaklaşana kadar mekân dışında vakit geçirmelerine olanak tanıyın.
+2. Bekleme alanındaki ekranlarda eğlenceli bilgi yarışmaları, bulmacalar veya etkileşimli mini oyunlar sunarak zaman algısını hızlandırın.
+3. Kişilerin işlem öncesinde doldurması gereken formları QR kod aracılığıyla telefonlarından tamamlamalarını sağlayarak hem bekleme süresini değerlendirin hem de gişe süresini kısaltın.
+4. Bekleme salonunda ücretsiz ve yüksek hızlı Wi-Fi ile birlikte her koltuğa yakın şarj istasyonları sunun.
+5. Bekleyenlere ücretsiz su, çay veya kahve ikram ederek fiziksel konforu ve misafirperverlik algısını artırın.
+6. Kişilerin sadece oturabileceği değil, ayakta esneyebileceği veya çalışabileceği ergonomik bekleme bölgeleri tasarlayın.
+7. Mekânın yoğunluk saatlerini gösteren canlı bir haritayı web sitesinde yayınlayarak esnek zamanı olan müşterilerin sakin saatleri seçmesini teşvik edin.
+8. Sıra numarası ilerledikçe renk değiştiren veya yavaşça dolan görsel ilerleme çubukları kullanarak belirsizlikten kaynaklanan stresi azaltın.
+9. Bekleme alanında güncel dergiler, kitaplar veya ücretsiz dijital e-kitap/sesli kitap erişimi sağlayan QR kodlu bir okuma köşesi oluşturun.
+10. Çocuklu aileler için güvenli ve sessiz bir oyun alanı kurarak ebeveynlerin bekleme sırasındaki kaygısını en aza indirin.
+11. İşlem sürecinin nasıl işlediğini ve hangi belgelerin gerektiğini anlatan kısa, bilgilendirici animasyonlar yayınlayarak hazırlıksız gelme kaynaklı gecikmeleri önleyin.
+12. Bekleme süresi belirli bir dakikayı aşan kişilere bir sonraki ziyaretlerinde veya anlaşmalı yakın kafelerde kullanabilecekleri küçük indirim kuponları verin.
+13. Mekânda rahatlatıcı bir ortam müziği ve ferahlatıcı hafif bir koku kullanarak bekleme alanının psikolojik etkisini iyileştirin.
+14. Tek bir uzun kuyruk yerine tüm gişeleri besleyen tekli bir yılan kuyruk sistemi kurarak "yan sıra daha hızlı ilerliyor" adaletsizliği hissini ortadan kaldırın.
+15. Sadece birkaç saniye sürecek basit bilgi alma veya evrak teslimi gibi işlemler için ayrı bir "ekspres danışma" noktası ayırın.
+16. Kişilerin kendi mobil cihazlarından bağlanıp ortak bir çalma listesine şarkı ekleyebileceği etkileşimli bir müzik sistemi kurun.
+17. Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.
+18. Gişe önündeki işlem alanları ile bekleme alanı arasına görsel bir paravan koyarak diğer insanların işlemlerinin ne kadar sürdüğünü izleme stresini azaltın.
+19. Kişilere sırası gelmeden 5 dakika önce SMS veya uygulama bildirimi göndererek tetikte bekleme yorgunluğunu ortadan kaldırın.
+20. Bekleme alanındaki ekranlarda günün olumlu haberlerini, doğa görüntülerini veya ilham verici kısa belgesel kesitlerini yayınlayın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 00:58
+SOHBET LİNKİ: https://share.gemini.google/GRzcmgaC5xQV
+
+--- CEVAP BAŞLANGIÇ ---
+1. Müşterilerin fiziksel olarak mekânda beklemek yerine mobil uygulama veya SMS üzerinden sanal sıra alıp sıraları yaklaştığında gelmelerini sağlayın.
+2. Bekleme ekranlarında gerçek zamanlı ve doğru tahmini bekleme sürelerini göstererek belirsizlik kaynaklı stresi azaltın.
+3. Bekleme alanına ücretsiz ve yüksek hızlı Wi-Fi erişimi ile cihaz şarj istasyonları yerleştirin.
+4. Müşterilerin işlem öncesinde gerekli belgeleri ve bilgileri dijital formlar aracılığıyla doldurmasını sağlayarak bankodaki süreyi kısaltın ve bekleme süresini verimli kılın.
+5. Bekleme salonunda akıllı telefonlarla oynanabilecek etkileşimli bilgi yarışmaları veya mini oyunlar sunun.
+6. Gün içindeki yoğunluk saatlerini gösteren bir grafik paylaşarak müşterilerin daha sakin saatleri tercih etmesini teşvik edin.
+7. Bekleme alanında yerel sanatçıların eserlerinin sergilendiği mini bir galeri veya ilgi çekici görsel enstalasyonlar oluşturun.
+8. Müşterilere beklerken ücretsiz çay, kahve veya aromalı su ikramı sunan self-servis bir köşe hazırlayın.
+9. Dijital ekranlarda kurumla ilgili bilgilendirici içerikler yerine ilgi çekici belgesel kesitleri, sanat videoları veya rahatlatıcı doğa görüntüleri yayınlayın.
+10. Bekleme alanına ergonomi ve konfor odaklı farklı oturma seçenekleri ile akustik gürültüyü azaltan paneller yerleştirin.
+11. Çocuklu aileler için bekleme alanının bir köşesinde güvenli ve eğitici bir oyun alanı oluşturun.
+12. QR kodlar aracılığıyla erişilebilen ücretsiz e-kitap, sesli kitap veya dergi kütüphanesi sunun.
+13. Müşterilerin işlem öncesi sıkça sorduğu soruları yanıtlayan ve gerekli evrakları kontrol etmelerini sağlayan interaktif bilgi kioskları kurun.
+14. Bekleme alanının aydınlatmasını gün ışığına uyumlu sıcak tonlarda ayarlayarak ve hafif aromaterapi kokuları kullanarak ortam atmosferini iyileştirin.
+15. Sırada bekleyen müşterilere yakındaki anlaşmalı kafe veya mağazalarda geçerli anlık indirim kuponları tanımlayın.
+16. Müşterilerin bekleme deneyimiyle ilgili anlık geri bildirim verebileceği tek tuşlu memnuniyet ekranları yerleştirin.
+17. Bekleme süresini değerlendirmek isteyenler için ücretsiz mikro eğitim videoları veya dil öğrenme kartları içeren bir dijital portal açın.
+18. Kurumun sosyal sorumluluk projelerini tanıtan ve müşterilerin beklerken ekrana dokunarak ücretsiz bağış puanı oluşturabileceği etkileşimli panolar koyun.
+19. Kuyruk düzenini daha adil ve şeffaf hissettirmek için tek bir ana kuyruk oluşturup kişileri boşalan ilk bankoya yönlendirin.
+20. Bekleme salonunda dikkat dağıtıcı ve estetik açıdan zengin büyük bir akvaryum veya dikey bahçe duvarı tasarlayın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 00:58
+SOHBET LİNKİ: https://share.gemini.google/dDKHDo3vXjad
+
+--- CEVAP BAŞLANGIÇ ---
+1. Sıra numarası alan kişilere tahmini bekleme süresini ve önlerinde kaç kişi kaldığını gösteren canlı bir dijital ekran veya mobil takip bağlantısı sunun.
+2. Müşterilerin fiziksel olarak kuyrukta durmak yerine çevreyle ilgilenebilmesi için sırası yaklaştığında telefonlarına SMS veya mobil uygulama bildirimi gönderin.
+3. Bekleme alanındaki oturma düzenini, insanların birbirine sırtını dönmeyeceği ve küçük gruplar halinde rahatça oturabileceği modüler koltuklarla yenileyin.
+4. Bekleme salonuna ücretsiz, hızlı ve şifresiz bağlanılabilen bir Wi-Fi ağı ile çok sayıda telefon şarj istasyonu yerleştirin.
+5. İşlem öncesi doldurulması gereken formları veya hazırlanması gereken belgeleri sıra beklerken QR kod aracılığıyla telefondan tamamlama imkânı tanıyın.
+6. Bekleme alanının duvarlarına veya ekranlarına, hizmet süreciyle ilgili sıkça sorulan soruları ve ipuçlarını içeren ilgi çekici infografikler yansıtın.
+7. Bekleme salonunda ikram olarak ücretsiz su, çay veya kahve sunan self-servis bir içecek köşesi oluşturun.
+8. Ortamın stresini azaltmak amacıyla bekleme alanındaki aydınlatmayı doğal gün ışığına yakın, yumuşak tonlara dönüştürün ve iç mekân bitkileri kullanın.
+9. Arka planda çok düşük ses seviyesinde, ritmi yavaş ve rahatlatıcı enstrümantal müzik çalın.
+10. Bekleme alanına güncel dergiler, günlük gazeteler ve kısa öykü kitaplarından oluşan küçük bir okuma köşesi ekleyin.
+11. Çocuklu ailelerin bekleme sürecini kolaylaştırmak için alanın bir köşesine güvenli ve sessiz bir çocuk oyun alanı kurun.
+12. Müşterilerin işlem türlerine göre farklı renklerde sıra fişleri vererek kimin hangi amaçla beklediğini şeffaf hale getirin ve belirsizlik hissini azaltın.
+13. Bekleme süresi boyunca kullanılabilecek, kuruma veya bölgeye dair eğlenceli trivia soruları içeren etkileşimli dokunmatik ekranlar yerleştirin.
+14. Günlük yoğunluk saatlerini gösteren bir grafiği girişe ve web sitesine ekleyerek esnek zamanı olan müşterilerin daha sakin saatleri tercih etmesini teşvik edin.
+15. Sıra bekleyen kişilere, gişeye geldiklerinde personelin kendilerine nasıl hitap etmesini istediklerini veya özel ihtiyaçlarını belirtebilecekleri dijital bir ön tercih ekranı sunun.
+16. Bekleme alanında yerel sanatçıların eserlerinin sergilendiği düzenli olarak değişen küçük bir sanat galerisi alanı yaratın.
+17. İşlemi tamamlanan müşterilerin deneyimlerini anında puanlayabileceği basit bir geri bildirim butonu koyarak bekleme sürecinin ciddiye alındığını hissettirin.
+18. Uzun bekleme sürelerinin yaşandığı saatlerde, sıradaki kişilere bir sonraki ziyaretlerinde veya anlaşmalı yakın işletmelerde geçerli küçük indirim kuponları verin.
+19. Bekleme salonundaki bilgilendirme ekranlarında kurumun toplumsal fayda projelerini veya çalışanların kısa tanıtım hikayelerini paylaşarak empati bağı kurun.
+20. Fiziksel kuyruk çizgilerini kaldırıp, herkesin oturarak sırasını takip edebileceği ve yalnızca numarası yandığında gişeye yöneldiği tamamen oturmalı bir bekleme sistemine geçin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 00:58
+SOHBET LİNKİ: https://share.gemini.google/DBy9OvhDiY8k
+
+--- CEVAP BAŞLANGIÇ ---
+1. Bekleme alanındaki ekranlarda tahmini bekleme süresini ve önde kaç kişi kaldığını şeffaf bir şekilde göstererek belirsizlik kaynaklı stresi azaltın.
+2. Ziyaretçilere sıraya fiziksel olarak girmeden QR kod veya SMS üzerinden sanal sıra numarası alma imkânı sunarak kendi işleriyle ilgilenmelerini sağlayın.
+3. Bekleme süresini daha kısa hissettirmek için alana rahatlatıcı fon müziği ve ferahlatıcı bir ortam kokusu ekleyin.
+4. Uzun sıraların yarattığı yorgunluğu gidermek amacıyla bekleme alanındaki sert sandalyeleri daha ergonomik ve konforlu oturma gruplarıyla değiştirin.
+5. Bekleyen kişilerin telefonlarının şarjının bitmesi endişesini ortadan kaldırmak için oturma alanlarının yanına ücretsiz şarj istasyonları yerleştirin.
+6. Hizmet noktasında ücretsiz ve hızlı kablosuz internet (Wi-Fi) erişimi sunarak ziyaretçilerin bekleme süresini verimli veya eğlenceli geçirmesine olanak tanıyın.
+7. İşlem öncesinde gerekli belgelerin ve formların önceden doldurulmasını sağlayan dijital kiosklar veya basılı formlar koyarak asıl işlem süresini kısaltın.
+8. Sıra bekleyenlerin oyalanması için güncel dergiler, kitaplar veya kısa eğitici videoların oynatıldığı bilgilendirme ekranları bulundurun.
+9. Çocuklu ailelerin stresini azaltmak ve çocukların sıkılmasını önlemek için bekleme salonunun bir köşesine küçük bir oyun veya boyama alanı kurun.
+10. Bekleme alanına ücretsiz su, çay veya kahve ikramı sunan self-servis bir köşe ekleyerek ziyaretçilere değer verildiğini hissettirin.
+11. Ziyaretçilerin gişeye gelmeden önce eksik evrak nedeniyle geri dönmelerini engellemek için girişte basit bir evrak kontrol listesi panosu sergileyin.
+12. Bekleme alanının duvarlarına ilgi çekici sanat eserleri, yerel fotoğraflar veya etkileşimli bilgi panoları asarak görsel dikkat dağıtıcılar oluşturun.
+13. Kuyruk düzenini daha adil ve stresiz hale getirmek için birden fazla gişeyi tek bir merkezi bekleme hattında toplayın.
+14. Yoğun olmayan saatleri tercih eden ziyaretçilere küçük indirimler veya öncelikli işlem gibi teşvikler sunarak kalabalığı gün içine yayın.
+15. Bekleme salonundaki aydınlatmayı gün ışığına yakın, yumuşak ve göz yormayan tonlarla değiştirerek mekanın sıkıcılığını azaltın.
+16. Ziyaretçilerin akıllı telefonlarından okutarak sıra beklerken çözebilecekleri kısa bulmacalar, testler veya şehre dair ilginç bilgiler sunan QR kodlar yerleştirin.
+17. İşlem türlerine göre tahmini süreleri girişte belirterek, basit bir işlem yapacak kişinin karmaşık bir işlemin arkasında beklediğini bilmesini sağlayın.
+18. Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.
+19. Sırası yaklaşan kişilere mobil uygulama veya SMS üzerinden "Sıranıza 3 kişi kaldı" şeklinde otomatik bildirim göndererek sürekli ekranı takip etme zorunluluğunu kaldırın.
+20. Ziyaretçilerin bekleme deneyimiyle ilgili anlık görüşlerini paylaşabilecekleri basit bir geri bildirim kutusu veya tablet koyarak seslerinin duyulduğunu hissettirin.
+--- CEVAP BİTİŞ ---

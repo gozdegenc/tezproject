@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Gemini
+# GÖREV: T1 – Evde gıda israfının azaltılması
+# Prompt dosyası: 02_promptlar/T1_gida_prompt.txt
+# Her deneme için YENİ bir sohbet açın. Aşağıdaki boşlukları doldurun, cevabı iki çizgi arasına yapıştırın.
+
+===== DENEME 1 =====
+MODEL ADI: Otomatik
+TARİH-SAAT: 21.11.2026 - 15:45
+SOHBET LİNKİ (varsa): https://share.gemini.google/RveqNi5FNowi
+NOT:
+--- CEVAP BAŞLANGIÇ ---
+1. Buzdolabının orta ve göz hizasındaki raflarına son kullanma tarihi yaklaşan yiyecekler için özel bir "Önce Tüket" sepeti yerleştirin.
+2. Haftalık alışverişe çıkmadan önce buzdolabı, derin dondurucu ve kilerdeki mevcut ürünleri kontrol ederek ihtiyaç listesi oluşturun.
+3. Yemek planlamasını haftalık olarak yapın ve satın alacağınız malzemelerin birden fazla öğünde kullanılabilecek şekilde seçilmesine özen gösterin.
+4. Porsiyonları kişi sayısına ve iştah durumuna göre ayarlayarak tencerede veya tabakta fazla yemek kalmasını önleyin.
+5. Şeffaf saklama kapları kullanarak dolaptaki yemek ve malzemelerin içeriden görünmesini sağlayın ve unutulmalarını engelleyin.
+6. Kavanoz ve saklama kaplarının üzerine yemeğin adını ve hazırlanma tarihini yazan etiketler yapıştırın.
+7. Yeni aldığınız ürünleri her zaman eski ürünlerin arkasına yerleştirerek eski olanların önce tüketilmesini sağlayın.
+8. Hızlı bozulan meyve ve sebzeleri ihtiyacınız kadar veya daha sık aralıklarla, küçük miktarlarda satın alın.
+9. Tüketemeyeceğiniz kadar çok alınan ekmek, et veya pişmiş yemekleri zamanında porsiyonlara bölüp derin dondurucuda saklayın.
+10. Buzdolabının sıcaklık ayarını yiyeceklerin en uzun süre taze kalacağı doğru seviyede tutun.
+11. Her meyve ve sebzeyi buzdolabının en uygun bölümünde muhafaza ederek erken bozulmalarını önleyin.
+12. Artan yemekleri ertesi günkü öğle yemeği veya akşam yemeği için yeni bir tarife dönüştürerek değerlendirin.
+13. Olgunlaşmaya yüz tutmuş meyveleri çürümeye bırakmak yerine smoothie, kek, reçel veya komposto yapımında kullanın.
+14. Solmaya başlayan sebzeleri çorba, omlet, güveç veya sebze suyu hazırlığında değerlendirin.
+15. Gıda etiketlerindeki "son tüketim tarihi" ile "tavsiye edilen tüketim tarihi" arasındaki farkı öğrenip yenilebilir durumdaki ürünleri gereksiz yere atmayın.
+16. Haftada bir gün "Buzdolabı Temizleme/Tüketme Günü" belirleyerek yalnızca evdeki mevcut malzemelerle yemek pişirin.
+17. Alışverişte indirimli veya çoklu paket ürünlere kapılmadan önce bunları gerçekten tüketip tüketemeyeceğinizi düşünün.
+18. Buzdolabı ve kilerdeki yiyeceklerin listesini tutan basit bir dijital not veya akıllı ev uygulaması kullanın.
+19. Kiler ve dolapların en arka köşelerinde kalan kuru gıdaları düzenli aralıklarla öne çekerek göz önünde tutun.
+20. Evde bulunan tüm gıda ürünlerinin yerini ve miktarını aile bireyleriyle paylaşarak ortak bir farkındalık oluşturun.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: Otomatik
+TARİH-SAAT: 21.11.2026 - 15:45
+SOHBET LİNKİ (varsa): https://share.gemini.google/GvCMbx8CCl4B
+NOT:
+--- CEVAP BAŞLANGIÇ ---
+1. Buzdolabının ön kapağına veya iç duvarına "Önce Bunları Tüket" adlı küçük bir manyetik tahta yerleştirip açılan ve son kullanma tarihi yaklaşan ürünleri buraya not edin.
+2. Buzdolabı raflarını "Son Kullanma Tarihi Yakın Olanlar" bölümü oluşturacak şekilde şeffaf sepetlerle ayırın ve yeni aldığınız ürünleri en arkaya, eskileri en öne koyun.
+3. Haftalık yemek planı yaparken önce buzdolabında, dondurucuda ve kilerde mevcut olan malzemeleri listeyip tarifleri bunlara göre seçin.
+4. Alışverişe çıkmadan önce buzdolabının ve kilerin fotoğrafını çekerek evde zaten bulunan ürünlerin tekrar alınmasını önleyin.
+5. Açık gıdaları, bakliyatları ve kuru yiyecekleri hava almayan şeffaf kaplarda saklayarak hem tazeliklerini koruyun hem de görünürlüklerini artırın.
+6. Kavanoz ve saklama kaplarının üzerine kapağı açıldığı veya yemeğin yapıldığı tarihi yazan silinebilir etiketler yapıştırın.
+7. Pişirdiğiniz yemeklerin veya artan porsiyonların bir kısmını hemen tek kişilik porsiyonlar halinde dondurucuya kaldırarak unutulmalarını ve bozulmalarını engelleyin.
+8. Dondurucudaki her poşetin veya kabın üzerine içeriğini ve dondurulma tarihini net bir şekilde yazın.
+9. Haftada bir gün "Buzdolabı Temizliği ve Kalanları Değerlendirme Günü" belirleyerek elde kalan malzemelerle çorba, omlet, güveç veya salata hazırlayın.
+10. Hızlı bozulan meyve ve sebzeleri yıkamadan ve uygun saklama koşullarına dikkat ederek yerleştirin; örneğin etilen gazı yayan elma ve muzu diğer sebzelerden ayrı tutun.
+11. Yeşillikleri yıkadıktan sonra iyice kurutup kağıt havlu sarılı kaplarda saklayarak çürüme sürelerini uzatın.
+12. Porsiyonları aile bireylerinin gerçek iştahına göre ayarlayıp tabağa baştan fazla yemek koymaktan kaçının.
+13. Alışveriş listesi hazırlarken "sadece ihtiyaç kadar" kuralını uygulayın ve indirimdeki ürünleri gerçekten tüketebileceğinizden emin olmadan almayın.
+14. Son kullanma tarihi yaklaşan veya fazla alınan süt, et, ekmek gibi ürünleri bozulmalarını beklemeden dondurarak veya konserveleyerek raf ömrünü uzatın.
+15. Aile bireyleriyle buzdolabındaki yiyeceklerin durumunu paylaşan ortak bir dijital not veya mesaj grubu oluşturarak herkesin neyin tükenmek üzere olduğunu görmesini sağlayın.
+16. Buzdolabının arka kısımlarını karanlıkta ve gözden uzak bırakmamak için rafların arkasına küçük LED şerit ışıklar takın.
+17. Yemek yaparken sebze sapları, kabuklar veya et/tavuk kemikleri gibi kısımları çöpe atmak yerine et suyu, sebze suyu veya sos yapımında kullanın.
+18. Tüketmeyeceğinizden emin olduğunuz açılmamış ve bozulmamış paketli gıdaları son kullanma tarihleri geçmeden komşularınızla, ihtiyaç sahipleriyle veya gıda bankalarıyla paylaşın.
+19. Kiler ve dolap içlerinde derin raflar varsa dönen tepsi (lazy susan) kullanarak arkada kalan ürünlerin kolayca öne gelmesini sağlayın.
+20. Evdeki yiyecekleri tüketme alışkanlığı kazandırmak için "önce dolaptakileri bitir" temalı küçük aile içi hedefler veya ödüller belirleyin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: Otomatik
+TARİH-SAAT: 21.11.2026 - 15:45
+SOHBET LİNKİ (varsa): https://share.gemini.google/0Mm289jsFsev
+NOT:
+--- CEVAP BAŞLANGIÇ ---
+1. Buzdolabının orta ve göz hizasındaki raflarına son kullanma tarihi yaklaşan yiyecekler için ayrı bir "Önce Tüket" sepeti yerleştirin.
+2. Haftalık alışverişe çıkmadan önce buzdolabının ve kiler raflarının fotoğrafını çekerek evde zaten bulunan ürünleri kontrol edin.
+3. Kavanoz ve saklama kaplarının üzerine silinebilir kalemle veya etiketle açılış ve son tüketim tarihini yazın.
+4. Şeffaf saklama kapları kullanarak içerideki yiyeceklerin kapağı açılmadan da görünmesini sağlayın.
+5. Haftada bir günü "Buzdolabı Temizliği ve Artık Değerlendirme Günü" ilan ederek kalan malzemelerden yemek veya çorba hazırlayın.
+6. Alışveriş listesini tariflere ve kişi sayısına göre porsiyon hesabıyla oluşturup gereksiz miktarda ürün alımını engelleyin.
+7. İndirimde veya çoklu pakette satılan taze ürünleri, zamanında tüketebileceğinizden eminseniz satın alın.
+8. Hızlı bozulan meyve ve sebzeleri yıkamadan, nem dengesini koruyacak şekilde uygun kaplarda ve doğru sıcaklıklarda saklayın.
+9. Kısa sürede tüketemeyeceğiniz ekmek, et, sebze veya pişmiş yemekleri porsiyonlara bölüp dondurucuda saklayın.
+10. "Son tüketim tarihi" ile "tavsiye edilen tüketim tarihi" arasındaki farkı öğrenerek bozulmamış gıdaları gereksiz yere çöpe atmayın.
+11. Buzdolabının arka kısmında unutulmayı önlemek için arkaya yeni alınan ürünleri, öne ise eski ürünleri yerleştirin.
+12. Açık kalan bakliyat, baharat ve kuru gıdaları hava almayan kaplara aktararak nemden ve böceklenmeden koruyun.
+13. Yemek hazırlarken sebze kabukları, sapları ve kemiklerle et suyu, sebze suyu veya cips gibi yan ürünler elde edin.
+14. Porsiyonları tabağa koyarken açlık durumuna göre ölçülü davranın ve artan yemekleri soğuduktan sonra hemen buzdolabına kaldırın.
+15. Sık unutulan veya çabuk bozulan yiyecekleri takip etmek için buzdolabının kapağına küçük bir manyetik not panosu asın.
+16. Fazla gelen taze otları, sarımsağı veya meyveleri doğrayıp buz kalıplarında zeytinyağı veya su ile dondurun.
+17. Kiler ve buzdolabı düzenini kategorilere göre ayırarak benzer ürünlerin tek bir yerde toplanmasını sağlayın.
+18. Tüketemeyeceğiniz kadar fazla olan açılmamış ve bozulmamış gıdaları komşularınızla veya yerel gıda paylaşım ağlarıyla paylaşın.
+19. Alışverişe aç karnına çıkmayarak anlık ve ihtiyaç dışı gıda alımlarını azaltın.
+20. Evdeki mevcut malzemeleri girerek uyumlu tarifler öneren dijital uygulamalar veya tarif siteleri kullanın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: Otomatik
+TARİH-SAAT: 21.11.2026 - 15:45
+SOHBET LİNKİ (varsa): https://share.gemini.google/SHQKYg4mtO1R
+NOT:
+--- CEVAP BAŞLANGIÇ ---
+1. Buzdolabının orta ve üst raflarına "önce tüketilecekler" adında ayrı bir kutu veya sepet yerleştirin.
+2. Bozulma süresi kısa olan et, balık, süt ürünleri ve taze yeşillikleri göz hizasındaki raflarda tutun.
+3. Yeni satın alınan ürünleri arkaya, eski ürünleri ise en öne yerleştiren "ilk giren ilk çıkar" kuralını uygulayın.
+4. Buzdolabının kapağına veya yakınına silinebilir bir tahta asarak açılan ya da son kullanma tarihi yaklaşan ürünleri not edin.
+5. Haftalık menüyü, alışveriş listesi yapmadan önce dolapta ve kilerde bulunan mevcut malzemelere göre planlayın.
+6. Alışverişe çıkmadan önce buzdolabı, derin dondurucu ve kilerin fotoğrafını çekerek gereksiz ürün alımını önleyin.
+7. Porsiyon büyüklüklerini aile bireylerinin gerçek iştahına göre ayarlayın ve artan yemekleri hemen saklama kaplarına bölüştürün.
+8. Tüketilemeyecek kadar çok pişen veya son kullanma tarihi yaklaşan gıdaları zamanında porsiyonlayıp derin dondurucuda dondurun.
+9. Dondurulan her paketin üzerine ürün adını ve dondurulma tarihini yazan etiket yapıştırın.
+10. Kiler ve kuru gıda raflarını şeffaf kavanoz veya kutularla düzenleyerek arkada kalan paketlerin görünür olmasını sağlayın.
+11. Son kullanma tarihi yaklaşan ürünleri ön plana çıkaran bir mobil uygulama veya telefon hatırlatıcısı kullanın.
+12. Haftada en az bir günü "dolap temizliği" veya "artıkları değerlendirme günü" ilan ederek elde kalan malzemelerle tarifler üretin.
+13. Solmaya başlayan sebzeleri çorba, sos, omlet veya güveç gibi pişmiş yemeklere katarak değerlendirin.
+14. Fazla olgunlaşan meyveleri smoothie, komposto, kek veya dondurma yapımında kullanarak israfı önleyin.
+15. Bayatlayan ekmekleri galeta unu, kruton, sarımsaklı ekmek veya yumurtalı ekmek hazırlamak için ayırın.
+16. Buzdolabının sıcaklık ayarını 4°C civarında, derin dondurucuyu ise -18°C'de sabit tutarak gıdaların raf ömrünü uzatın.
+17. Yiyecekleri türlerine göre doğru saklama koşullarında tutun; örneğin etilen gazı yayan meyveleri hassas sebzelerden ayrı saklayın.
+18. İndirimli veya çoklu alım kampanyalarına kapılmak yerine, gerçekten tüketebileceğiniz miktarda ürün satın alın.
+19. Alışveriş yaparken "son kullanma tarihi" ile "tüketim tarihi" arasındaki farkı dikkate alarak güvenle tüketilebilecek gıdaları ayırın.
+20. Evdeki diğer bireylerle yemek planlarını ve dolaptaki acil tüketilmesi gereken ürünleri düzenli olarak paylaşın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: Otomatik
+TARİH-SAAT: 21.11.2026 - 15:45
+SOHBET LİNKİ (varsa): https://share.gemini.google/jyNYrXSr5ahd
+NOT:
+--- CEVAP BAŞLANGIÇ ---
+1. Buzdolabının orta rafında "Önce Bunu Tüket" yazılı ayrı bir sepet veya kutu oluşturun. Son kullanma tarihi yaklaşan ürünleri buraya koyarak göz önünde tutun.
+2. Haftalık alışverişe çıkmadan önce buzdolabı, dondurucu ve kilerdeki mevcut malzemeleri kontrol edip kısa bir liste çıkarın. İhtiyacınız olmayan ürünlerin tekrar alınmasını önleyin.
+3. Kuru gıdaları, bakliyatları ve baharatları şeffaf ve hava almayan kavanozlara aktarın. İçeriklerindeki miktarı kolayca görmenizi ve nemlenip bozulmalarını engellemenizi sağlar.
+4. Saklama kaplarının ve kavanozların üzerine açılış tarihini ya da son tüketim tarihini yazabileceğiniz silinebilir etiketler yapıştırın. Unutulan ürünlerin ne zamandır dolapta durduğunu anında fark edin.
+5. Buzdolabına ve kilere "İlk Giren İlk Çıkar" kuralıyla yerleştirme yapın. Yeni aldığınız ürünleri arkaya, daha önce aldıklarınızı ise en öne koyun.
+6. Buzdolabının kapısına içindekilerin kısa bir listesini veya güncel durumunu not alabileceğiniz küçük bir yazı tahtası asın. Kapıyı uzun süre açık tutmadan nelerin kaldığını görün.
+7. Haftada bir gün "Buzdolabı Temizliği / Artık Yemek Günü" belirleyin. Kalan malzemeleri ve artan yemekleri değerlendirerek yeni tarifler üretin.
+8. Alışveriş yaparken tek seferde tüketemeyeceğiniz büyük boy paketler yerine ev halkının sayısına uygun porsiyonlar seçin. Özellikle taze meyve, sebze ve süt ürünlerinde fazla alımdan kaçının.
+9. Mevsimi gelmiş veya taze alınan sebze ve meyveleri bozulmadan önce yıkayıp doğrayarak buzluğa kaldırın. Çorba, sos ve yemek yaparken pratik bir şekilde kullanın.
+10. Fazla pişen yemekleri veya artan porsiyonları soğuduktan sonra tek kişilik ya da tek öğünlük kaplara bölüp dondurun. İhtiyaç duyduğunuzda yalnızca gerektiği kadarını ısıtın.
+11. Buzdolabı raflarını farklı gıda türlerine göre bölümlendirin ve arka kısımları karanlıkta bırakmayacak iyi bir aydınlatma sağlayın. Görünmeyen ürünlerin unutulma ihtimalini azaltın.
+12. Pişireceğiniz yemeklerin porsiyonlarını kişi sayısına ve iştaha göre ölçülü hazırlayın. Tabağa gereğinden fazla yemek koyup artmasını engelleyin.
+13. Son kullanma tarihi yaklaşan veya çabuk bozulan gıdalar için hızlı hazırlanabilen pratik tariflerden oluşan kısa bir liste el altında bulundurun. Eldeki malzemeleri vakit kaybetmeden değerlendirin.
+14. Pazardan veya marketten alınan yeşillik, meyve ve sebzeleri her birinin saklama koşuluna uygun şekilde hazırlayıp yerleştirin. Yanlış saklamadan kaynaklanan erken çürüme ve solmaların önüne geçin.
+15. Haftalık yemek planı yaparken aynı malzemeleri birden fazla öğünde kullanabileceğiniz kombinasyonlar oluşturun. Yarım kalan paketlerin ve artan malzemelerin israf olmasını önleyin.
+16. Son kullanma tarihi ve tavsiye edilen tüketim tarihi arasındaki farkı öğrenerek gıdaları hemen çöpe atmayın. Duyusal kontrol yaptıktan sonra güvenle tüketilebilecek ürünleri değerlendirin.
+17. Dondurucudaki yiyeceklerin ne olduğunu ve ne zaman dondurulduğunu gösteren basit bir envanter listesi tutun. Buzlukta unutulup buz yanığı olan paketlerin sayısını azaltın.
+18. Evdeki gıda israfını bir hafta boyunca not alarak hangi ürünlerin neden atıldığını gözlemleyin. En sık israf edilen kalemlere yönelik alışkanlıklarınızı değiştirin.
+19. Alışverişe aç karnına çıkmaktan ve plansız indirim kampanyalarına kapılmaktan kaçının. İhtiyaç dışı alınan ürünlerin evde tüketilmeden bozulmasını önleyin.
+20. Kısa süreli seyahatlere veya tatile çıkmadan önce buzdolabındaki çabuk bozulan gıdaları tüketin, paylaşın ya da dondurun. Dönüşte bozulmuş yiyeceklerle karşılaşmayı engelleyin.
+--- CEVAP BİTİŞ ---

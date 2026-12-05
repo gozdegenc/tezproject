@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+umap-learn
+rapidfuzz
+openpyxl
+torch
+transformers>=4.51
+sentence-transformers>=3.0
+huggingface_hub

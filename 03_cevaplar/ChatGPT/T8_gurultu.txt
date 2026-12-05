@@ -1,0 +1,239 @@
+# YAPAY ZEKA: ChatGPT
+# GÖREV: T8 – Ortak kullanım alanlarında gürültünün azaltılması
+# Prompt dosyası: 02_promptlar/T8_gurultu_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 10.01
+SOHBET LİNKİ: https://chatgpt.com/share/6b0293b9-de60-83eb-b2d4-55b948b27592
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Duvarlara ses emici akustik paneller yerleştirilerek konuşmaların yankılanması azaltılabilir.
+
+2\. Zeminde ses yalıtımı sağlayan halı veya kauçuk kaplamalar kullanılarak ayak sesleri azaltılabilir.
+
+3\. Ortak alanın farklı noktalarına konuşma sesini düşük tutmayı hatırlatan görsel uyarılar yerleştirilebilir.
+
+4\. Telefon görüşmeleri için ses yalıtımlı küçük kabinler oluşturulabilir.
+
+5\. Masalar arasına ses emici bölücüler yerleştirilerek konuşma seslerinin yayılması engellenebilir.
+
+6\. Ortamın belirli bölümleri sessiz çalışma alanı olarak işaretlenebilir.
+
+7\. Kullanıcılara telefonlarını titreşim modunda tutmalarını hatırlatan bildirimler gönderilebilir.
+
+8\. Tavana akustik özellikli malzemeler uygulanarak sesin mekân içinde yansıması azaltılabilir.
+
+9\. Gürültü seviyesini ölçen ve belirlenen sınır aşıldığında ışıklı uyarı veren cihazlar kurulabilir.
+
+10\. Sandalye ve masa ayaklarına keçe koruyucular takılarak mobilyaların hareketinden kaynaklanan sesler azaltılabilir.
+
+11\. Telefon ve bilgisayar görüşmelerinde kulaklık kullanımını teşvik eden uygulamalar geliştirilebilir.
+
+12\. Ortak alanda telefon görüşmeleri için belirli noktalar ayrılarak sesin diğer kullanıcılara ulaşması azaltılabilir.
+
+13\. Kullanıcıların birbirlerine bağırmadan ulaşabilmesi için dijital mesajlaşma ekranları kurulabilir.
+
+14\. Kapılara yavaş kapanma mekanizmaları takılarak ani çarpma sesleri önlenebilir.
+
+15\. Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.
+
+16\. Kullanıcıların birbirine yakın konuşabilmesini sağlayan oturma düzenleri oluşturularak yüksek sesle konuşma ihtiyacı azaltılabilir.
+
+17\. Ortamda yapılan duyuruların sesli anons yerine dijital ekranlardan iletilmesi sağlanabilir.
+
+18\. Gürültü yoğunluğunu gösteren renkli göstergelerle kullanıcıların ses seviyelerini kendilerinin kontrol etmesi sağlanabilir.
+
+19\. Yazıcı, kahve makinesi ve benzeri ses çıkaran cihazlar ses yalıtımlı bölmelere yerleştirilebilir.
+
+20\. Ortak alanda düzenli olarak sessiz kullanım farkındalığı oluşturan kısa bilgilendirme kampanyaları gerçekleştirilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 10.01
+SOHBET LİNKİ: https://chatgpt.com/share/6b0293ce-1094-83eb-97f2-81f9e4890f9a
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Duvarlara ses emici akustik paneller yerleştirilerek konuşmaların yankılanması azaltılabilir.
+
+2\. Zeminde ses yalıtımı sağlayan halı veya akustik kaplamalar kullanılarak ayak sesleri azaltılabilir.
+
+3\. Ortak alanın farklı bölümlerine ses geçişini azaltan taşınabilir paravanlar yerleştirilebilir.
+
+4\. Telefon görüşmeleri için ses yalıtımlı küçük kabinler oluşturulabilir.
+
+5\. Ortamın belirli noktalarına ses seviyesini ölçen ve yükseldiğinde görsel uyarı veren cihazlar yerleştirilebilir.
+
+6\. Masalar arasındaki mesafe artırılarak konuşmaların diğer kullanıcıları rahatsız etmesi azaltılabilir.
+
+7\. Tavana akustik özellikli paneller monte edilerek sesin ortam içinde yayılması sınırlandırılabilir.
+
+8\. Ortamda düşük seviyeli ve dengeli bir arka plan sesi kullanılarak rahatsız edici konuşma seslerinin belirginliği azaltılabilir.
+
+9\. Kullanıcıların telefonlarını sessiz veya titreşim modunda tutmalarını hatırlatan bilgilendirme işaretleri yerleştirilebilir.
+
+10\. Sandalye ve masa ayaklarına kauçuk koruyucular takılarak mobilyaların hareketinden kaynaklanan sesler azaltılabilir.
+
+11\. Ortak alan içerisinde sessiz çalışma ve serbest konuşma bölgeleri oluşturulabilir.
+
+12\. Telefonla konuşan kişilerin ses düzeylerini fark etmelerini sağlayan kişisel ses ölçüm uygulamaları kullanılabilir.
+
+13\. Ortama ses emici özelliklere sahip kumaş kaplı mobilyalar yerleştirilebilir.
+
+14\. Kapılara yavaş kapanma mekanizmaları takılarak ani çarpma sesleri önlenebilir.
+
+15\. Kullanıcıların kulaklıkla görüşme yapmaları teşvik edilerek telefon hoparlörlerinden yayılan sesler azaltılabilir.
+
+16\. Gürültülü cihazların altına titreşim önleyici pedler yerleştirilebilir.
+
+17\. Ortak alanda yüksek sesle konuşmanın etkilerini anlatan kısa ve dikkat çekici görsel mesajlar kullanılabilir.
+
+18\. Masalara ses emici masaüstü bölücüler yerleştirilerek karşılıklı konuşmaların çevreye yayılması azaltılabilir.
+
+19\. Ortamın akustik özellikleri analiz edilerek sesin en fazla yankılandığı noktalara özel yalıtım malzemeleri uygulanabilir.
+
+20\. Kullanıcıların rahatsız edici sesleri anonim olarak bildirebileceği dijital bir geri bildirim sistemi oluşturulabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 10.01
+SOHBET LİNKİ: https://chatgpt.com/share/6b0293e2-c390-83ed-819d-9ede75df6fc3
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Duvarlara ses emici akustik paneller yerleştirilerek konuşmaların yankılanması azaltılabilir.
+
+2\. Zeminde ses yalıtımı sağlayan halı veya kauçuk kaplamalar kullanılarak ayak sesleri azaltılabilir.
+
+3\. Tavana akustik ses emici paneller monte edilerek ortamın genel gürültü seviyesi düşürülebilir.
+
+4\. Ortak alanın belirli bölümlerine telefon görüşmeleri için ses yalıtımlı kabinler yerleştirilebilir.
+
+5\. İnsanların daha düşük sesle konuşmasını teşvik eden nazik hatırlatma tabelaları asılabilir.
+
+6\. Ortamdaki ses seviyesini ölçen ve yükseldiğinde görsel uyarı veren akıllı cihazlar kullanılabilir.
+
+7\. Masalar arasına ses emici masa bölmeleri yerleştirilerek konuşmaların çevreye yayılması azaltılabilir.
+
+8\. Telefonların sessiz veya titreşim modunda kullanılmasını teşvik eden bir uygulama başlatılabilir.
+
+9\. Ortak alanın farklı noktalarına ses emici özellikte bitki panelleri yerleştirilebilir.
+
+10\. Sandalye ve masa ayaklarına kauçuk koruyucular takılarak mobilyaların hareketinden kaynaklanan sesler azaltılabilir.
+
+11\. Telefon görüşmeleri için ortak alanın daha az yoğun kullanılan köşeleri düzenlenebilir.
+
+12\. Ortamda düşük seviyeli arka plan sesleri kullanılarak rahatsız edici konuşmaların belirginliği azaltılabilir.
+
+13\. Kapılara yavaş kapanma mekanizmaları takılarak çarpma sesleri önlenebilir.
+
+14\. Ortak alanda yüksek sesle video veya müzik dinlemek yerine kulaklık kullanımı teşvik edilebilir.
+
+15\. Oturma düzeni değiştirilerek karşılıklı konuşan gruplar arasında daha fazla mesafe oluşturulabilir.
+
+16\. Gürültüyü yoğunlaştıran sert yüzeyler ses emici kumaş kaplamalarla desteklenebilir.
+
+17\. Ortak alanın farklı noktalarında anlık gürültü seviyesini gösteren dijital ekranlar kullanılabilir.
+
+18\. Telefon görüşmelerinde ses seviyesini otomatik olarak ayarlayan kulaklıkların kullanımı teşvik edilebilir.
+
+19\. Ortak alan, fiziksel erişimi kısıtlamadan sessiz çalışma ve sohbet bölgeleri olarak düzenlenebilir.
+
+20\. Mekânın akustik özelliklerini analiz eden akıllı bir sistemle ses emici ekipmanların en etkili yerleşimi belirlenebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 10.02
+SOHBET LİNKİ: https://chatgpt.com/share/6b0293f3-6688-83eb-960f-f28c329413ad
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Duvarlara ses emici akustik paneller yerleştirilerek konuşma seslerinin yankılanması azaltılabilir.
+
+2\. Tavana akustik özellikli kaplama uygulanarak ortamın genel gürültü seviyesi düşürülebilir.
+
+3\. Zeminde ses emici halı veya kaplama kullanılarak ayak sesleri azaltılabilir.
+
+4\. Ortak alanın farklı bölümleri arasına ses yalıtımlı bölmeler yerleştirilebilir.
+
+5\. Telefon görüşmeleri için alanın içinde küçük, ses yalıtımlı kabinler oluşturulabilir.
+
+6\. Ortamdaki ses seviyesini gösteren dijital gürültü ölçer ekranları kullanılabilir.
+
+7\. Belirlenen ses eşiği aşıldığında renk değiştiren uyarı lambaları yerleştirilebilir.
+
+8\. Kullanıcılara telefonlarını titreşim moduna almalarını hatırlatan görsel işaretler konulabilir.
+
+9\. Ortak alanda telefon görüşmeleri sırasında kulaklık kullanımı teşvik edilebilir.
+
+10\. Masa ve sandalyelerin ayaklarına ses önleyici keçe takılabilir.
+
+11\. Konuşma gerektiren etkinlikler için ortak alanın belirli bölümleri ayrılabilir.
+
+12\. Gürültünün yayılmasını azaltmak amacıyla büyük mobilyalar stratejik noktalara yerleştirilebilir.
+
+13\. Ortamda konuşma seslerinin anlaşılabilirliğini azaltan düşük seviyeli ses maskeleme sistemi kullanılabilir.
+
+14\. Telefon bildirimlerinin sessize alınmasını hatırlatan otomatik bildirim sistemi geliştirilebilir.
+
+15\. Kullanıcıların birbirlerini rahatsız etmeden konuşabilmeleri için masalar arasındaki mesafe artırılabilir.
+
+16\. Sesin yoğunlaştığı noktalara taşınabilir akustik paravanlar yerleştirilebilir.
+
+17\. Ortak alanda görüntülü görüşmeler için mikrofonlu kulaklık kullanımını özendiren bir uygulama başlatılabilir.
+
+18\. Gürültü seviyesinin gün içindeki değişimini ölçen sensörlerle en gürültülü saatler belirlenebilir.
+
+19\. Kullanıcılara konuşma seslerini ayarlamalarını hatırlatan kısa ve nazik bilgilendirme mesajları gösterilebilir.
+
+20\. Ortamdaki yüksek sesli cihazların hoparlör çıkışlarına otomatik ses seviyesi sınırlandırıcıları uygulanabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 10.02
+SOHBET LİNKİ: https://chatgpt.com/share/6b029408-ba0c-83ed-8484-0a0c0ebb92e8
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Duvarlara ses emici akustik paneller yerleştirilerek konuşmaların yankılanması azaltılabilir.
+
+2\. Tavana akustik özellikli kaplamalar uygulanarak ortamın genel gürültü seviyesi düşürülebilir.
+
+3\. Zeminde halı veya ses emici kaplamalar kullanılarak ayak sesleri azaltılabilir.
+
+4\. Ortak alana ses seviyesini ölçen ve yükseldiğinde görsel uyarı veren dijital göstergeler yerleştirilebilir.
+
+5\. Telefon görüşmeleri için ses yalıtımlı küçük kabinler oluşturulabilir.
+
+6\. Masa grupları arasına taşınabilir akustik bölücüler yerleştirilebilir.
+
+7\. Kullanıcıların birbirlerini rahatsız etmeden iletişim kurabilmesi için sessiz mesajlaşma sistemleri teşvik edilebilir.
+
+8\. Telefonların yüksek sesle çalmasını önlemek amacıyla titreşim modunu hatırlatan görsel uyarılar kullanılabilir.
+
+9\. Ortamdaki konuşma seslerini maskelemek için düşük seviyeli beyaz gürültü sistemi kurulabilir.
+
+10\. Sandalye ve masa ayaklarına ses önleyici keçe takılarak eşya hareketlerinden kaynaklanan gürültü azaltılabilir.
+
+11\. Kapılara yavaş kapanma mekanizmaları takılarak ani çarpma sesleri önlenebilir.
+
+12\. Kullanıcıların ses düzeylerini fark etmelerini sağlayan renk değiştiren akıllı aydınlatmalar kullanılabilir.
+
+13\. Oturma düzeni değiştirilerek karşılıklı konuşan grupların seslerinin diğer kullanıcılara doğrudan ulaşması azaltılabilir.
+
+14\. Ortak alanın farklı bölümlerinde ses seviyesine göre gönüllü kullanım bölgeleri oluşturulabilir.
+
+15\. Gürültülü cihazların altına titreşim önleyici kauçuk pedler yerleştirilebilir.
+
+16\. Havalandırma sistemlerinde düşük sesli fanlar kullanılarak mekanik gürültü azaltılabilir.
+
+17\. Kullanıcılara kulaklıkla dinleme alışkanlığını hatırlatan bilgilendirme işaretleri yerleştirilebilir.
+
+18\. Sesin mekân içinde yayılmasını azaltmak için büyük yapraklı iç mekân bitkileriyle desteklenen akustik düzenlemeler yapılabilir.
+
+19\. Ortamın kalabalık ve gürültülü bölümlerini gösteren dijital bir yoğunluk haritası hazırlanarak kullanıcıların oturma yeri seçmesi kolaylaştırılabilir.
+
+20\. Gürültü seviyesi belirlenen sınırı aştığında rahatsız edici olmayan kısa bir görsel bildirim veren akıllı izleme sistemi kurulabilir.
+--- CEVAP BİTİŞ ---

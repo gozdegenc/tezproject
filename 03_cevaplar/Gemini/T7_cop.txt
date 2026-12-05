@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Gemini
+# GÖREV: T7 – Açık alanlara çöp atılmasının azaltılması
+# Prompt dosyası: 02_promptlar/T7_cop_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:46
+SOHBET LİNKİ: https://share.gemini.google/wZi0KFVpndCm
+
+--- CEVAP BAŞLANGIÇ ---
+1. Park girişlerine ve sokak köşelerine insanların görüş hizasında, dikkat çekici renklerde çöp kutuları yerleştirin.
+2. Çöp kutularının üzerine "Atını Buraya Yap" veya basketbol potası tasarımı gibi eğlenceli görseller ekleyerek atmayı oyunlaştırın.
+3. Sigara izmaritleri için üzerine iki farklı seçenekli anket sorusu yazılmış şeffaf oy kutuları koyun.
+4. Sık kullanılan oturma banklarının hemen yanına küçük ve sabitlenmiş çöp hazneleri monte edin.
+5. Çöp atıldığında teşekkür sesi çıkaran veya komik bir melodi çalan sensörlü çöp kutuları kullanın.
+6. Alanın temiz kalmasının doğaya ve mahalle bütçesine katkısını gösteren basit infografik tabelalar asın.
+7. Göz hizasına yerleştirilen "İzleniyorsunuz" temalı gerçekçi insan gözü illüstrasyonlarıyla psikolojik caydırıcılık oluşturun.
+8. Yere çöp atmanın cezasını net bir dille hatırlatan ve ihbar hattı numarasını içeren tabelalar yerleştirin.
+9. Sokak hayvanlarının çöp kutularını karıştırıp etrafa dağıtmasını önlemek için kapaklı ve kilit mekanizmalı kutular tercih edin.
+10. Rüzgarlı havalarda kutulardaki hafif çöplerin uçuşmasını engellemek amacıyla dar ağızlı veya sallanır kapaklı tasarımlar kullanın.
+11. Ambalajlı ürün satan yerel büfe ve kafelerin önlerine kendi müşterileri için çöp kutusu koymalarını zorunlu tutun.
+12. Akıllı sensörlerle doluluk oranını belediye merkezine bildiren sıkıştırmalı çöp kutuları kullanarak taşmaları önleyin.
+13. Yere çöp atma alışkanlığının yoğun olduğu kör noktalara sahte veya gerçek güvenlik kameraları yerleştirin.
+14. Parklardaki yürüyüş yollarının belirli aralıklarına köpek dışkısı poşeti otomatları ve özel atık kutuları koyun.
+15. Geri dönüştürülebilir şişe ve kutuları atanlara toplu taşıma kartına bakiye yükleyen akıllı otomatlar yerleştirin.
+16. Çöp kutularının çevresini akşamları iyi aydınlatarak karanlıkta görünmez olmalarını ve etrafına çöp bırakılmasını engelleyin.
+17. Yerel esnafın ve mahalle sakinlerinin kendi sokaklarındaki çöp kutularını sahiplenip denetlediği gönüllü mahalle ağları kurun.
+18. Çocuk oyun alanlarının çevresine çocukların boyuna uygun, hayvan figürlü çöp kutuları koyarak erken yaşta alışkanlık kazandırın.
+19. Piknik yapılan parkların çıkış noktalarına kullanıcıların çöplerini kolayca bırakabileceği büyük konteynerler yerleştirin.
+20. Zemine çöp kutularına yönlendiren renkli ayak izleri veya oklar çizerek insanları kutuya doğru yönlendirin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:46
+SOHBET LİNKİ: https://share.gemini.google/EqcqVlRZAErS
+
+--- CEVAP BAŞLANGIÇ ---
+1. Park ve sokaklardaki çöp kutularının sayısını artırarak ve yürüme mesafelerini kısaltarak insanların çöpü elinde taşıma süresini en aza indirin.
+2. Çöp kutularını basketbol potası veya oyunlaştırılmış hedefler şeklinde tasarlayarak atık atmayı eğlenceli ve cazip hale getirin.
+3. Sigara izmaritleri için özel bölmeli ve oylama temalı (örneğin "En iyi futbolcu kim?") kutular yerleştirerek yere izmarit atılmasını önleyin.
+4. Çöp kutularına doluluk sensörleri ekleyerek taşmalarını engelleyin, çünkü taşan kutuların etrafına çöp bırakma eğilimi çok daha yüksektir.
+5. Çöp atıldığında teşekkür eden, ses çıkaran veya ışık yakan akıllı çöp kutuları kullanarak olumlu davranışı anında ödüllendirin.
+6. Alanın tertemiz ve bakımlı görünmesini sağlayacak estetik peyzaj düzenlemeleri yapın; temiz ortamlar insanlarda kirletmeme isteği uyandırır.
+7. Zeminlere çöp kutularına doğru yönlendiren parlak renkli ayak izleri veya oklar çizerek dikkatleri kutulara çekin.
+8. Yere çöp atmanın çevresel zararlarını duygu yüklü ve akılda kalıcı görsellerle anlatan uyarı tabelaları yerleştirin.
+9. Parklardaki bankların ve piknik masalarının hemen yanına sabit ve kapaklı çöp kutuları monte edin.
+10. Kuşların veya sokak hayvanlarının çöp kutularını karıştırıp etrafa saçmasını önlemek için kendiliğinden kapanan kapaklı tasarımlar kullanın.
+11. Atık kutularını parlak ve dikkat çekici renklere boyayarak kalabalık ortamlarda bile uzaktan kolayca fark edilmelerini sağlayın.
+12. Mobil uygulamalarla entegre çalışan barkodlu çöp kutuları kurarak çöpünü kutuya atan vatandaşlara toplu taşıma veya kahve indirimi gibi küçük puanlar kazandırın.
+13. Park girişlerine ve yoğun yürüyüş yollarına rüzgarın çöpleri uçurmasını engelleyecek yüksek kenarlı ve derin hazneli kutular yerleştirin.
+14. Bölgedeki okullarla iş birliği yaparak öğrencilerin tasarladığı afişleri ve boyadığı çöp kutularını parklara koyun; bu durum yerel sahiplenme duygusunu artırır.
+15. Akşam saatlerinde çöp atımını kolaylaştırmak ve karanlık köşelere çöp bırakılmasını önlemek için çöp kutularının çevresini iyi aydınlatın.
+16. Yere çöp atma cezalarını caydırıcı hale getirin ve bu cezaların uygulandığını belirten görünür bilgilendirme levhaları asın.
+17. "Burada Gözler Üzerinizde" psikolojisinden yararlanmak için uyarı levhalarına insan gözü illüstrasyonları ekleyerek izlenme hissi yaratın.
+18. Park içinde yiyecek ve içecek satan büfelerin ambalajlarına, çöpün kutuya atılması gerektiğini hatırlatan dikkat çekici mesajlar basın.
+19. Vatandaşların çöp biriken noktaları fotoğraflayıp belediyeye bildirebileceği ve temizlik durumunu takip edebileceği hızlı bir dijital ihbar hattı kurun.
+20. Köpek gezdirme alanlarına ücretsiz dışkı torbası otomatları ve hemen yanına özel atık kutuları koyarak evcil hayvan sahiplerinin işini kolaylaştırın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:46
+SOHBET LİNKİ: https://share.gemini.google/nQvdP9NMoSw9
+
+--- CEVAP BAŞLANGIÇ ---
+1. Park ve sokaklardaki çöp kutularının sayısını artırarak ve insan yoğunluğunun yüksek olduğu yürüme rotalarına yerleştirerek çöp atmayı zahmetsiz hale getirin.
+2. Çöp kutularının üzerine "En iyi futbolcu kim?" gibi eğlenceli anket soruları yazarak ve iki bölmeli oylama hazneleri ekleyerek izmarit ve küçük çöplerin kutuya atılmasını teşvik edin.
+3. Geri dönüştürülebilir atıkları (plastik şişe, teneke kutu) kabul edip karşılığında toplu taşıma kartına bakiye veya yerel kafelerde geçerli indirim kuponu veren akıllı otomatlar yerleştirin.
+4. Çöp atıldığında eğlenceli ses efektleri çıkaran veya teşekkür eden sensörlü "konuşan çöp kutuları" kullanarak özellikle çocukların ve gençlerin ilgisini çekin.
+5. Çöp kutularının doluluk oranını ölçen akıllı sensörler takarak kutular taşmadan önce mevcut temizlik ekiplerinin yalnızca dolu olan kutulara yönlendirilmesini sağlayın.
+6. Kaldırımlara çöp kutularına doğru yönlendiren parlak renkli ayak izleri veya oklar çizerek yayaların kutuları kolayca fark etmesini sağlayın.
+7. Sokak hayvanlarının veya rüzgarın çöpleri etrafa dağıtmasını önlemek için kapaklı ve pedallı çöp konteyneri tasarımlarına geçin.
+8. Park girişlerine ve piknik alanlarına, ziyaretçilerin kendi çöplerini toplayıp götürmeleri için ücretsiz ve biyobozunur çöp poşeti otomatları yerleştirin.
+9. Yere çöp atmanın cezalarını belirten tabelalar yerine, "Bu parkı temiz tutan mahalle sakinlerimize teşekkür ederiz" gibi pozitif sosyal norm mesajları içeren tabelalar asın.
+10. Basketbol potası veya hedef tahtası şeklinde tasarlanmış çöp kutuları yerleştirerek çöp atma eylemini keyifli bir oyuna dönüştürün.
+11. Özellikle sigara izmaritlerinin yere atılmasını önlemek için tüm çöp kutularının üst kısmına entegre kül tablaları ve izmarit söndürme hazneleri ekleyin.
+12. Mahalle esnafıyla iş birliği yaparak dükkanlarının önündeki kaldırımları temiz tutan işletmelere belediye tarafından "Çevre Dostu İşletme" sertifikası ve görünürlük desteği verin.
+13. Park ve meydanlarda yerel sanatçıların tasarladığı estetik ve dikkat çekici çöp kutuları kullanarak bu kutuların görünürlüğünü artırın.
+14. Piknik alanlarındaki masaların hemen yanına sabitlenmiş mini çöp kovaları monte ederek insanların yerlerinden kalkmadan çöplerini atabilmelerini sağlayın.
+15. Mobil bir uygulama üzerinden dolu çöp kutularını veya kirli alanları fotoğraflayıp bildiren vatandaşlara sosyal sorumluluk puanı ve çeşitli belediye hizmetlerinde öncelik tanıyın.
+16. Açık alanlarda düzenlenen konser, festival ve spor etkinliklerinin organizatörlerine, etkinlik sonrası alanı temiz bırakma şartını ruhsat zorunluluğu olarak getirin.
+17. "Çöpünü Yanında Götür" kampanyası başlatarak özellikle doğa parkları ve mesire alanlarındaki çöp kutularını kaldırıp ziyaretçileri kendi atıklarını geri götürmeye alıştırın.
+18. Köpek gezdirme rotalarına ücretsiz dışkı poşeti istasyonları ve bu atıklara özel kapalı çöp kutuları yerleştirerek park hijyenini koruyun.
+19. Sokak lambalarının ve durakların üzerine göz hizasında yerleştirilen minimalist ve şık tasarımlı küçük atık kutuları monte edin.
+20. Okullarla iş birliği yaparak öğrencilerin kendi mahallelerindeki parklar için tasarladıkları "Temiz Tutalım" temalı afişleri park girişlerinde sergileyin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:46
+SOHBET LİNKİ: https://share.gemini.google/R0yqtq5Iq9yP
+
+--- CEVAP BAŞLANGIÇ ---
+1. Çöp kutularını oturma banklarının ve yürüyüş yollarının hemen yanına, kullanıcıların çöp atmak için rotalarından sapmalarını gerektirmeyecek şekilde sık aralıklarla yerleştirin.
+2. Çöp atma eylemini oyunlaştırmak amacıyla, basketbol potası veya hedef tahtası şeklinde tasarlanmış dikkat çekici çöp kutuları kullanın.
+3. Atık atıldığında ses çıkaran, ışık yakan veya dijital sayaçta puan artıran etkileşimli akıllı çöp kutuları kurun.
+4. "Buraya çöp atmayın" gibi emir kipleri yerine, "Mahallemizin %92'si çöpünü kutuya atıyor" gibi olumlu sosyal norm mesajları içeren tabelalar asın.
+5. Çöp kutularının üzerine "İzleniyorsunuz" hissi uyandıran göz illüstrasyonları yerleştirerek psikolojik caydırıcılık sağlayın.
+6. Mevcut çöp kutularının kapasitesini büyütün ve taşmaları önlemek için içlerine güneş enerjisiyle çalışan sıkıştırma mekanizmaları ekleyin.
+7. Rüzgarın hafif atıkları uçurmasını engellemek için tüm açık alan çöp kutularını kapaklı veya dar ağızlı modellerle değiştirin.
+8. İnsanların çöplerini yanlarında taşıyabilmeleri için park girişlerine ücretsiz, biyobozunur küçük çöp poşeti otomatları yerleştirin.
+9. Tek kullanımlık ambalajları azaltmak için park ve meydanlara ücretsiz su dolum istasyonları kurarak matara kullanımını teşvik edin.
+10. Park çevresindeki büfe ve kafelerin, kendi sattıkları ürünlerin ambalajlarını geri getiren müşterilere küçük indirimler sunmasını sağlayın.
+11. Atılan şişe ve kutular karşılığında toplu taşıma kartına bakiye veya yerel işletmelerde geçerli indirim kuponu veren depozito otomatları yerleştirin.
+12. Çöp atma alışkanlığını eğlenceli hale getirmek için sigara izmaritlerine özel, üzerinde "Hangi takım şampiyon olur?" gibi anket soruları bulunan iki bölmeli oylama kutuları koyun.
+13. Yaya yollarına çöp kutularına yönlendiren renkli ayak izleri veya oklar çizerek kutuların görünürlüğünü artırın.
+14. Çocuk oyun alanlarının çevresine, çocukların boyuna uygun ve çizgi film karakterleri şeklinde tasarlanmış çöp kutuları yerleştirin.
+15. Akşam saatlerinde çöp kutularının kolayca fark edilmesi için üzerlerine güneş enerjili küçük LED aydınlatmalar monte edin.
+16. Mevcut güvenlik kameralarını yapay zeka ile entegre ederek yere çöp atan kişileri tespit edin ve caydırıcı idari para cezaları uygulayın.
+17. Vatandaşların çöp biriken noktaları fotoğraflayıp bildirebildiği ve karşılığında belediye hizmetlerinde kullanabilecekleri sosyal puanlar kazandığı bir mobil uygulama geliştirin.
+18. Parklardaki piknik masalarının alt kısımlarına sabit, kolay boşaltılabilir entegre çöp hazneleri monte edin.
+19. Kırık cam teorisini önlemek için, yıpranmış veya paslanmış çöp kutularını estetik ve temiz görünümlü olanlarla değiştirerek alanın sahipsiz görünmesini engelleyin.
+20. Bölgedeki okullar ve sivil toplum kuruluşlarıyla iş birliği yaparak, parkların belirli bölümlerinin bakım ve gözetiminin gönüllü mahalle sakinlerince üstlenildiği "Parkını Sahiplen" programları başlatın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 22.11.2026 - 10:47
+SOHBET LİNKİ: https://share.gemini.google/zWajJlm8TLUt
+
+--- CEVAP BAŞLANGIÇ ---
+1. Çöp kutularını birer basketbol potası veya oylama kutusu gibi oyunlaştırılmış tasarımlarla donatmak, insanların çöplerini eğlenerek kutuya atmasını teşvik eder.
+2. Yere çöp atma davranışı ile ilgili olumlu sosyal normları vurgulayan ("Bu mahallede herkes çöpünü kutuya atar" gibi) psikolojik yönlendirme tabelaları yerleştirilmelidir.
+3. Park girişlerine ve sokak başlarına kolayca erişilebilen, rüzgarda uçmayacak şekilde sabitlenmiş ücretsiz veya depozitolu küçük çöp poşeti otomatları kurulmalıdır.
+4. Çöp kutularının doluluk oranını ölçen akıllı sensörler kullanarak dolmak üzere olan kutuların mevcut ekiplerce taşmadan boşaltılması sağlanmalıdır.
+5. Çöp kutularının sayılarını artırmak yerine, insanların en çok durakladığı ve yiyecek-içecek tükettiği noktalara stratejik olarak konumlandırılmaları gerekir.
+6. Kaldırımlara ve park yollarına, insanları doğrudan en yakın çöp kutusuna yönlendiren renkli ayak izi veya ok işaretleri çizilmelidir.
+7. Paket servis yapan işletmelerin ambalajlarına, müşterileri atıklarını çöp kutusuna atmaya teşvik eden QR kodlu indirim kuponları veya ödül sistemleri entegre edilmelidir.
+8. Mevcut temizlik ekibinin mevcut alanları çok daha temiz tutması sağlanarak, "temiz bir çevreyi kirletmeme" psikolojisi (kırık camlar teorisinin tersi) harekete geçirilmelidir.
+9. Izmarit atımını önlemek için sigara içme alanlarının yoğun olduğu yerlere, üzerinde esprili anket sorularının yer aldığı özel izmarit oylama kutuları asılmalıdır.
+10. Köpek gezdirilen parklara, dışkı poşeti dispenserleri ve bu poşetler için özel kokusuz kapalı atık kutuları birbirine çok yakın mesafede yerleştirilmelidir.
+11. Kamusal alanlarda en çok çöp bırakan noktalara göz hizasında aynalar veya izlenme hissi veren göz illüstrasyonları yerleştirerek sosyal denetim algısı güçlendirilmelidir.
+12. Çöp kutularının üzeri, atıkların rüzgarla dağılmasını ve sokak hayvanları tarafından karıştırılmasını önleyecek tek yönlü kapaklarla yenilenmelidir.
+13. Akıllı geri dönüşüm otomatları kurularak, pet şişe ve alüminyum kutu getiren vatandaşlara toplu taşıma kartı bakiyesi veya yerel işletme indirimleri verilmelidir.
+14. Parklarda düzenlenen etkinliklerden önce organizatörlere, katılımcı sayısına yetecek kadar taşınabilir karton çöp kutusu kurma ve sonrasında toplama zorunluluğu getirilmelidir.
+15. Çöp atma eylemini ödüllendirmek amacıyla, atık atıldığında teşekkür sesi çıkaran veya eğlenceli bir ışık yakan sensörlü çöp kutuları kullanılmalıdır.
+16. Sokaklardaki çöp kutularının parlak ve dikkat çekici renklere boyanması, insanların kutuları uzaktan bile kolayca fark edip kullanmasını sağlar.
+17. Yerel esnafın dükkan önlerini temiz tutmasını teşvik etmek için, en temiz sokağa veya işletmeye belediye tarafından "Çevre Dostu İşletme" sertifikası ve vergi indirimi gibi avantajlar sunulmalıdır.
+18. Parklardaki bankların hemen yanına entegre edilmiş küçük küllük ve çöp hazneleri tasarlanarak otururken çöp atma kolaylığı sağlanmalıdır.
+19. Vatandaşların çöp biriken noktaları veya taşan kutuları fotoğraflayıp bildirebileceği, karşılığında dijital rozet veya puan kazanabileceği bir mobil uygulama geliştirilmelidir.
+20. Çocuk oyun alanlarının çevresine, çocukların boyuna uygun ve çizgi film karakterleriyle süslenmiş çöp kutuları koyarak küçük yaşta çöp atma alışkanlığı kazandırılmalıdır.
+--- CEVAP BİTİŞ ---

@@ -1,0 +1,239 @@
+# YAPAY ZEKA: ChatGPT
+# GÖREV: T7 – Açık alanlara çöp atılmasının azaltılması
+# Prompt dosyası: 02_promptlar/T7_cop_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:56
+SOHBET LİNKİ: https://chatgpt.com/share/6b0292ad-97e8-83eb-a7c6-5282e669b9ea
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Park ve sokaklarda insanların kolayca ulaşabileceği noktalara yeterli sayıda çöp kutusu yerleştirilmelidir.
+
+2\. Çöp kutuları dikkat çekici renklerle tasarlanarak insanların çöplerini doğru yere atmaları teşvik edilmelidir.
+
+3\. Çöp kutularının üzerine çevre temizliğini hatırlatan kısa ve etkileyici mesajlar yazılmalıdır.
+
+4\. Çöp kutularına atılan her çöp için puan kazandıran dijital bir ödül sistemi geliştirilmelidir.
+
+5\. Park girişlerine çevre temizliğinin önemini anlatan bilgilendirici tabelalar yerleştirilmelidir.
+
+6\. Çöp kutularının doluluk oranını ölçen sensörler kullanılarak zamanında boşaltılmaları sağlanmalıdır.
+
+7\. İnsanların çöp kutularını kolayca bulabilmesi için telefon uygulamalarında konumları gösterilmelidir.
+
+8\. Çocukların ilgisini çekmek amacıyla çöp kutuları eğlenceli hayvan figürleri şeklinde tasarlanmalıdır.
+
+9\. Parklarda belirli aralıklarla çevre temizliğini teşvik eden sesli hatırlatmalar yapılmalıdır.
+
+10\. Çöp kutularının yanına geri dönüştürülebilir atıklar için ayrı toplama bölmeleri eklenmelidir.
+
+11\. Çevreyi kirleten kişilere yönelik mevcut idari yaptırımların görünür biçimde duyurulması sağlanmalıdır.
+
+12\. Parklarda gönüllü ziyaretçilerin katılabileceği kısa süreli temizlik etkinlikleri düzenlenmelidir.
+
+13\. Yere çöp atılmasını önlemek amacıyla yoğun kullanılan alanlara çevre temizliği temalı zemin görselleri uygulanmalıdır.
+
+14\. Çöp kutularının yanına yerleştirilen QR kodlarla kullanıcıların çevre temizliği hakkında kısa bilgilere ulaşması sağlanmalıdır.
+
+15\. Sigara izmaritlerinin yere atılmasını önlemek için park girişlerine özel izmarit kutuları yerleştirilmelidir.
+
+16\. Parklarda bulunan yiyecek ve içecek satış noktalarının müşterilere küçük çöp poşetleri vermesi teşvik edilmelidir.
+
+17\. Çöp kutularına atık atıldığında teşekkür mesajı veren sesli sistemler geliştirilmelidir.
+
+18\. Mahalleler arasında çevre temizliği yarışmaları düzenlenerek en temiz ortak alanlar ödüllendirilmelidir.
+
+19\. Vatandaşların gördükleri çöp birikimlerini belediyeye bildirebileceği kolay kullanımlı bir dijital ihbar sistemi oluşturulmalıdır.
+
+20\. Parklarda çöp kutularına yönlendiren renkli yer işaretleri kullanılarak insanların atıklarını uygun noktalara bırakması kolaylaştırılmalıdır.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:57
+SOHBET LİNKİ: https://chatgpt.com/share/6b0292c1-b408-83ed-960d-b2654646d7ee
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Park ve sokaklarda insanların kolayca ulaşabileceği noktalara daha fazla çöp kutusu yerleştirilmelidir.
+
+2\. Çöp kutularının üzerine dikkat çekici renkler ve eğlenceli görseller eklenerek kullanımları teşvik edilmelidir.
+
+3\. Çöp kutularına atılan her atık için puan kazandıran dijital bir ödül sistemi geliştirilmelidir.
+
+4\. Park girişlerine çevre temizliğinin önemini hatırlatan kısa ve etkileyici mesajlar yerleştirilmelidir.
+
+5\. Çöp kutularının doluluk oranını algılayan sensörlerle mevcut temizlik ekiplerinin toplama güzergâhları optimize edilmelidir.
+
+6\. Çöp kutularının kapakları, atık atıldığında eğlenceli sesler çıkaracak şekilde tasarlanmalıdır.
+
+7\. Yerlere çöp atılmasını azaltmak için belirli alanlarda kamera destekli denetim sistemleri kullanılmalıdır.
+
+8\. Park ve sokaklarda sigara izmaritlerinin yere atılmasını önlemek amacıyla özel izmarit kutuları yerleştirilmelidir.
+
+9\. İnsanların çevre temizliğine katkılarını göstermek için mahalle bazında temizlik puan tabloları oluşturulmalıdır.
+
+10\. Çöp kutularının bulunduğu noktaları gösteren QR kodlu dijital haritalar hazırlanmalıdır.
+
+11\. Parklarda ziyaretçilerin çöplerini toplamasını teşvik eden gönüllü temizlik yarışmaları düzenlenmelidir.
+
+12\. Çöp kutularının etrafına, insanların dikkatini çeken renkli yönlendirme çizgileri çizilmelidir.
+
+13\. Sokaklarda faaliyet gösteren işletmelerin müşterilerine yeniden kullanılabilir ambalaj seçenekleri sunması teşvik edilmelidir.
+
+14\. Parklardaki bankların yanına küçük ve kolay boşaltılabilir atık toplama bölmeleri eklenmelidir.
+
+15\. Çevreye çöp atılmasını önlemek amacıyla çocuklara yönelik oyunlaştırılmış farkındalık etkinlikleri düzenlenmelidir.
+
+16\. Çöp kutularının ağızları, atıkların kolayca atılmasını sağlayacak genişlikte tasarlanmalıdır.
+
+17\. Parklarda yere çöp atmanın çevresel etkilerini gösteren bilgilendirici zemin çıkartmaları kullanılmalıdır.
+
+18\. Vatandaşların taşan çöp kutularını belediyeye bildirebileceği konum tabanlı bir mobil uygulama geliştirilmelidir.
+
+19\. Yoğun kullanılan açık alanlarda depozito iade makineleri kurularak içecek ambalajlarının geri getirilmesi teşvik edilmelidir.
+
+20\. Mahalle sakinlerinin temiz tutmayı başardıkları ortak alanlar için belediye tarafından sosyal sorumluluk ödülleri verilmelidir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:57
+SOHBET LİNKİ: https://chatgpt.com/share/6b0292df-f490-83eb-bfcd-524400450bbf
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Park ve sokaklara, insanların kolayca ulaşabileceği noktalara daha fazla çöp kutusu yerleştirilmelidir.
+
+2\. Çöp kutularının doluluk oranını algılayan sensörler kullanılarak taşmaları önlenmelidir.
+
+3\. Çöp kutularının üzerine dikkat çekici ve eğlenceli mesajlar yazılarak kullanımları teşvik edilmelidir.
+
+4\. Çöplerini doğru kutuya atan kişilere dijital puan kazandıran bir ödül sistemi geliştirilmelidir.
+
+5\. Park girişlerine çevre temizliğinin önemini anlatan görsel tabelalar yerleştirilmelidir.
+
+6\. Çöp kutuları parlak renklerle boyanarak uzaktan kolayca fark edilmeleri sağlanmalıdır.
+
+7\. Yere çöp atılmasının yoğun olduğu alanlara hareket algılayan sesli uyarı sistemleri kurulmalıdır.
+
+8\. Mahalleler arasında en temiz sokak yarışmaları düzenlenerek toplumsal katılım artırılmalıdır.
+
+9\. Parklardaki bankların yanlarına küçük çöp bölmeleri eklenerek atıkların yere bırakılması önlenmelidir.
+
+10\. Sigara izmaritlerinin yere atılmasını azaltmak için özel izmarit kutuları yerleştirilmelidir.
+
+11\. Çöp kutularının yerlerini gösteren yönlendirme işaretleri yürüyüş yollarına çizilmelidir.
+
+12\. İşletmelerin yakın çevrelerinin temizliğini sahiplenmesini sağlayan gönüllü bir program oluşturulmalıdır.
+
+13\. Parklarda QR kodlar aracılığıyla çöp birikintilerinin belediyeye bildirilebildiği bir sistem kurulmalıdır.
+
+14\. Çocuk oyun alanlarına çevre temizliğini öğreten etkileşimli oyun panoları yerleştirilmelidir.
+
+15\. Çöp kutularına atılan atıklarla çalışan basit ışıklı geri bildirim sistemleri geliştirilmelidir.
+
+16\. Piknik alanlarına ücretsiz ve biyobozunur çöp poşetleri sunan dağıtıcılar yerleştirilmelidir.
+
+17\. Yoğun kullanılan alanlarda yere çöp atanlara yönelik mevcut idari yaptırımların uygulanması güçlendirilmelidir.
+
+18\. Parklarda atıkların çevreye yayılmasını önleyen kapaklı ve hayvanların açamayacağı çöp kutuları kullanılmalıdır.
+
+19\. Sosyal medya üzerinden mahalle sakinlerinin temiz çevre davranışlarını paylaşabileceği kampanyalar düzenlenmelidir.
+
+20\. Çöp kutularının konumları, insanların yürüyüş güzergâhları ve atık bırakma alışkanlıkları analiz edilerek yeniden düzenlenmelidir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:57
+SOHBET LİNKİ: https://chatgpt.com/share/6b0292f3-f238-83eb-9f37-e25269d9b500
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Park ve sokaklarda insanların kolayca ulaşabileceği noktalara daha fazla çöp kutusu yerleştirilebilir.
+
+2\. Çöp kutularının üzerine dikkat çekici renkler ve eğlenceli görseller uygulanarak kullanımları teşvik edilebilir.
+
+3\. Çöp kutularına atılan her çöp için sesli teşekkür mesajı veren akıllı sistemler geliştirilebilir.
+
+4\. Park girişlerine çevre temizliğini hatırlatan kısa ve etkileyici uyarı tabelaları yerleştirilebilir.
+
+5\. Çöp kutularının doluluk oranını ölçen sensörlerle mevcut temizlik ekiplerinin toplama güzergâhları optimize edilebilir.
+
+6\. Yere çöp atan kişilerin çevreye verdikleri zararı gösteren bilgilendirici görseller hazırlanabilir.
+
+7\. Çöp kutularının çevresine yönlendirici ayak izi işaretleri çizilerek insanların kutuları kolayca bulması sağlanabilir.
+
+8\. Parklarda çöplerini doğru kutulara atan kişilere dijital puan kazandıran bir ödül sistemi oluşturulabilir.
+
+9\. Çevre temizliğini teşvik etmek amacıyla mahalleler arasında en temiz sokak yarışmaları düzenlenebilir.
+
+10\. Çöp kutularının kapakları, insanların dokunmadan kullanabilmesi için ayak pedallı sistemlerle donatılabilir.
+
+11\. Piknik alanlarına ücretsiz ve biyolojik olarak parçalanabilir çöp torbaları sağlayan dağıtıcılar yerleştirilebilir.
+
+12\. Parklarda bulunan bankların yanına küçük çöp bölmeleri eklenerek atıkların yere bırakılması önlenebilir.
+
+13\. Çocukların çevre temizliğine ilgisini artırmak için çöp kutuları eğlenceli oyun karakterleri şeklinde tasarlanabilir.
+
+14\. Sokaklarda yere çöp atılmasını azaltmak için izmaritlere özel küçük atık kutuları yerleştirilebilir.
+
+15\. Parklarda belirli noktalara yerleştirilen QR kodlarla vatandaşların taşan çöp kutularını belediyeye bildirmesi sağlanabilir.
+
+16\. Açık alanlarda düzenlenen etkinliklerde katılımcılara yeniden kullanılabilir bardak ve tabak kullanımı teşvik edilebilir.
+
+17\. Çöp kutularının üzerine basketbol potası benzeri hedefler eklenerek çöp atma davranışı eğlenceli hale getirilebilir.
+
+18\. Parklarda çöp bırakılmasının yoğun olduğu noktalara hareket algılayan sesli çevre temizliği hatırlatıcıları yerleştirilebilir.
+
+19\. Yerel işletmelerin temiz çevre kampanyalarına katılması sağlanarak atıklarını doğru şekilde atan müşterilere küçük indirimler sunulabilir.
+
+20\. Park ve sokaklardaki çöp kutuları, rüzgârın atıkları çevreye savurmasını önleyen kapaklı tasarımlarla değiştirilebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 09:58
+SOHBET LİNKİ: https://chatgpt.com/share/6b029307-0244-83eb-a32d-3a13a29753aa
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Park ve sokaklarda çöp kutularını insanların en sık geçtiği noktalara yerleştirerek çöplerin yere atılmasını azaltmak.
+
+2\. Çöp kutularının üzerine dikkat çekici renkler ve eğlenceli görseller ekleyerek kullanımını teşvik etmek.
+
+3\. Çöp kutularına atılan her çöp için sesli teşekkür mesajı veren akıllı sistemler geliştirmek.
+
+4\. Yere çöp atılmasının yoğun olduğu alanlara çevre temizliğini hatırlatan kısa ve etkili uyarı tabelaları yerleştirmek.
+
+5\. Çöp kutularına doluluk sensörleri takarak mevcut temizlik ekiplerinin toplama güzergâhlarını optimize etmek.
+
+6\. Park girişlerine ücretsiz küçük çöp poşetleri sunan dağıtıcılar yerleştirmek.
+
+7\. Çocukların çevre temizliğine katılmasını sağlamak amacıyla çöp kutularını eğlenceli oyun karakterleri şeklinde tasarlamak.
+
+8\. Çöp kutularının üzerine basketbol potası benzeri hedefler ekleyerek çöp atmayı eğlenceli hale getirmek.
+
+9\. Park ve sokaklarda QR kodlarla erişilebilen çevre temizliği farkındalık oyunları oluşturmak.
+
+10\. Çöpünü doğru yere atan kişilere anlaşmalı işletmelerde kullanılabilecek dijital ödül puanları vermek.
+
+11\. Yere çöp atılmasının sık görüldüğü bölgelerde çevreyi kirletmenin cezalarını açıklayan bilgilendirme panoları kullanmak.
+
+12\. Parklardaki bankların yanına küçük çöp toplama bölmeleri yerleştirerek atıkların yere bırakılmasını önlemek.
+
+13\. Sigara izmaritlerinin yere atılmasını azaltmak amacıyla uygun noktalara özel izmarit kutuları koymak.
+
+14\. Çöp kutularının etrafına yere doğru yönlendirme işaretleri çizerek insanların kutuları kolayca bulmasını sağlamak.
+
+15\. Mahalleler arasında çevre temizliği yarışmaları düzenleyerek ortak alanları temiz tutma motivasyonunu artırmak.
+
+16\. Sosyal medya üzerinden vatandaşların temiz tuttukları parkların fotoğraflarını paylaşabileceği kampanyalar başlatmak.
+
+17\. Piknik alanlarına yeniden kullanılabilir atık toplama çantaları sağlayan ödünç alma noktaları kurmak.
+
+18\. Çöp kutularının yakınlarına atıkların doğada çözünme sürelerini gösteren bilgilendirici görseller yerleştirmek.
+
+19\. Vatandaşların taşan çöp kutularını belediyeye kolayca bildirebileceği QR kodlu ihbar sistemi oluşturmak.
+
+20\. Park ve sokaklarda gönüllü çevre elçileri programı başlatarak ziyaretçilerin birbirlerini çevre temizliği konusunda teşvik etmesini sağlamak.
+--- CEVAP BİTİŞ ---

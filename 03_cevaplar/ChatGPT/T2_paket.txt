@@ -1,0 +1,239 @@
+# YAPAY ZEKA: ChatGPT
+# GÖREV: T2 – Evde olunmadığında paket teslimatı
+# Prompt dosyası: 02_promptlar/T2_paket_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 23.15
+SOHBET LİNKİ: https://chatgpt.com/share/6b01fd3d-333c-83eb-8a03-26e87391cfea
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Akıllı Kargo Dolabı:** Apartman girişine şifreli bir kargo dolabı yerleştirilerek paketlerin güvenli biçimde bırakılması sağlanabilir.
+
+2\. **Tek Kullanımlık Teslimat Şifresi:** Kuryeye, yalnızca teslimat sırasında geçerli olan bir şifre verilerek paket belirlenen güvenli alana bırakılabilir.
+
+3\. **Komşuya Teslimat Sistemi:** Kullanıcının önceden onayladığı bir komşuya paket teslim edilerek teslimat sorunu çözülebilir.
+
+4\. **Akıllı Kapı Kilidi:** Kurye, tek kullanımlık dijital erişim izniyle kapının arkasındaki güvenli teslimat bölmesine ulaşabilir.
+
+5\. **Mahalle Kargo Noktaları:** Market, eczane veya kırtasiye gibi işletmeler paket teslim alma noktası olarak kullanılabilir.
+
+6\. **Teslimat Saatini Seçme:** Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+
+7\. **Anlık Kurye Takibi:** Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.
+
+8\. **Uzaktan Görüntülü Teslimat:** Akıllı kapı kamerası aracılığıyla kurye ile iletişim kurularak paket güvenli bir noktaya yönlendirilebilir.
+
+9\. **İş Yerine Teslimat:** Kullanıcının isteğine göre paketlerin ev yerine çalıştığı iş yerine gönderilmesi sağlanabilir.
+
+10\. **Kargo Teslimat Robotu:** Otonom teslimat robotları, paketleri apartmanlardaki güvenli teslimat bölmelerine bırakabilir.
+
+11\. **Mobil Kargo Kasası:** Kuryelerin belirli saatlerde mahallelere getirdiği taşınabilir kilitli kasalardan paketler şifreyle alınabilir.
+
+12\. **Yetkilendirilmiş Teslimat Kişisi:** Kullanıcı, aile üyelerinden veya arkadaşlarından birini uygulama üzerinden teslimat yetkilisi olarak tanımlayabilir.
+
+13\. **Yapay Zekâ Destekli Teslimat Planlaması:** Sistem, kullanıcının izin verdiği uygunluk bilgilerine göre evde bulunma olasılığının yüksek olduğu teslimat saatlerini önerebilir.
+
+14\. **Apartman Görevlisine Dijital Teslimat:** Apartman görevlisinin paketi teslim alması ve teslimatın dijital olarak kayıt altına alınması sağlanabilir.
+
+15\. **Güvenli Balkon Teslimat Kutusu:** Uygun binalarda balkon dışına yerleştirilen kilitli bir kutu aracılığıyla paketlerin güvenli biçimde bırakılması sağlanabilir.
+
+16\. **Teslimat Öncesi Otomatik Onay:** Kurye gelmeden önce kullanıcıya bildirim gönderilerek alternatif teslimat noktası seçmesi sağlanabilir.
+
+17\. **Kargo Şirketleri Arası Ortak Dolap Sistemi:** Farklı kargo firmalarının aynı akıllı teslimat dolaplarını kullanabileceği ortak bir altyapı oluşturulabilir.
+
+18\. **Teslimat Yönlendirme Uygulaması:** Kullanıcı, paket dağıtıma çıktıktan sonra teslimat adresini uygun başka bir konuma değiştirebilir.
+
+19\. **Fotoğraflı Teslimat Doğrulaması:** Kurye, paketi kullanıcının belirlediği güvenli noktaya bıraktığında fotoğraflı teslimat kanıtı oluşturabilir.
+
+20\. **Abonelik Tabanlı Kargo Saklama Hizmeti:** Kullanıcılar, aylık abonelik karşılığında paketlerinin güvenli bir merkezde saklanmasını ve istedikleri zaman teslim alınmasını sağlayabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 23.15
+SOHBET LİNKİ: https://chatgpt.com/share/6b01fd62-a06c-83eb-9d05-3dd54a4eed35
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Akıllı Kargo Dolabı:** Apartman girişlerine şifreli kargo dolapları yerleştirilerek paketlerin alıcı tarafından istenilen zamanda teslim alınması sağlanabilir.
+
+2\. **Tek Kullanımlık Teslimat Şifresi:** Alıcı, belirlediği güvenilir bir kişiye tek kullanımlık şifre göndererek paketini teslim almasını sağlayabilir.
+
+3\. **Akıllı Kapı Kutusu:** Ev kapısının yanına yerleştirilen elektronik kilitli kutuya kuryenin paketi güvenle bırakması sağlanabilir.
+
+4\. **Komşuya Teslimat Sistemi:** Alıcının önceden onayladığı komşuya paket teslim edilerek teslimatın başarısız olması önlenebilir.
+
+5\. **Canlı Teslimat Yönlendirmesi:** Alıcı, kurye yaklaşırken mobil uygulama üzerinden teslimat adresini değiştirebilir.
+
+6\. **İş Yerine Otomatik Yönlendirme:** Evde bulunulmayan saatlerde paketlerin otomatik olarak alıcının iş yerine gönderilmesi sağlanabilir.
+
+7\. **Akıllı Teslimat Randevusu:** Alıcının uygun olduğu saatler sistem tarafından öğrenilerek teslimat bu zaman dilimlerine planlanabilir.
+
+8\. **Mahalle Kargo Noktaları:** Mahallelerdeki market ve kırtasiyeler güvenli paket teslim alma noktaları olarak kullanılabilir.
+
+9\. **QR Kodlu Teslimat Sistemi:** Kurye, paketi güvenli bir noktaya bıraktıktan sonra alıcıya özel QR kod oluşturarak yalnızca yetkili kişinin paketi almasını sağlayabilir.
+
+10\. **Kamera Kontrollü Teslimat:** Alıcı, kapı kamerası üzerinden kuryeyi canlı izleyerek paketin güvenli bir noktaya bırakılmasını onaylayabilir.
+
+11\. **Apartman Kargo Robotu:** Apartman girişindeki otonom robot, kuryeden aldığı paketi bina içindeki güvenli teslimat alanına taşıyabilir.
+
+12\. **Kargo Teslimat Dronu:** Küçük paketler, alıcı evde olmasa bile konutun belirlenmiş güvenli teslimat alanına dron ile bırakılabilir.
+
+13\. **Akıllı Kapı Kilidi:** Kurye, tek kullanımlık dijital erişim izniyle yalnızca belirlenen teslimat bölmesine ulaşabilir.
+
+14\. **Kargo Birleştirme Sistemi:** Farklı satıcılardan gelen siparişler tek merkezde birleştirilerek alıcının seçtiği zamanda topluca teslim edilebilir.
+
+15\. **Konum Tabanlı Teslimat:** Alıcının izniyle telefon konumu kullanılarak paket, ev yerine kişinin bulunduğu uygun adrese yönlendirilebilir.
+
+16\. **Gece Teslimatı:** Gündüz evde bulunamayan kişiler için güvenli ve randevulu gece teslimat hizmeti sunulabilir.
+
+17\. **Site Kargo Emanet Merkezi:** Sitelerde görevli personelin paketleri kayıt altına alarak sakladığı güvenli teslimat odaları oluşturulabilir.
+
+18\. **Yapay Zekâ Destekli Teslimat Tahmini:** Sistem, alıcının geçmiş teslimat tercihlerini analiz ederek evde bulunma olasılığının en yüksek olduğu saatleri belirleyebilir.
+
+19\. **Mobil Kargo Kasası:** Belirli saatlerde mahalleye gelen kilitli mobil teslimat araçlarından paketler kişisel şifreyle alınabilir.
+
+20\. **Otomatik Yeniden Teslimat:** İlk teslimat başarısız olduğunda sistem, paketi depoya geri göndermeden alıcının seçtiği yeni teslimat zamanına otomatik olarak planlayabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 23.15
+SOHBET LİNKİ: https://chatgpt.com/share/6b01fd7b-49a0-83ed-bc8f-f17a0e9053df
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Akıllı Kargo Dolabı:** Apartman girişlerine şifreli kargo dolapları yerleştirilerek paketlerin alıcı tarafından istenilen zamanda teslim alınması sağlanabilir.
+
+2\. **Komşuya Teslimat:** Alıcının önceden belirlediği ve onayını aldığı güvenilir bir komşuya paket teslim edilebilir.
+
+3\. **Akıllı Kapı Kilidi:** Kuryeye tek kullanımlık dijital erişim izni verilerek paketin evin güvenli bir bölümüne bırakılması sağlanabilir.
+
+4\. **Mahalle Teslimat Noktaları:** Market, eczane ve kırtasiye gibi işletmeler paket teslim alma noktalarına dönüştürülebilir.
+
+5\. **Teslimat Saati Seçimi:** Müşterilerin sipariş sırasında evde bulunabilecekleri saat aralığını seçebilecekleri bir sistem geliştirilebilir.
+
+6\. **Canlı Kurye Takibi:** Alıcıya kuryenin konumunu gerçek zamanlı gösteren bir uygulama sunularak teslimat zamanına hazırlanması sağlanabilir.
+
+7\. **Uzaktan Kontrollü Teslimat Kutusu:** Evin dışına yerleştirilen güvenli bir kutu, alıcı tarafından telefon üzerinden açılarak paketin içine bırakılması sağlanabilir.
+
+8\. **Alternatif Adrese Yönlendirme:** Alıcı evde bulunmadığında paketin otomatik olarak önceden belirlenen iş yeri veya başka bir adrese yönlendirilmesi sağlanabilir.
+
+9\. **Teslimat Öncesi Bildirim:** Kurye gelmeden belirli bir süre önce müşteriye bildirim gönderilerek teslimatın yeniden planlanmasına olanak tanınabilir.
+
+10\. **Apartman Görevlisine Teslimat:** Alıcının izniyle paketlerin apartman görevlisine teslim edilmesini sağlayan dijital bir yetkilendirme sistemi oluşturulabilir.
+
+11\. **QR Kodlu Teslimat:** Paketler güvenli bir teslimat noktasına bırakılarak alıcının kişisel QR koduyla teslim alması sağlanabilir.
+
+12\. **Gece Teslimatı:** Gündüz evde bulunamayan kişiler için akşam ve gece saatlerinde teslimat hizmeti sunulabilir.
+
+13\. **Mobil Kargo İstasyonları:** Belirli saatlerde mahallelerde bekleyen mobil kargo araçlarından paketlerin teslim alınması sağlanabilir.
+
+14\. **Yapay Zekâ Destekli Teslimat Planlaması:** Yapay zekâ kullanılarak müşterinin geçmiş teslimat tercihlerine göre evde bulunma olasılığının yüksek olduğu saatler önerilebilir.
+
+15\. **İş Yerine Toplu Teslimat:** Şirketlerle anlaşma yapılarak çalışanların kişisel kargoları iş yerlerindeki güvenli teslimat alanlarında toplanabilir.
+
+16\. **Güvenli Paket Bırakma Alanı:** Apartmanlarda yalnızca yetkili kuryelerin erişebildiği, kamera ile izlenen özel kargo odaları oluşturulabilir.
+
+17\. **Anlık Teslimat Yönlendirmesi:** Kurye adrese yaklaştığında müşteriye gönderilen bağlantı üzerinden paketin nereye bırakılacağı anlık olarak değiştirilebilir.
+
+18\. **Tek Kullanımlık Teslimat Şifresi:** Alıcının belirlediği üçüncü bir kişiye geçici teslimat şifresi gönderilerek paketi güvenli biçimde teslim alması sağlanabilir.
+
+19\. **Otomatik Yeniden Teslimat:** İlk teslimat başarısız olduğunda sistem, müşterinin uygunluk takvimine göre yeni bir teslimat zamanı oluşturabilir.
+
+20\. **Robotik Teslimat İstasyonu:** Site ve apartmanlara kurulacak otomatik robotik sistemler, kuryeden aldıkları paketleri kişiye özel kilitli bölmelere yerleştirebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 23.15
+SOHBET LİNKİ: https://chatgpt.com/share/6b01fd97-5d70-83ed-982c-898ec91f457f
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Akıllı Kargo Dolabı:** Apartman girişlerine şifreli kargo dolapları yerleştirilerek paketlerin alıcı tarafından istenilen zamanda teslim alınması sağlanabilir.
+
+2\. **Komşuya Teslimat Sistemi:** Alıcının önceden belirlediği ve onayladığı güvenilir bir komşuya paket teslim edilebilir.
+
+3\. **Mobil Kargo Kasası:** Evin kapısının önüne yerleştirilen, yalnızca kuryenin tek kullanımlık şifreyle açabildiği güvenli bir teslimat kutusu geliştirilebilir.
+
+4\. **Teslimat Saati Seçimi:** Müşterilere sipariş sırasında uygun oldukları teslimat saatini seçme imkânı sunulabilir.
+
+5\. **Yakın Esnafa Teslimat:** Paketler, alıcının seçtiği anlaşmalı market, eczane veya kırtasiyeye bırakılabilir.
+
+6\. **Akıllı Kapı Kilidi:** Kurye, tek kullanımlık dijital erişim izniyle paketi evin girişindeki güvenli bir alana bırakabilir.
+
+7\. **GPS Destekli Teslimat:** Alıcının onayıyla kurye, paketi kişinin o an bulunduğu konuma yönlendirebilir.
+
+8\. **Araç Bagajına Teslimat:** Kurye, geçici dijital erişim koduyla paketi alıcının park halindeki aracının bagajına bırakabilir.
+
+9\. **İş Yerine Otomatik Yönlendirme:** Alıcı evde bulunmadığında paket, önceden kaydedilmiş iş yeri adresine yönlendirilebilir.
+
+10\. **Kargo Teslimat Robotu:** Otonom teslimat robotları, paketleri alıcının belirlediği güvenli teslimat noktasına ulaştırabilir.
+
+11\. **Apartman Kargo Odası:** Apartmanlarda elektronik erişim kontrollü, kamera destekli ortak kargo teslimat odaları oluşturulabilir.
+
+12\. **Anlık Teslimat Yönlendirmesi:** Kurye adrese yaklaşırken gönderilen bildirim üzerinden alıcı teslimat adresini değiştirebilir.
+
+13\. **Drone ile Güvenli Teslimat:** Drone'lar paketleri evlerin balkonlarında veya bahçelerinde oluşturulan kilitli teslimat istasyonlarına bırakabilir.
+
+14\. **Akıllı Teslimat Takvimi:** Yapay zekâ, alıcının izin verdiği takvim ve geçmiş teslimat bilgilerini analiz ederek evde bulunma olasılığının yüksek olduğu saatleri önerebilir.
+
+15\. **Site Görevlisi Teslimat Paneli:** Site güvenliği veya danışma personeli, yetkilendirilmiş paketleri dijital kayıt sistemiyle teslim alabilir.
+
+16\. **Gece Teslimat Hizmeti:** Kargo şirketleri, gündüz evde bulunmayan müşterilere özel gece teslimatı seçeneği sunabilir.
+
+17\. **Mahalle Kargo Otomatları:** Mahallelerin merkezi noktalarına 7/24 erişilebilen otomatik paket teslim alma istasyonları kurulabilir.
+
+18\. **Uzaktan Görüntülü Teslimat:** Alıcı, akıllı kapı kamerası üzerinden kuryeyle iletişim kurarak paketin güvenli bırakılacağı noktayı belirleyebilir.
+
+19\. **Yetkilendirilmiş Teslimat Ağı:** Alıcı, mobil uygulamada belirlediği aile üyelerinden veya arkadaşlarından birini dijital doğrulama koduyla teslimat için yetkilendirebilir.
+
+20\. **Mobil Kargo Deposu:** Kargo şirketleri, belirli mahallelerde geçici olarak konumlanan güvenli mobil depolar sayesinde alıcıların paketlerini kendilerine uygun saatlerde teslim almasını sağlayabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 21.11.2026 - 23.15
+SOHBET LİNKİ: https://chatgpt.com/share/6b01fdad-c248-83eb-88f3-7316952ff026
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Akıllı Kargo Dolabı:** Apartman girişlerine yalnızca alıcının şifresiyle açılabilen güvenli kargo dolapları yerleştirilebilir.
+
+2\. **Mahalle Teslimat Noktaları:** Paketler, alıcının daha sonra teslim alabileceği anlaşmalı market veya kırtasiyelere bırakılabilir.
+
+3\. **Tek Kullanımlık Kapı Şifresi:** Kuryeye yalnızca teslimat sırasında geçerli olacak dijital kapı erişim kodu verilebilir.
+
+4\. **Komşuya Teslimat Sistemi:** Alıcının önceden onayladığı bir komşu, paketi onun adına teslim alabilir.
+
+5\. **Akıllı Teslimat Kutusu:** Evin kapısına yerleştirilen kilitli bir kutu, kurye paketi bıraktıktan sonra otomatik olarak kilitlenebilir.
+
+6\. **Gerçek Zamanlı Teslimat Yönlendirmesi:** Alıcı, kurye yaklaşırken mobil uygulama üzerinden teslimat adresini değiştirebilir.
+
+7\. **Randevulu Teslimat:** Kullanıcı, sipariş sırasında evde bulunabileceği belirli bir saat aralığını seçebilir.
+
+8\. **Araç Bagajına Teslimat:** Kurye, alıcının izniyle aracın bagajını geçici dijital erişim kullanarak açıp paketi bırakabilir.
+
+9\. **İş Yerine Otomatik Yönlendirme:** Evde bulunmayan alıcının paketi, önceden tanımladığı iş yeri adresine yönlendirilebilir.
+
+10\. **Drone ile Güvenli Teslimat:** Drone, paketi evin balkonundaki veya bahçesindeki özel kilitli teslimat bölmesine bırakabilir.
+
+11\. **Mobil Kargo Dolapları:** Belirli saatlerde mahalleleri ziyaret eden taşınabilir kargo dolapları sayesinde paketler alıcılara yakın noktalarda saklanabilir.
+
+12\. **Apartman Görevlisi Teslimat Paneli:** Apartman görevlisi, dijital sistem üzerinden yetkilendirilerek paketleri güvenli biçimde teslim alabilir.
+
+13\. **Yapay Zekâ Destekli Teslimat Tahmini:** Sistem, kullanıcının izin verdiği müsaitlik bilgilerini analiz ederek en uygun teslimat zamanını önerebilir.
+
+14\. **Şifreli Ortak Kargo Odası:** Sitelerde yalnızca yetkili kuryelerin ve alıcıların erişebildiği özel paket teslim odaları oluşturulabilir.
+
+15\. **Teslimat Robotları:** Otonom kara robotları, paketleri mahalledeki güvenli teslimat istasyonlarına taşıyabilir.
+
+16\. **Anlık Görüntülü Teslimat Onayı:** Kurye kapıya geldiğinde alıcıyla görüntülü bağlantı kurarak paketin belirlenmiş güvenli alana bırakılmasını sağlayabilir.
+
+17\. **Kişisel Teslimat Vekili:** Kullanıcı, mobil uygulama üzerinden belirlediği bir yakınına tek seferlik paket teslim alma yetkisi verebilir.
+
+18\. **Metro İstasyonu Kargo Dolapları:** Paketler, kullanıcının günlük ulaşım güzergâhındaki metro istasyonlarında bulunan güvenli dolaplara teslim edilebilir.
+
+19\. **Teslimat Öncesi Konum Eşleştirmesi:** Kullanıcının açık izniyle konum bilgisi kontrol edilerek evde olmadığı anlaşıldığında teslimat otomatik olarak ertelenebilir.
+
+20\. **Akıllı Pencere Teslimat Sistemi:** Evlerin dış cephesine yerleştirilen, dışarıdan paket kabul edip içeriye güvenli biçimde aktaran mekanik teslimat bölmeleri geliştirilebilir.
+--- CEVAP BİTİŞ ---

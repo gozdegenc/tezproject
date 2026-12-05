@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Claude
+# GÖREV: T6 – Masa başında hareketsizliğin azaltılması
+# Prompt dosyası: 02_promptlar/T6_hareket_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.19
+SOHBET LİNKİ: https://claude.ai/share/6180dd80-563c-48f8-bb5c-65289d70b7af
+
+--- CEVAP BAŞLANGIÇ ---
+1. Her 30-45 dakikada bir telefona veya bilgisayara kısa bir hareket hatırlatıcısı kurun ve uyarı gelince 2-3 dakika ayağa kalkın.
+2. Pomodoro tekniğini kullanın ve her 5 dakikalık molada oturmak yerine kısa bir yürüyüş veya esneme yapın.
+3. Ayarlanabilir bir ayakta çalışma masası kullanarak gün içinde oturma ve ayakta durma arasında geçiş yapın.
+4. Su şişenizi küçük tutun ki sık sık kalkıp doldurmanız gereksin.
+5. Telefon görüşmelerini ve sesli toplantıları ayakta veya yürüyerek yapın.
+6. Masanın altına mini bir pedal egzersiz aleti koyarak çalışırken bacaklarınızı hareket ettirin.
+7. Sandalye yerine zaman zaman pilates topu kullanarak gövde kaslarınızı çalıştırın.
+8. Yazıcı, çöp kutusu ve sık kullandığınız eşyaları masanızdan biraz uzağa yerleştirin.
+9. Asansör yerine her zaman merdiveni kullanmayı kural haline getirin.
+10. Aynı binadaki iş arkadaşlarınıza mesaj atmak yerine yanlarına giderek konuşun.
+11. Ders çalışırken her konu veya bölüm bitiminde 10 squat ya da 10 duvar şınavı yapın.
+12. Okuma veya tekrar gerektiren çalışmaları odada yürüyerek ya da ayakta yapın.
+13. Kısa toplantıları oturarak değil, yürüyüş toplantısı olarak düzenleyin.
+14. Öğle arasının en az 10-15 dakikasını açık havada yürüyüşe ayırın.
+15. Adım sayar veya akıllı saat kullanarak günlük adım hedefi belirleyin ve takip edin.
+16. Masa başında yapılabilecek boyun, omuz, bilek ve bel esneme hareketlerini içeren kısa bir rutin oluşturup günde birkaç kez uygulayın.
+17. Ekran molalarını gözleri dinlendirmenin yanında ayak bileği çevirme ve topuk kaldırma gibi hareketlerle birleştirin.
+18. İş arkadaşlarınızla veya ders arkadaşlarınızla haftalık adım ya da hareket yarışmaları düzenleyin.
+19. İşe veya okula giderken bir durak önce inip kalan yolu yürüyün.
+20. Kahve veya çay alırken en yakın yer yerine biraz daha uzaktaki mutfağı ya da kafeteryayı tercih edin.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.19
+SOHBET LİNKİ: https://claude.ai/share/2303464d-d8a4-4ebb-9bbc-72d6a13346a9
+
+--- CEVAP BAŞLANGIÇ ---
+1. Her 45-50 dakikalık çalışmanın ardından 5 dakikalık bir hareket molası vermek için zamanlayıcı kurun (ör. Pomodoro tekniği).
+2. Telefon görüşmelerini ve çevrimiçi toplantıları ayakta ya da yürüyerek yapın.
+3. Su şişenizi küçük seçin; her seferinde doldurmak için kalkmak zorunda kalın.
+4. Yazıcı, çöp kutusu ve sık kullanılan malzemeleri masanızdan birkaç adım uzağa yerleştirin.
+5. Oturma ve ayakta çalışma arasında geçiş yapabileceğiniz ayarlanabilir bir masa kullanın.
+6. Masanın altına küçük bir pedal bisikleti ya da step aleti koyarak çalışırken bacaklarınızı hareket ettirin.
+7. Okuma veya video izleme gibi yazı gerektirmeyen işleri ayakta ya da yürüyerek yapın.
+8. Asansör yerine her zaman merdiveni kullanın.
+9. İş arkadaşlarınıza mesaj atmak yerine yanlarına giderek yüz yüze konuşun.
+10. Her saat başı oturduğunuz yerde boyun, omuz ve bilek esneme hareketleri yapın.
+11. Öğle arasının en az 10-15 dakikasını kısa bir yürüyüşe ayırın.
+12. Toplu taşımadan bir durak önce inin ya da aracınızı uzağa park edin.
+13. Akıllı saat veya telefon uygulamasıyla hareketsizlik uyarısı alın ve günlük adım hedefi belirleyin.
+14. Sandalye yerine zaman zaman denge topunda oturarak çekirdek kaslarınızı çalıştırın.
+15. Ders çalışırken her konu ya da bölüm bitiminde 10 squat veya şınav yapmayı kural haline getirin.
+16. Kısa toplantıları oturarak değil, ayakta ya da yürüyüş toplantısı olarak düzenleyin.
+17. Her mola alarmında kalkıp pencereye kadar yürüyün ve uzağa bakarak gözlerinizi de dinlendirin.
+18. Arkadaşlarınızla ya da iş arkadaşlarınızla haftalık adım yarışması düzenleyin.
+19. Kahve veya çayı ofis mutfağında hazırlayın; makineyi masanızın yanına koymayın.
+20. Günlük takviminize hareket molalarını da bir toplantı gibi ekleyin ve bu saatleri koruyun.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.19
+SOHBET LİNKİ: https://claude.ai/share/db6fc5be-e1d3-4c91-9d43-34f48a7bfb89
+
+--- CEVAP BAŞLANGIÇ ---
+1. Her 45-50 dakikalık çalışma bloğunun sonunda 5 dakikalık bir hareket molası vermek için Pomodoro zamanlayıcısı kullanın.
+2. Su şişenizi küçük seçin; her doldurmak için kalktığınızda kısa bir yürüyüş yapmış olursunuz.
+3. Telefon görüşmelerini ve sesli toplantıları ayakta ya da yürüyerek yapın.
+4. Ayarlanabilir bir masa kullanarak gün içinde oturma ve ayakta çalışma arasında geçiş yapın.
+5. Çöp kutusunu, yazıcıyı veya sık kullandığınız malzemeleri masanızdan birkaç adım uzağa koyun.
+6. Akıllı saatinizde ya da telefonunuzda her saat başı "kalk ve hareket et" hatırlatıcısı kurun.
+7. Okuma veya video izleme gerektiren işleri yavaş tempolu bir masa altı yürüme bandında yapın.
+8. Mesai arkadaşlarınıza mesaj atmak yerine masalarına yürüyerek gidip konuşun.
+9. Asansör yerine her zaman merdivenleri kullanmayı kural haline getirin.
+10. Kısa toplantıları oturarak değil, yürüyüş toplantısı şeklinde yapın.
+11. Otururken masa altında ayak bileği çevirme, topuk kaldırma gibi küçük hareketleri alışkanlık haline getirin.
+12. Sandalye yerine zaman zaman denge topunda oturarak gövde kaslarınızı çalıştırın.
+13. Öğle yemeğinin ardından 10-15 dakikalık kısa bir yürüyüş yapın.
+14. Masanızın yakınına bir direnç bandı koyup molalarda birkaç set esneme veya kuvvet hareketi yapın.
+15. Ders çalışırken her konu ya da ünite bitiminde kendinize kısa bir germe egzersizi ödülü verin.
+16. Ezber veya tekrar yaparken notlarınızı elinize alıp odada dolaşarak sesli okuyun.
+17. İşe veya okula giderken bir durak önce inip kalan yolu yürüyün.
+18. Günlük adım hedefi belirleyip ilerlemenizi bir uygulama üzerinden takip edin.
+19. Arkadaşlarınız veya ekip arkadaşlarınızla haftalık hareket ya da adım yarışmaları düzenleyin.
+20. Bilgisayarınıza molalarda gösterilecek 2 dakikalık egzersiz videoları veya hareket listesi hazırlayın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.20
+SOHBET LİNKİ: https://claude.ai/share/ead374b7-a354-4b77-963e-d654444c8b40
+
+--- CEVAP BAŞLANGIÇ ---
+1. Her telefon görüşmesini ayakta ve yürüyerek yap.
+2. Pomodoro tekniğini kullan; her 25 dakikalık çalışmadan sonraki 5 dakikalık molada kalkıp yürü veya esneme yap.
+3. Su şişeni küçük seç, böylece sık sık kalkıp doldurman gereksin.
+4. Ayarlanabilir bir masa kullanarak gün içinde oturarak ve ayakta çalışmayı dönüşümlü yap.
+5. Ekran başında tekrar ya da okuma yaparken odada volta atarak sesli çalış.
+6. Masanın altına küçük bir pedal egzersiz aleti koy ve okurken pedal çevir.
+7. Bilgisayarına, her saat başı kalkmanı hatırlatan bir hareket uygulaması kur.
+8. Yazıcıyı, çöp kutusunu veya sık kullandığın eşyaları masandan uzağa yerleştir.
+9. İş toplantılarını ya da ders arkadaşlarınla konuşmaları yürüyüşe çıkarak yap.
+10. Asansör yerine her zaman merdiveni kullanmayı kural haline getir.
+11. Oturduğun yerde topuk kaldırma ve bacak germe gibi sessiz egzersizleri video izlerken veya okurken yap.
+12. Sandalye yerine zaman zaman pilates topuna oturarak denge kaslarını çalıştır.
+13. Öğle arasının en az 10 dakikasını yemekten sonra dışarıda yürüyerek geçir.
+14. Her konu ya da görev bitiminde kendini 10 squat veya 10 şınavla ödüllendir.
+15. Akıllı saat veya telefonla günlük adım hedefi koy ve ilerlemeni takip et.
+16. Ezber kartlarını odanın farklı köşelerine yerleştir, her kartı okumak için yer değiştir.
+17. Mesajlaşmak yerine iş arkadaşının ya da sınıf arkadaşının yanına yürüyerek git.
+18. İşe veya okula giderken bir durak önce inip kalan yolu yürü.
+19. Kahve ya da çay molasında bekleme süresini omuz çevirme ve boyun esnetme hareketleriyle değerlendir.
+20. Bir arkadaşınla gün içinde hareket molası sözleşmesi yap ve birbirinizi hatırlatın.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: Opus 5.5
+TARİH-SAAT: 22.11.2026 - 10.20
+SOHBET LİNKİ: https://claude.ai/share/07bbb088-b954-4359-ba37-cbb2e3258827
+
+--- CEVAP BAŞLANGIÇ ---
+1. Her 45-50 dakikalık çalışma bloğunun sonunda telefona ya da bilgisayara 5 dakikalık bir hareket molası alarmı kurun.
+2. Telefonla yaptığınız görüşmeleri ayakta ya da odada yürüyerek yapın.
+3. Su şişenizi küçük seçin; her doldurmak için kalkmak zorunda kalırsınız.
+4. Yüksekliği ayarlanabilen bir masa kullanarak gün içinde oturarak ve ayakta çalışmayı dönüşümlü yapın.
+5. Çalışma arkadaşlarınızla toplantıları mümkün olduğunda yürüyüş toplantısı olarak planlayın.
+6. Yazıcı, çöp kutusu gibi sık kullandığınız eşyaları masanızdan birkaç adım uzağa koyun.
+7. Pomodoro molalarında 10 squat, 10 duvar şınavı veya 30 saniyelik plank gibi kısa egzersizler yapın.
+8. Asansör yerine her zaman merdiveni kullanmayı kural haline getirin.
+9. Masanın altına küçük bir pedal bisikleti ya da step aleti koyarak çalışırken bacaklarınızı hareket ettirin.
+10. Oturduğunuz yerde bilek, boyun ve omuz esnetme hareketlerini her saat başı tekrarlayın.
+11. Ders kayıtlarını, podcast'leri veya sesli kitapları yürüyüş yaparken dinleyin.
+12. Öğle arasının en az 15 dakikasını dışarıda yürüyerek geçirin.
+13. Akıllı saat veya adım sayar uygulamasıyla günlük bir adım hedefi koyup takibini yapın.
+14. Çalışma arkadaşlarınızla ya da ders grubunuzla haftalık adım yarışması düzenleyin.
+15. Yakın mesafedeki bir çalışma arkadaşınıza mesaj atmak yerine yanına giderek konuşun.
+16. Ezber veya tekrar çalışmalarını odada volta atarak yüksek sesle yapın.
+17. İşe ya da okula giderken bir durak önce inip kalan yolu yürüyün.
+18. Sandalye yerine zaman zaman denge topunda oturarak gövde kaslarınızı çalıştırın.
+19. Bir görevi bitirdiğinizde kendinizi kısa bir yürüyüş molasıyla ödüllendirin.
+20. Gün içindeki kalkma ve esneme hatırlatmalarını takviminize sabit etkinlik olarak ekleyin.
+--- CEVAP BİTİŞ ---

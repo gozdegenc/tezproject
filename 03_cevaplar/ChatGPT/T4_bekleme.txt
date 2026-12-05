@@ -1,0 +1,220 @@
+# YAPAY ZEKA: ChatGPT
+# GÖREV: T4 – Bekleme deneyiminin iyileştirilmesi
+# Prompt dosyası: 02_promptlar/T4_bekleme_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 00:54
+SOHBET LİNKİ: https://chatgpt.com/share/6b0214b5-ed64-83ed-8175-a0ed5d108f9f
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Dijital sıra takip sistemi:** Müşterilerin sıra numaralarını cep telefonlarından takip edebilecekleri bir sistem oluşturulabilir.
+
+2\. **Tahmini bekleme süresi göstergesi:** Ekranlarda her müşterinin yaklaşık ne kadar bekleyeceği gösterilebilir.
+
+3\. **Sanal sıra uygulaması:** Müşterilerin fiziksel olarak sırada durmadan telefonları üzerinden sıraya katılmaları sağlanabilir.
+
+4\. **SMS bilgilendirmesi:** Sırası yaklaşan müşterilere otomatik SMS gönderilerek bekleme alanına zamanında gelmeleri sağlanabilir.
+
+5\. **Konforlu bekleme alanları:** Bekleme alanlarına rahat koltuklar yerleştirilerek müşterilerin fiziksel yorgunluğu azaltılabilir.
+
+6\. **Ücretsiz internet erişimi:** Bekleyen müşterilere ücretsiz Wi-Fi sunularak zamanlarını verimli geçirmeleri sağlanabilir.
+
+7\. **Eğlenceli içerik ekranları:** Bekleme alanlarında kısa videolar, belgeseller veya bilgilendirici içerikler yayınlanabilir.
+
+8\. **Randevulu ziyaret sistemi:** Müşterilerin yoğun olmayan saatleri tercih ederek önceden ziyaret zamanı belirlemelerine imkân tanınabilir.
+
+9\. **Yoğunluk haritası:** Günün farklı saatlerindeki tahmini yoğunluk seviyeleri internet üzerinden paylaşılabilir.
+
+10\. **Sıra ilerleme bildirimleri:** Müşterilere sıralarının kaç kişi ilerlediğini gösteren anlık bildirimler gönderilebilir.
+
+11\. **Dijital okuma köşesi:** Bekleyen müşterilerin ücretsiz erişebileceği elektronik kitap ve dergi içerikleri sunulabilir.
+
+12\. **İşlem hazırlık rehberi:** Müşterilere beklerken gerekli belgeleri ve işlem aşamalarını açıklayan kısa rehberler gösterilebilir.
+
+13\. **Sessiz bekleme bölümü:** Gürültüden rahatsız olan müşteriler için daha sakin bir bekleme alanı düzenlenebilir.
+
+14\. **Çocuk etkinlik köşesi:** Çocuklarıyla gelen müşterilerin bekleme sürecini kolaylaştırmak için küçük bir oyun alanı oluşturulabilir.
+
+15\. **Sıra numarasıyla mini oyunlar:** Müşterilerin telefonlarından katılabilecekleri kısa bulmaca ve bilgi yarışmaları hazırlanabilir.
+
+16\. **Bekleme süresi geri sayımı:** Tahmini işlem zamanına kalan süreyi gösteren görsel bir sayaç kullanılabilir.
+
+17\. **İçecek erişim noktası:** Bekleme alanında ücretsiz içme suyu sunularak müşterilerin temel ihtiyaçları karşılanabilir.
+
+18\. **Şeffaf sıra yönetimi:** Sıralamanın hangi kurallara göre ilerlediği açıkça gösterilerek belirsizlik ve adaletsizlik algısı azaltılabilir.
+
+19\. **Sıra erteleme seçeneği:** Müşterilerin mevcut sıralarını geçici olarak erteleyip daha sonraki bir sıraya geçebilmeleri sağlanabilir.
+
+20\. **Bekleme deneyimi değerlendirmesi:** Müşterilerin bekleme sürecini kısa bir dijital anketle değerlendirmeleri sağlanarak en fazla rahatsızlık yaratan noktalar belirlenebilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 00:54
+SOHBET LİNKİ: https://chatgpt.com/share/6b0214d3-678c-83eb-8612-c13109e09d10
+
+--- CEVAP BAŞLANGIÇ ---
+1\. Bekleyen kişilere tahmini bekleme süresini gösteren dijital ekranlar yerleştirilebilir.
+
+2\. Mobil sıra takip sistemiyle insanların sıralarını telefonlarından izlemeleri sağlanabilir.
+
+3\. Bekleme alanlarına rahat koltuklar yerleştirilerek fiziksel konfor artırılabilir.
+
+4\. Sırası yaklaşan kişilere SMS bildirimi gönderilerek bekleme alanında sürekli bulunma zorunluluğu kaldırılabilir.
+
+5\. Bekleme alanlarında ücretsiz Wi-Fi hizmeti sunularak insanların zamanlarını verimli değerlendirmeleri sağlanabilir.
+
+6\. Dijital ekranlarda bilgilendirici ve eğlenceli kısa videolar gösterilerek bekleme süresi daha keyifli hale getirilebilir.
+
+7\. Bekleyen kişilerin kullanabileceği telefon şarj istasyonları kurulabilir.
+
+8\. Bekleme alanlarına kitap ve dergilerden oluşan küçük okuma köşeleri eklenebilir.
+
+9\. Sıra numarası sisteminde kaç kişinin önde olduğu gösterilerek belirsizlik azaltılabilir.
+
+10\. Bekleme alanlarında sakinleştirici arka plan müzikleri çalınarak stres seviyesi düşürülebilir.
+
+11\. İnsanların işlemleri için gerekli belgeleri önceden kontrol edebilecekleri dijital kontrol listeleri sunulabilir.
+
+12\. Bekleme alanlarında kısa bulmacalar ve zekâ oyunları sunularak zamanın daha hızlı geçtiği hissi oluşturulabilir.
+
+13\. İnsanların bekleme sürelerini değerlendirebilecekleri ücretsiz çevrim içi eğitim içeriklerine erişim sağlanabilir.
+
+14\. Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.
+
+15\. Sıra sistemine QR kod eklenerek kişilerin bekleme durumlarını istedikleri yerden kontrol etmeleri sağlanabilir.
+
+16\. Bekleme alanlarına bitkiler ve doğal dekorasyon unsurları eklenerek daha huzurlu bir atmosfer oluşturulabilir.
+
+17\. İşlem türlerine göre ortalama bekleme süreleri önceden yayımlanarak insanların ziyaret saatlerini daha bilinçli seçmeleri sağlanabilir.
+
+18\. Bekleyen kişilere işlemin aşamalarını açıklayan görsel rehberler sunularak süreç hakkındaki belirsizlik azaltılabilir.
+
+19\. Bekleme deneyimini değerlendirmek için anonim geri bildirim ekranları kurularak kullanıcı memnuniyetini etkileyen sorunlar belirlenebilir.
+
+20\. Sıra bekleyen kişilere yoğunluğun daha düşük olduğu saatleri gösteren geçmiş verilere dayalı grafikler sunularak gelecekteki ziyaretlerini planlamaları kolaylaştırılabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 00:54
+SOHBET LİNKİ: https://chatgpt.com/share/6b0214ea-b6b8-83eb-8ad3-133064f404fd
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Dijital sıra takip sistemi:** Bekleyen kişilerin sıra numaralarını ve tahmini bekleme sürelerini telefonlarından anlık olarak takip etmelerini sağlayan bir sistem kurulabilir.
+
+2\. **Sanal sıra uygulaması:** İnsanların fiziksel olarak sırada durmadan uzaktan sıra numarası alabilmeleri sağlanabilir.
+
+3\. **Bekleme süresi göstergesi:** Hizmet noktasındaki ekranlarda tahmini bekleme süresi gösterilerek belirsizlik azaltılabilir.
+
+4\. **SMS ile sıra bildirimi:** Sırası yaklaşan kişilere kısa mesaj gönderilerek bekleme alanında sürekli bulunma zorunluluğu kaldırılabilir.
+
+5\. **Randevu sistemi:** Kullanıcıların önceden uygun saat aralıklarını seçebilmesi sağlanarak yoğunluk gün içine daha dengeli dağıtılabilir.
+
+6\. **Konforlu bekleme alanları:** Rahat koltuklar ve uygun ortam sıcaklığı sağlanarak bekleme süreci daha az yorucu hale getirilebilir.
+
+7\. **Ücretsiz internet erişimi:** Bekleyen kişilere ücretsiz Wi-Fi sunularak zamanlarını kişisel işleriyle değerlendirmeleri sağlanabilir.
+
+8\. **Eğlenceli bilgi ekranları:** Bekleme alanındaki ekranlarda kısa videolar, ilginç bilgiler ve eğitici içerikler gösterilebilir.
+
+9\. **Mobil oyunlar:** Bekleyen kişilerin katılabileceği kısa ve eğlenceli mobil oyunlar sunularak zaman algısı iyileştirilebilir.
+
+10\. **Dijital okuma köşesi:** QR kodlarla erişilebilen dergi, kitap ve makaleler sunularak bekleme süresi verimli hale getirilebilir.
+
+11\. **İşlem hazırlık kontrol listesi:** Kullanıcılara beklerken gerekli belgelerini kontrol edebilecekleri dijital listeler sunulabilir.
+
+12\. **Yoğunluk tahmin sistemi:** Geçmiş işlem verileri analiz edilerek daha sakin saatler kullanıcılara önerilebilir.
+
+13\. **Kişiselleştirilmiş bekleme ekranı:** Kullanıcılara kendi sıra numaralarını ve önlerinde kaç kişi bulunduğunu gösteren özel bir ekran sunulabilir.
+
+14\. **Sıra adaleti göstergesi:** Sıraların hangi kurallara göre ilerlediği açıklanarak kişilerin adil hizmet aldıklarına yönelik güvenleri artırılabilir.
+
+15\. **Sessiz bekleme bölgesi:** Gürültüden rahatsız olan kişiler için mevcut alanın bir kısmı sessiz bekleme bölgesi olarak düzenlenebilir.
+
+16\. **Bekleme deneyimi anketi:** Kullanıcıların bekleme sırasında kısa anketlerle görüş bildirmeleri sağlanarak deneyimin iyileştirilmesine katkıda bulunmaları teşvik edilebilir.
+
+17\. **Dijital yönlendirme sistemi:** Bekleyen kişilerin işlem türlerine göre doğru bankoya veya alana yönlendirilmesini sağlayan bilgilendirme ekranları kullanılabilir.
+
+18\. **Müzikli bekleme ortamı:** Düşük ses seviyesinde rahatlatıcı müzik çalınarak bekleme ortamının daha huzurlu olması sağlanabilir.
+
+19\. **Bekleme süresi ilerleme çubuğu:** Kullanıcılara tahmini bekleme süreçlerinin ne kadarının tamamlandığını gösteren görsel bir ilerleme çubuğu sunulabilir.
+
+20\. **Esnek geri dönüş hakkı:** Sırasını kısa süreliğine kaçıran kişilere belirli kurallar çerçevesinde yeniden sıraya katılma imkânı tanınarak bekleme kaygısı azaltılabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 22.11.2026 - 00:55
+SOHBET LİNKİ: https://chatgpt.com/share/6b0214ff-2d14-83eb-9bb6-e350a5deca7a
+
+--- CEVAP BAŞLANGIÇ ---
+1\. **Dijital sıra takip sistemi:** Bekleyen kişilerin sıra numaralarını ve tahmini bekleme sürelerini telefonlarından takip edebilmelerini sağlayan bir sistem oluşturulabilir.
+
+2\. **Sanal sıra uygulaması:** İnsanların fiziksel olarak sırada durmak yerine uzaktan sıra alarak kendilerine yaklaşan işlem zamanını takip etmeleri sağlanabilir.
+
+3\. **Tahmini bekleme süresi ekranı:** Hizmet noktasına yerleştirilen ekranlarda güncel bekleme süreleri gösterilerek belirsizlik azaltılabilir.
+
+4\. **SMS ile sıra bildirimi:** Sırası yaklaşan kişilere otomatik kısa mesaj gönderilerek bekleme alanında sürekli bulunma zorunluluğu kaldırılabilir.
+
+5\. **Konforlu oturma alanları:** Bekleyen kişilerin rahat edebilmesi için ergonomik koltuklar ve uygun dinlenme alanları oluşturulabilir.
+
+6\. **Ücretsiz internet erişimi:** Bekleme alanında ücretsiz Wi-Fi hizmeti sunularak insanların zamanlarını daha verimli değerlendirmeleri sağlanabilir.
+
+7\. **Dijital eğlence ekranları:** Bekleme alanlarına bilgilendirici, eğitici veya eğlenceli içerikler yayınlayan ekranlar yerleştirilebilir.
+
+8\. **Mobil oyun uygulaması:** Bekleyen kişilerin katılabileceği kısa ve eğlenceli mobil oyunlar geliştirilerek zaman algısı olumlu yönde değiştirilebilir.
+
+9\. **QR kodlu içerik kütüphanesi:** Bekleme alanındaki QR kodlar aracılığıyla ücretsiz dergi, kitap ve makalelere erişim sağlanabilir.
+
+10\. **Randevu saati öneri sistemi:** Geçmiş yoğunluk verileri analiz edilerek kullanıcılara daha sakin zaman dilimleri önerilebilir.
+
+11\. **Bekleme süresi değerlendirme sistemi:** Kullanıcıların bekleme deneyimlerini puanlayabilecekleri dijital bir geri bildirim mekanizması kurulabilir.
+
+12\. **Sıra ilerleme animasyonu:** Dijital ekranlarda sıranın ilerleyişi görselleştirilerek kişilerin süreç üzerindeki kontrol algısı güçlendirilebilir.
+
+13\. **Kişiselleştirilmiş bekleme bildirimleri:** Kullanıcıların tercih ettikleri iletişim kanalı üzerinden sıra durumlarına ilişkin bilgilendirme almaları sağlanabilir.
+
+14\. **Bekleme alanında müzik yayını:** Ortamın özelliklerine uygun, düşük sesli ve rahatlatıcı müziklerle bekleme deneyimi iyileştirilebilir.
+
+15\. **Dijital işlem hazırlık rehberi:** Bekleyen kişilere yapacakları işlem için gerekli belgeler ve aşamalar telefonlarından gösterilebilir.
+
+16\. **Çocuklar için etkinlik köşesi:** Çocuklarıyla bekleyen ailelerin deneyimini kolaylaştırmak amacıyla küçük bir oyun ve etkinlik alanı oluşturulabilir.
+
+17\. **Sıra kaybetmeden kısa mola:** Kullanıcıların belirli kurallar çerçevesinde sıralarını kaybetmeden kısa süreliğine bekleme alanından ayrılmaları sağlanabilir.
+
+18\. **Bekleme alanında içecek noktası:** Bekleyen kişilerin su ve sıcak içeceklere kolayca ulaşabilecekleri bir ikram alanı düzenlenebilir.
+
+19\. **Yoğunluk haritası:** Hizmet noktasının gün içindeki yoğunluk düzeyleri internet üzerinden paylaşılarak kullanıcıların ziyaret zamanlarını daha bilinçli planlamaları sağlanabilir.
+
+20\. **Bekleme süresini değerlendirme önerileri:** Dijital ekranlarda kişilere bekleme sürelerine uygun kısa öğrenme, egzersiz veya zihinsel etkinlik önerileri sunulabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: GPT-6
+TARİH-SAAT: 24.11.2026 - 16:05
+SOHBET LİNKİ: https://chatgpt.com/share/6b058c15-16fc-83ed-9b78-da8d7a7ac918
+
+--- CEVAP BAŞLANGIÇ ---
+1. Dijital sıra takip sistemi kurularak insanların bulundukları sırayı telefonlarından takip etmeleri sağlanabilir.
+2. Tahmini bekleme süresi ekranlarda gösterilerek belirsizlik azaltılabilir.
+3. Sırası yaklaşan kişilere SMS yoluyla bildirim gönderilebilir.
+4. Bekleme alanına ergonomik oturma grupları yerleştirilebilir.
+5. İnsanların geliş saatlerini planlayabilmeleri için randevu sistemi oluşturulabilir.
+6. Bekleme alanında ücretsiz kablosuz internet erişimi sunulabilir.
+7. Ekranlarda kısa, eğitici ve eğlenceli içerikler yayınlanabilir.
+8. Yoğunluk haritası yayınlanarak insanların daha sakin saatleri tercih etmeleri sağlanabilir.
+9. Bekleme alanında ücretsiz su istasyonları oluşturulabilir.
+10. Çocuklu aileler için küçük oyun alanları hazırlanabilir.
+11. Bekleme alanına kitap ve dergilerin bulunduğu okuma köşeleri yerleştirilebilir.
+12. İnsanların elektronik cihazlarını şarj edebilecekleri istasyonlar kurulabilir.
+13. İşlem için gerekli belgelerin bekleme sırasında kontrol edilebileceği dijital rehberler hazırlanabilir.
+14. Ortamda düşük ses seviyesinde rahatlatıcı müzik yayınlanabilir.
+15. Bekleme alanının sıcaklığı ve havalandırması konforlu seviyede tutulabilir.
+16. İnsanların sıra haklarını kaybetmeden kısa süreliğine bekleme alanından ayrılabilmeleri sağlanabilir.
+17. Bekleme alanının dekorasyonu bitkiler ve doğal renklerle daha huzurlu hale getirilebilir.
+18. Bekleme süresince çözülebilecek interaktif bulmacalar sunulabilir.
+19. Sıra ilerleyişi görsel bir ilerleme çubuğuyla gösterilebilir.
+20. Sessiz ortamda beklemek isteyen kişiler için ayrı bir bekleme bölümü oluşturulabilir.
+--- CEVAP BİTİŞ ---

@@ -1,0 +1,144 @@
+# YAPAY ZEKA: Gemini
+# GÖREV: T2 – Evde olunmadığında paket teslimatı
+# Prompt dosyası: 02_promptlar/T2_paket_prompt.txt
+
+
+===== DENEME 1 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:20
+SOHBET LİNKİ: https://share.gemini.google/BSdp4Hfp7eyY
+
+--- CEVAP BAŞLANGIÇ ---
+1. Apartman veya site girişlerine, yalnızca tek kullanımlık şifre veya QR kod ile açılabilen ortak akıllı kargo dolapları yerleştirilmelidir.
+2. Kullanıcıların ev kapılarına, kuryenin sadece tek seferlik barkod okutarak paketi içine bırakabildiği ve ardından otomatik kilitlenen akıllı teslimat kutuları monte edilmelidir.
+3. Kurye kapıya geldiğinde alıcının akıllı telefonuna bildirim göndererek, akıllı kapı kilidini veya garaj kapısını uzaktan tek seferlik açmasına olanak tanıyan sistemler entegre edilmelidir.
+4. Mahalledeki bakkal, eczane ve kırtasiye gibi güvenilir yerel esnaflar, komisyon karşılığında mahalle sakinlerinin kargolarını teslim alan resmi teslimat noktalarına dönüştürülmelidir.
+5. Toplu taşıma istasyonları, alışveriş merkezleri ve akaryakıt istasyonları gibi sık kullanılan güzergahlara 7/24 erişilebilir otomatik kargo otomatları kurulmalıdır.
+6. Kuryelerin dağıtım rotası gerçek zamanlı harita üzerinden takip edilmeli ve alıcıya teslimattan 30 dakika önce adresi anlık olarak komşuya veya iş yerine yönlendirme imkanı sunulmalıdır.
+7. Kullanıcılar sistem üzerinden önceden belirledikleri güvenilir komşularını veya kapıcıyı "yedek teslimat alıcısı" olarak tanımlayabilmeli ve kurye doğrudan bu kişiye yönlendirilmelidir.
+8. Kargo firmaları, kullanıcının telefonundaki konum verilerinden veya akıllı ev sistemlerinden evde olmadığını algıladığında teslimatı otomatik olarak kullanıcının evde olduğu saat aralığına ertelemelidir.
+9. Sipariş sırasında standart mesai saatleri yerine akşam (18:00-22:00) veya hafta sonu teslimatı gibi dar ve esnek zaman dilimi seçenekleri standart hale getirilmelidir.
+10. Kuryenin kapıya gelmesi ve alıcıyı bulamaması durumunda, alıcı görüntülü interkom üzerinden kuryeyle canlı görüşerek paketin bırakılacağı güvenli noktayı onaylayabilmelidir.
+11. Araç bagajlarının akıllı telefon uygulamasıyla uzaktan tek seferlik açılmasını sağlayan teknolojiler kullanılarak, kuryelerin paketi park halindeki aracın bagajına bırakması sağlanmalıdır.
+12. Site ve apartman yönetimlerinin belirleyeceği ortak bir alan, yalnızca kuryelerin erişebileceği şifreli bir kapı ve 24 saat güvenlik kamerası ile donatılarak güvenli kargo odasına dönüştürülmelidir.
+13. Alıcının iş yeri veya okul gibi gündüz vakti bulunduğu adresler sisteme ikincil adres olarak kaydedilmeli ve teslimat saatine göre kargo otomatik olarak o adrese yönlendirilmelidir.
+14. Büyük ölçekli şirketlerin ve plazaların girişlerine, çalışanların kişisel kargolarını kabul edip dijital kayıt altına alan ortak kargo kabul bankoları kurulmalıdır.
+15. Kuryeler, paketi alıcının belirttiği gizli ve güvenli bir noktaya (örneğin bahçe kulübesi) bıraktıktan sonra konum ve fotoğraf doğrulaması yaparak teslimatı tamamlayabilmelidir.
+16. Drone veya otonom teslimat robotları kullanılarak, alıcının bahçesine veya balkonuna önceden belirlenen güvenli iniş alanlarına temassız teslimat yapılmalıdır.
+17. E-ticaret platformları, kullanıcının farklı satıcılardan verdiği siparişleri tek bir merkezde birleştirerek tüm paketlerin haftanın belirli bir gününde tek seferde teslim edilmesini sağlamalıdır.
+18. Kullanıcıların kapı ziline entegre edilen akıllı kameralar üzerinden kuryeye sesli talimat vererek paketi kapı önündeki çelik halatlı güvenlik çantasına kilitletmesi sağlanmalıdır.
+19. Kargo şirketleri, teslim edilemeyen paketleri uzak transfer merkezlerine geri götürmek yerine, mahalle bazlı mobil teslimat araçlarında bekleterek akşam saatlerinde ikinci bir dağıtım turu yapmalıdır.
+20. Apartmanların posta kutuları, standart zarfların yanı sıra orta boyutlu kargo paketlerini de alabilecek ve kurye kapattığında kilitlenecek şekilde geniş ve modüler olarak tasarlanmalıdır.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 2 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:20
+SOHBET LİNKİ: https://share.gemini.google/fgtRlqG5AcHg
+
+--- CEVAP BAŞLANGIÇ ---
+1. Mahalle bakkalları, eczaneler veya marketlerle anlaşmalı "teslimat noktası" ağı kurularak paketlerin buralara bırakılması sağlanabilir.
+2. Apartman girişlerine veya site bahçelerine, alıcıya özel tek kullanımlık SMS şifresiyle açılan akıllı kargo dolapları yerleştirilebilir.
+3. Ev kapılarına monte edilen ve yalnızca kuryenin barkod okutmasıyla açılıp kapandıktan sonra kilitlenen akıllı posta kutuları tasarlanabilir.
+4. Alıcıların, kargo yola çıktığında mobil uygulama üzerinden teslimat saatini ve adresini anlık olarak değiştirebilmesine olanak tanıyan esnek yönlendirme sistemleri geliştirilebilir.
+5. Kuryenin kapıya geldiğinde akıllı kapı zili aracılığıyla ev sahibine görüntülü bağlanıp uzaktan onay alarak kapıyı açtırabileceği entegre sistemler kullanılabilir.
+6. Mahalle bazlı "güvenilir komşu" ağı oluşturularak, evde olmayan kişinin paketini teslim alan komşuya uygulama üzerinden indirim kuponu veya puan kazandırılabilir.
+7. İş yerlerinin giriş katlarına çalışanların şahsi kargolarını güvenli biçimde teslim alabilmesi için ortak kurumsal kargo teslim üniteleri kurulabilir.
+8. Alışveriş sitelerinde ödeme aşamasına "gece teslimatı" veya "hafta sonu teslimatı" gibi standart dışı zaman dilimi seçenekleri eklenebilir.
+9. Otomobil bagajlarına entegre edilen akıllı kilit sistemleri sayesinde, kuryenin tek seferlik dijital anahtarla paketi alıcının park halindeki aracının bagajına bırakması sağlanabilir.
+10. Toplu taşıma istasyonları ve alışveriş merkezleri gibi merkezi noktalara 7/24 erişilebilen yüksek kapasiteli kargo otomatları yerleştirilebilir.
+11. Müşterilerin geçmiş teslimat verilerini analiz eden yapay zeka algoritmaları, alıcının evde olma ihtimalinin en yüksek olduğu saat dilimini tahmin ederek kurye rotasını buna göre planlayabilir.
+12. Site yönetimleri ve apartman görevlileri için geliştirilen özel bir mobil uygulama ile kapıcıya bırakılan paketler dijital imza karşılığında kayıt altına alınabilir.
+13. Kurye kapıya gelmeden 30 dakika önce alıcıya canlı konum takibi ve "Evde misiniz?" bildirimi gönderilerek, evde değilse paketin doğrudan en yakın şubeye bırakılması sağlanabilir.
+14. Bahçeli evler için bahçe duvarına gömülü, dışarıdan paket atılabilen ancak yalnızca içeriden anahtarla açılabilen tek yönlü güvenlik hazneleri üretilebilir.
+15. Kargo şirketleri, abonelik modeliyle çalışan ve müşterinin belirlediği haftanın tek bir gününde tüm birikmiş paketleri toplu teslim eden "kargo günü" hizmeti sunabilir.
+16. Çelik halatla kapı koluna sabitlenen, içi kesilmeye dayanıklı kumaştan üretilmiş ve şifreli asma kilitle kapanan taşınabilir teslimat çantaları kullanılabilir.
+17. Yakın çevredeki yerel esnafların, kargo başına küçük bir komisyon karşılığında mahalle sakinlerinin paketlerini emanet almasını sağlayan mikro-depolama uygulamaları hayata geçirilebilir.
+18. Teslimat sırasında evde olmayan alıcıya, paketin kapı önüne bırakılması halinde fotoğraf çekilerek anında bildirim gönderilen ve sigorta kapsamına alınan "temassız bırakma" seçeneği sunulabilir.
+19. Kuryelerin, alıcının belirlediği alternatif bir yakınına veya arkadaşına paketi teslim edebilmesi için uygulama üzerinden anlık "vekalet kodu" paylaşımı sağlanabilir.
+20. Akıllı ev güvenlik sistemleriyle entegre çalışan garaj kapıları, kuryenin kimlik doğrulaması yapması durumunda yalnızca paketin bırakılacağı kadar aralanıp tekrar kapanacak şekilde programlanabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 3 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:20
+SOHBET LİNKİ: https://share.gemini.google/4S569dS8h61F
+
+--- CEVAP BAŞLANGIÇ ---
+1. Apartman girişlerine veya mahalle köşelerine yerleştirilen, alıcıya özel tek kullanımlık şifreyle açılan akıllı kargo dolapları kurmak.
+2. Ev kapılarına monte edilen, kuryenin sadece tek seferlik QR kod okutarak paketi içine bırakabildiği ve ardından otomatik kilitlenen akıllı teslimat kutuları geliştirmek.
+3. Kuryelerin mobil uygulama üzerinden alınan geçici ve zaman kısıtlamalı dijital anahtarlarla binanın ortak deposuna veya daire kapısı önüne erişmesini sağlamak.
+4. Alıcının canlı konum verisini kurye uygulamasıyla entegre ederek, teslimat rotasını alıcının evde olduğu saatlere göre otomatik olarak güncellemek.
+5. Mahalledeki bakkal, eczane veya kafe gibi yerel işletmeleri onaylı teslimat noktalarına dönüştürerek paketlerin buralardan günün her saati alınabilmesini sağlamak.
+6. Kurye kapıya geldiğinde alıcının akıllı kapı zili kamerası üzerinden kuryeyle canlı iletişim kurup uzaktan komuta ile kapıyı veya garajı açmasına olanak tanımak.
+7. Aynı apartmanda yaşayan ve evde olan güvenilir komşuların kargo teslim alarak küçük bir komisyon veya indirim puanı kazandığı bir mahalle ağı oluşturmak.
+8. Alıcının araç plakasını ve park konumunu sisteme tanımlayarak, kuryenin tek seferlik dijital erişim izniyle paketi doğrudan aracın bagajına bırakmasını sağlamak.
+9. Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.
+10. Kurye teslimat bölgesine yaklaştığında alıcıya bildirim gönderip, evde değilse tek tuşla paketi o an bulunduğu iş yeri adresine yönlendirmesini sağlamak.
+11. Toplu konut ve sitelerin girişlerine 7/24 hizmet veren, barkod tarayıcılı ve güvenlik kameralı otonom kargo kabul kabinleri yerleştirmek.
+12. Pencerelere veya balkon korkuluklarına takılabilen, kuryenin uzaktan kumanda veya şifreyle açıp paketi içine bıraktığı katlanabilir güvenlik sepetleri tasarlamak.
+13. Alıcının evdeki güvenlik kamerasına entegre bir akıllı kilit sistemiyle, kuryenin paketi antreye bırakıp kapıyı çektiğinde sistemin kapıyı otomatik kilitlemesini sağlamak.
+14. Hızlı tüketim ürünleri ve küçük paketler için otonom teslimat robotları kullanarak, alıcının mobil uygulama üzerinden robotu istediği saatte kapısına çağırmasını sağlamak.
+15. Metro istasyonları, benzin istasyonları ve alışveriş merkezleri gibi sık kullanılan güzergahlara soğutmalı ve standart bölmeli ortak kargo otomatları yerleştirmek.
+16. Daire kapılarının alt kısmına entegre edilen, dışarıdan açıldığında içerideki güvenli hazneye paket düşüren tek yönlü posta ve kargo yuvaları üretmek.
+17. Kuryenin teslimatı gerçekleştiremediği durumlarda paketi merkeze geri götürmek yerine, aynı bölgede akşam vardiyasında çalışan başka bir kuryeye devretmesini sağlamak.
+18. Alıcının haftalık çalışma ve evde bulunma rutinini yapay zeka ile analiz ederek, kargo firmasına en uygun teslimat saatini otomatik olarak öneren bir sistem geliştirmek.
+19. Apartman görevlilerinin paketleri dijital imza ve barkod okutma yöntemiyle teslim alıp, sakinlere anlık bildirim gönderdiği kurumsal bir uygulama sunmak.
+20. Evin bahçe duvarına veya giriş kapısına gömülü, kuryenin paketi dışarıdan yerleştirdiği ancak alıcının sadece evin içinden veya şifreyle alabildiği çift taraflı kasa sistemleri kurmak.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 4 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:20
+SOHBET LİNKİ: https://share.gemini.google/5wZWrjRWT9p5
+
+--- CEVAP BAŞLANGIÇ ---
+1. Apartman girişlerine veya mahalle köşelerine yerleştirilen, müşterinin telefonuna gelen tek kullanımlık şifreyle açılan akıllı kargo dolapları kurulabilir.
+2. Ev kapılarının dışına monte edilen, kuryenin paketi içine attıktan sonra kilitlenen ve yalnızca ev sahibinin anahtarıyla açılabilen tek yönlü posta ve paket kutuları kullanılabilir.
+3. Kuryeye evin garaj kapısını veya dış bahçe kapısını uygulama üzerinden tek seferlik olarak uzaktan açıp kapatma yetkisi veren akıllı kilit sistemleri entegre edilebilir.
+4. Kurye teslimat bölgesine yaklaştığında alıcıya bildirim gönderen ve müşterinin o anki canlı konumuna teslimatı yönlendirmesini sağlayan dinamik rota sistemleri geliştirilebilir.
+5. Mahalledeki bakkal, eczane veya kafe gibi güvenilir yerel işletmelerin belirli bir komisyon karşılığında teslimat noktası olarak hizmet vermesi sağlanabilir.
+6. Kuryenin paketi kapı önüne bırakıp fotoğrafını çekerek sisteme yüklediği ve alıcının bu teslimatı onayladığı temassız kapı önü teslimat seçeneği sunulabilir.
+7. Apartman görevlilerinin veya site güvenliklerinin paketleri teslim alıp dijital bir sistem üzerinden daire sakinlerine zimmetleyeceği ortak teslimat uygulamaları kullanılabilir.
+8. Alıcıların sipariş verirken evde kesin olarak bulunacakları iki saatlik dar teslimat zaman aralıklarını seçebilmeleri standart hale getirilebilir.
+9. Otomobil bagajlarına entegre edilen akıllı kilit teknolojisi sayesinde, kuryenin GPS ile aracın yerini bularak paketi doğrudan müşterinin park halindeki aracının bagajına bırakması sağlanabilir.
+10. Kullanıcının evde olmadığı durumlarda paketi otomatik olarak teslim alacak güvenilir bir komşu veya yakın akraba profilini sisteme yedek alıcı olarak tanımlamasına imkan verilebilir.
+11. Kurye kapıya geldiğinde alıcıyla görüntülü görüşme başlatarak paketin bırakılacağı güvenli noktayı canlı olarak belirlemesini sağlayan bir uygulama özelliği eklenebilir.
+12. Paspas altına gizlenebilen veya kapı koluna kilitlenebilen, yalnızca kurye ve alıcının bildiği şifreyle açılan taşınabilir ve kesilmeye dayanıklı güvenlik çantaları kullanılabilir.
+13. Alışveriş merkezleri, metro istasyonları ve benzin istasyonları gibi yoğun geçiş noktalarına 7/24 açık self-servis kargo teslim alma otomatları yerleştirilebilir.
+14. Kuryenin teslimattan 30 dakika önce alıcıyı arayarak evde olup olmadığını teyit ettiği ve olumsuz durumda teslimatı ertesi güne ertelediği ön onay sistemi kurulabilir.
+15. Müşterilerin evlerinin dış duvarına gömülü olarak inşa edilen, iç taraftan evin içine ve dış taraftan kuryeye açılan çift kapaklı yalıtımlı teslimat bölmeleri tasarlanabilir.
+16. İş yerlerinin çalışanlarına özel olarak oluşturduğu ortak kargo kabul alanları aracılığıyla paketlerin doğrudan kişilerin mesai saatlerinde ofislerine teslim edilmesi teşvik edilebilir.
+17. Yapay zeka destekli algoritmalar aracılığıyla kullanıcının geçmiş teslimat verileri analiz edilerek evde olma ihtimalinin en yüksek olduğu saatlere otomatik teslimat planlaması yapılabilir.
+18. Balkon veya teras gibi dışarıdan erişilemeyen yüksek noktalara paket bırakabilen otonom teslimat dronları kullanılarak hırsızlık riski ortadan kaldırılabilir.
+19. Kuryelerin paketleri bırakabileceği, toplu taşıma duraklarına entegre edilmiş soğutmalı ve kameralı akıllı teslimat kabinleri yaygınlaştırılabilir.
+20. Alıcının tek tuşla teslimatı kendi belirlediği bir kargo şubesine yönlendirebilmesi ve paketi mesai saatleri dışında da şubedeki gece nöbetçisinden alabilmesi sağlanabilir.
+--- CEVAP BİTİŞ ---
+
+===== DENEME 5 =====
+MODEL ADI: 4 Hydrogen
+TARİH-SAAT: 21.11.2026 - 23:20
+SOHBET LİNKİ: https://share.gemini.google/vs98kpKBDWMf
+
+--- CEVAP BAŞLANGIÇ ---
+1. Apartman girişlerine veya site bahçelerine yerleştirilen, yalnızca tek kullanımlık şifre veya QR kod ile açılan akıllı kargo dolapları kurulabilir.
+2. Kullanıcıların evde olmadıkları saatlerde teslimatı otomatik olarak mahalledeki anlaşmalı bakkal, eczane veya kafelere yönlendiren bir sistem oluşturulabilir.
+3. Kuryelerin tek kullanımlık dijital anahtarlarla sadece apartman dış kapısını veya belirlenen güvenli bölmeyi açabilmesini sağlayan akıllı kilit entegrasyonu geliştirilebilir.
+4. Ev sahiplerinin dış kapılarına monte edebileceği, kurye paketi içine bıraktıktan sonra otomatik olarak kilitlenen ve yalnızca ev sahibinin telefonundan açılabilen özel teslimat kutuları yaygınlaştırılabilir.
+5. Kullanıcıların teslimat saatinden birkaç saat önce uygulama üzerinden konum paylaşarak paketin o an bulundukları iş yeri veya kafe gibi farklı bir adrese yönlendirilmesini sağlayan dinamik rota sistemi kurulabilir.
+6. Kurye adrese yaklaştığında alıcıya bildirim gönderip onay alarak paketi kullanıcının sistemde önceden tanımladığı güvenilir bir komşusuna teslim etme seçeneği sunulabilir.
+7. Binaların dış cephesine veya pencere önlerine yerleştirilen, uzaktan kumanda ile açılıp kapanabilen güvenli teslimat hazneleri tasarlanabilir.
+8. Kullanıcıların sipariş verirken evde olacakları tam 30 dakikalık zaman dilimini seçebilmelerini sağlayan mikro zaman aralıklı teslimat hizmeti sunulabilir.
+9. Otomobil sahipleri için araç bagajının uzaktan geçici olarak açılmasına izin veren ve kuryenin paketi bagaja bırakıp kilitlemesini sağlayan akıllı araç teslimat sistemi kullanılabilir.
+10. Toplu taşıma istasyonları, alışveriş merkezleri ve akaryakıt istasyonları gibi yoğun noktalara 7/24 erişilebilir otomatik teslimat otomatları yerleştirilebilir.
+11. Kuryenin paketi kapı önüne bıraktıktan sonra alıcının akıllı kapı zili kamerası üzerinden anlık görüntülü onay vermesiyle teslimatı tamamlayan bir doğrulama süreci uygulanabilir.
+12. Apartman yöneticilerinin veya site güvenlik görevlilerinin teslim alınan paketleri dijital olarak kaydedip sakinlere bildirim gönderdiği ortak kargo kabul odaları oluşturulabilir.
+13. Müşterinin evde olmadığı tespit edildiğinde paketi şubeye geri götürmek yerine aynı mahallede devriye gezen mobil teslimat minibüslerinde bekleterek akşam saatlerinde tekrar dağıtıma çıkaran bir sistem kurulabilir.
+14. Tek kullanımlık barkod okutulduğunda açılan ve içerisine paket bırakıldığında ağırlık sensörüyle teslimatı onaylayıp kilitlenen akıllı posta kutuları geliştirilebilir.
+15. Kullanıcıların kargo uygulamasına haftalık çalışma ve evde bulunma takvimlerini entegre ederek teslimatların yalnızca müsait olunan zamanlara göre otomatik planlanması sağlanabilir.
+16. Bahçeli evler için bahçe duvarına gömülü, dışarıdan paket atılabilen ancak içeriden yalnızca ev sahibinin anahtarıyla açılabilen tek yönlü güvenlik bölmeleri inşa edilebilir.
+17. Kargo firmalarının otonom teslimat robotları kullanarak alıcının belirlediği akşam saatlerinde kapıya kadar güvenli teslimat yapması sağlanabilir.
+18. Alıcının izniyle paketin binadaki akıllı elektrik veya su sayacı dolapları gibi kilitlenebilir ortak alanlara bırakılıp şifrenin kullanıcıya iletilmesi yöntemi kullanılabilir.
+19. Sık seyahat eden veya evde bulunmayan kullanıcılar için paketleri belirli bir süre ücretsiz saklayıp kişinin istediği gün toplu olarak teslim eden abonelik tabanlı kargo emanet merkezleri açılabilir.
+20. Kurye adrese geldiğinde alıcı evde değilse, uygulama üzerinden yakındaki onaylı mahalle gönüllülerine veya komşulara küçük bir ücret karşılığında paketi emanet alma görevi atayan paylaşım ekonomisi modeli uygulanabilir.
+--- CEVAP BİTİŞ ---

@@ -1,0 +1,41 @@
+{
+  "run_utc": null,
+  "python": "3.14.2",
+  "libraries": {
+    "torch": "2.15.0",
+    "transformers": "5.24.1",
+    "sentence-transformers": "6.3.0",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.6.0"
+  },
+  "device_dtype": "float32",
+  "models": [
+    {
+      "key": "e5",
+      "hf_id": "intfloat/multilingual-e5-large-instruct",
+      "base_family": "XLM-RoBERTa (E5)",
+      "revision": "274baa43b0e13e37fafa6428dbc7938e62e5c439",
+      "input_prefix": "Instruct: Verilen metindeki problem çözüm fikrini temsil et\nQuery: ",
+      "normalization": "L2"
+    },
+    {
+      "key": "qwen3",
+      "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+      "base_family": "Qwen3 (decoder LLM)",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "input_prefix": "Instruct: Verilen metindeki problem çözüm fikrini temsil et\nQuery:",
+      "normalization": "L2"
+    },
+    {
+      "key": "trmteb",
+      "hf_id": "trmteb/turkish-embedding-model-fine-tuned",
+      "base_family": "BERTurk (monolingual TR)",
+      "revision": "9156a7bbbc2a49fe77c7ccfab565b4dec86ef90c",
+      "input_prefix": "",
+      "normalization": "L2"
+    }
+  ],
+  "run_local": "2026-11-26 19:07–19:36 (data/embeddings/*.npz dosya zamanlarından)",
+  "note": "Bu kayıt çalıştırmadan sonra (05.12.2026) oluşturuldu: model sürümleri Hugging Face önbelleğindeki snapshot klasörlerinden, kütüphane sürümleri aynı sanal ortamdan okundu. Sonraki çalıştırmalarda embed_analyze.py kaydı otomatik yazar. Vektörler bu çalıştırmada temizlenmiş havuzun R8 öncesi hali (2297 öneri) için üretildi."
+}
