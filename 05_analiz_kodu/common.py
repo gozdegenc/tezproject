@@ -30,7 +30,7 @@ def parse_numbered_list(text):
             continue
         m = _ITEM.match(line)
         if m:
-            items.append(m.group(1).strip().strip('"').strip())
+            items.append(m.group(1).strip())  # tırnaklar burada silinmez; dış tırnak R1'de yalnızca çiftse kaldırılır
         elif items:  # önceki maddenin devamı (çok satırlı madde)
             items[-1] = items[-1] + " " + line.strip()
         else:

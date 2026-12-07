@@ -1,0 +1,112 @@
+Aşağıda bir problem ve bu problem için yazılmış çözüm önerileri var. Her öneriyi beş boyutta 1–7 arasında puanla.
+
+1. ilgililik: Öneri bu problemi ne kadar doğrudan hedefliyor? (1 = problemle ilgisiz, 7 = doğrudan problemi hedefliyor)
+2. kalite: Uygulanırsa problemi azaltmada ne kadar etkili olur? (1 = hiç etkili olmaz, 7 = çok etkili olur)
+3. uygulanabilirlik: Gerçekleştirmek ne kadar kolay? Maliyet, teknoloji ve çaba açısından düşün. (1 = gerçekleştirmesi çok zor, 7 = kolayca uygulanabilir)
+4. somutluk: Ne yapılacağı ne kadar somut ve ayrıntılı tarif edilmiş? (1 = genel ve soyut, 7 = somut ve ayrıntılı)
+5. ton: Önerinin duygusal tonu nasıl? (1 = olumsuz, uyarıcı veya cezalandırıcı; 4 = nötr; 7 = olumlu, teşvik edici)
+
+Kurallar:
+- Her öneriyi diğerlerinden bağımsız puanla. Önerilerin sırası rastgeledir.
+- Her öneri için tek satır yaz: kod;ilgililik;kalite;uygulanabilirlik;somutluk;ton
+- Örnek satır: T1-007;6;5;4;5;4
+- Başka hiçbir açıklama yazma. Listedeki bütün önerileri puanla.
+
+Problem: Bir evde, yenilebilir durumdaki yiyeceklerin unutulması veya zamanında tüketilmemesi nedeniyle çöpe atılması sorununu düşünün. İnsanların satın aldıkları yiyecekleri daha verimli kullanmasını ve gıda israfını azaltmasını sağlayacak çözümler üretin.
+
+Öneriler (95 adet):
+T1-096: Evde yaşayan kişi sayısına göre yemeklerde kullanılacak malzeme miktarlarını hesaplayan bir uygulama geliştirilebilir.
+T1-097: Telefonunuza, tarihi yaklaşan ürünleri hatırlatan haftalık bir alarm kurun.
+T1-098: Tek seferde çok büyük boy ambalajlı ürünler almak yerine, hanenin tüketim hızına uygun porsiyonları tercih edin.
+T1-099: Açılan paketlerin ve hazırlanan yemeklerin üzerine açılış ya da pişirme tarihini yazan etiketler yapıştırın.
+T1-100: Buzdolabı kapağına, içerideki ürünlerin ve tarihlerinin yazılı olduğu silinebilir bir envanter panosu asın.
+T1-101: Yakın zamanda tüketilmeyecek ve dondurulmaya uygun yiyeceklerin dondurucuya kaldırılmasını hatırlatan bir sistem oluşturulabilir.
+T1-102: Haftanın belirli bir günü, yeni yemek hazırlamak yerine evdeki kalan yiyeceklerin tüketilmesine ayrılabilir.
+T1-103: Yemek porsiyonlarını evdeki kişi sayısına ve iştah durumuna göre daha küçük ölçülerde hazırlayarak tabakta artık kalmasını önleyin.
+T1-104: Saklama ömrünü uzatmak için meyve ve sebzeleri türlerine uygun koşullarda (nem, sıcaklık, ayrı çekmece) muhafaza edin.
+T1-105: Haftalık alışverişe çıkmadan önce mevcut malzemelere göre bir yemek planı yapın ve yalnızca eksiklerin listesini hazırlayın.
+T1-106: Evdeki mevcut yiyecekleri kayıt altında tutarak gereksiz ürün alımını engelleyen dijital alışveriş listeleri oluşturulabilir.
+T1-107: Evdeki mevcut yiyecekleri dikkate alarak yalnızca ihtiyaç duyulan ürünleri listeleyen bir uygulama kullanılabilir.
+T1-108: Çabuk bozulan ürünleri büyük paketler yerine az miktarda ve daha sık satın alın.
+T1-109: Market alışverişine çıkmadan önce buzdolabı ve kilerin fotoğrafını çekerek eldeki mevcut malzemeleri kontrol edin.
+T1-110: Haftanın bir gününü, evde kalan malzemelerle yemek yapılan "artık günü" olarak belirleyin.
+T1-111: Fazla pişen yemekleri porsiyonlara bölüp dondurucuda saklayın ve kaplara tarih yazın.
+T1-112: İçindeki ürünleri kamerayla tanıyıp telefona envanter listesi gönderen akıllı buzdolabı sistemleri kullanın.
+T1-113: Kurumaya başlayan ekmekleri galeta unu veya kruton haline getirerek farklı yemeklerde değerlendirin.
+T1-114: Market alışverişine çıkmadan önce evdeki yiyeceklerin kontrol edilmesi alışkanlık hâline getirilebilir.
+T1-115: Yumuşamaya başlayan sebze ve meyveleri çöpe atmak yerine çorba, püre, smoothie veya sos yapımında değerlendirin.
+T1-116: Barkod okutarak ürünleri kaydeden ve son tüketim tarihi yaklaşınca bildirim gönderen bir mobil uygulama kullanın.
+T1-117: Olgunlaşmış meyveleri smoothie, reçel ya da kek yapımında kullanın.
+T1-118: Buzdolabında kısa sürede tüketilmesi gereken yiyecekler için özel bir raf oluşturulabilir.
+T1-119: Meyve, sebze ve diğer yiyeceklerin daha uzun süre taze kalabilmesi için uygun saklama koşullarını öneren dijital bir rehber geliştirilebilir.
+T1-120: Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.
+T1-121: Meyve ve sebzeleri birbirini olgunlaştırıp çürütmemeleri için etilen gazı yayanlar (elma, muz gibi) ve hassas olanlar şeklinde ayrı bölmelerde saklayın.
+T1-122: Hızla yumuşamaya başlayan meyveleri smoothie, komposto veya kek yapımında kullanarak değerlendirin.
+T1-123: Solmaya yüz tutmuş sebzeleri değerlendirmek için sebze suyu, türlü, omlet veya fırında mücver tariflerine yönelin.
+T1-124: Kullanıcıların sesli komutlarla evdeki yiyecekleri sorgulayabildiği bir dijital asistan geliştirilebilir.
+T1-125: Yeni alınan ürünleri rafın arkasına, eskileri öne yerleştirin; böylece önce eskiler tüketilir.
+T1-126: Yeşillikleri kağıt havluya sararak saklama kaplarına koyun ve nem dengesini koruyarak ömürlerini uzatın.
+T1-127: Şeffaf saklama kapları kullanarak içeride ne olduğunun bir bakışta görünmesini sağlayın.
+T1-128: Buzdolabında "Önce Beni Ye" etiketi taşıyan özel bir raf ayırarak son kullanma tarihi yaklaşan ürünleri görünür kılın.
+T1-129: "Son tüketim tarihi" ile "tavsiye edilen tüketim tarihi" arasındaki farkı öğrenip hâlâ yenebilir olan ürünleri atmayın.
+T1-130: Evde bulunan malzemeleri analiz ederek bu malzemelerle hazırlanabilecek yemek tarifleri öneren bir uygulama geliştirilebilir.
+T1-131: Buzdolabının kapağına, içerideki yiyecekleri ve son tüketim tarihlerini gösteren silinebilir bir tablo asın.
+T1-132: Yeni alınan ürünleri arkaya, eskileri öne koyarak "ilk giren ilk çıkar" düzenini uygulayın.
+T1-133: Gıda envanteri takibi yapan mobil uygulamaları kullanarak ürünlerin son kullanma tarihleri yaklaştığında telefonunuza bildirim gelmesini sağlayın.
+T1-134: Önceki tüketim verilerine göre her üründen ne kadar satın alınması gerektiğini tahmin eden bir uygulama oluşturulabilir.
+T1-135: Evde bulunan malzemelere göre haftalık yemek planı hazırlanarak gereksiz alışveriş önlenebilir.
+T1-136: Ürün ambalajlarındaki "Tavsiye Edilen Tüketim Tarihi" (TETT) ile "Son Tüketim Tarihi" (STT) kavramları arasındaki farkı öğrenip TETT'si geçen ürünleri hemen atmayın.
+T1-137: Paketli ürünleri kiler veya buzdolabına yerleştirirken yeni alınanları arkaya, eskileri öne koyun.
+T1-138: Taze sebzelerin ömrünü uzatmak için saklama kaplarının tabanına fazla nemi emecek bir kat kağıt havlu serin.
+T1-139: Marketten alınan yiyeceklerin barkodları okutularak evdeki dijital gıda listesine hızlıca eklenmesi sağlanabilir.
+T1-140: Bayatlayan ekmeği galeta unu, kruton ya da ekmek tatlısına dönüştürün.
+T1-141: Toplu alım indirimlerine ancak ürünü gerçekten tüketebilecekseniz katılın.
+T1-142: Satın alınan yiyecekler barkodları okutularak dijital bir envanter sistemine eklenebilir.
+T1-143: Çöpe atılan yiyeceklerin parasal değerini hesaplayan bir uygulama ile kullanıcıların israf konusunda farkındalığı artırılabilir.
+T1-144: Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.
+T1-145: Kalan malzemeleri girince tarif öneren uygulama veya siteleri kullanın.
+T1-146: Evde bulunan malzemeler dikkate alınarak haftalık yemek listeleri hazırlanabilir.
+T1-147: Evdeki diğer bireylerle akşam yemeği planlarını günlük olarak paylaşarak fazladan yemek pişirilmesinin veya alınan gıdaların unutulmasının önüne geçin.
+T1-148: Saklama kaplarına, yiyeceğin hazırlandığı tarihi yazan etiketler yapıştırın.
+T1-149: Etilen gazı salgılayan elma ve muz gibi meyveleri, bu gaza duyarlı yapraklı sebzelerden ayrı bölmelerde depolayın.
+T1-150: Önceki öğünlerden kalan yemekleri farklı tariflere dönüştüren bir mobil uygulama geliştirilebilir.
+T1-151: Özellikle çabuk bozulan yiyecekler, hane halkının tüketim miktarına uygun küçük paketlerde satın alınabilir.
+T1-152: Yiyeceklere yerleştirilen QR kodlar sayesinde ürünlerin satın alınma ve açılma tarihleri dijital ortamda takip edilebilir.
+T1-153: Bayatlamaya yüz tutmuş ekmekleri dilimleyip dondurucuya atın veya kurutup galeta unu ve kruton haline getirin.
+T1-154: Buzdolabı sıcaklığını ideal seviye olan 4°C'de sabit tutarak gıdaların beklenenden erken bozulmasının önüne geçin.
+T1-155: Yakın zamanda tüketilemeyecek uygun yiyecekler, bozulmadan önce porsiyonlara ayrılarak dondurulabilir.
+T1-156: Evde bulunan malzemeleri kullanarak hazırlanabilecek yemek tariflerini öneren bir yapay zekâ sistemi geliştirilebilir.
+T1-157: Hangi yiyeceklerin sıklıkla çöpe atıldığını analiz ederek gelecekteki alışveriş miktarlarını öneren bir sistem geliştirilebilir.
+T1-158: Eldeki malzemeleri girince bunlarla yapılabilecek tarifleri öneren bir uygulamadan yararlanın.
+T1-159: Pişirilen yemek miktarını hane halkının gerçek tüketimine göre ölçüp ayarlayın.
+T1-160: Artan yemekleri ertesi gün farklı bir yemeğe dönüştürmeyi (örneğin pilavdan köfte) alışkanlık haline getirin.
+T1-161: Açık kalan paketlerin ve saklama kaplarının üzerine açılış veya son tüketim tarihini yazan silinebilir etiketler yapıştırın.
+T1-162: Tüketemeyeceğiniz kadar fazla aldığınız taze gıdaları bozulmadan önce komşularınızla paylaşın veya gıda paylaşım uygulamalarına ekleyin.
+T1-163: Çöpe atılan yiyeceklerin miktarını ve tahmini maliyetini gösteren haftalık raporlama sistemi hazırlanabilir.
+T1-164: Yumuşamaya başlayan meyveleri smoothie, reçel, komposto veya kek yapımında kullanarak israfı önleyin.
+T1-165: Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.
+T1-166: Yiyeceklerin türüne göre en uygun saklama koşullarını öneren dijital bir rehber hazırlanabilir.
+T1-167: Buzdolabı kapısına bir beyaz tahta asıp içerideki ürünleri ve tarihlerini yazın.
+T1-168: Haftalık yemek planı yapın ve alışverişi bu plana göre sınırlandırın.
+T1-169: Dondurucuya konulan yiyeceklerin isimlerini ve saklama tarihlerini kaydeden dijital bir liste oluşturulabilir.
+T1-170: Akıllı ev asistanlarının, tüketilmesi gereken yiyecekleri belirli aralıklarla sesli olarak hatırlatması sağlanabilir.
+T1-171: Önceki öğünlerden kalan yemekleri farklı yemeklere dönüştüren tarifler sunan bir platform geliştirilebilir.
+T1-172: Haftalık yemek planı yaparak satın alacağınız tüm malzemelerin hangi öğünlerde kullanılacağını önceden belirleyin.
+T1-173: Buzdolabı kapağına küçük bir yazı tahtası asın ve içinde bozulmaya yakın olan yiyecekleri buraya not edin.
+T1-174: Her yiyeceği doğru yerde ve doğru kapta saklamayı öğrenin; örneğin yeşillikleri nemli bir beze sarıp saklayın.
+T1-175: Pişirdiğiniz yemekleri porsiyonluk kaplara bölerek hem fazla tüketimi hem de tencere dibinde kalıp unutulan yemekleri azaltın.
+T1-176: Bir ay boyunca çöpe atılan yiyecekleri not ederek en çok hangi ürünlerin israf edildiğini tespit edin ve alışverişinizi buna göre düzenleyin.
+T1-177: Tüketilemeyecek durumdaki fazla yiyeceklerin komşularla paylaşılmasını sağlayan mahalle tabanlı bir uygulama oluşturulabilir.
+T1-178: İçerisindeki yiyeceğin saklama tarihini gösteren dijital ekranlı saklama kapları kullanılabilir.
+T1-179: Tek seferde bitirilemeyecek büyük paketli ürünler yerine açık satılan veya küçük gramajlı ambalajları tercih edin.
+T1-180: Markete gitmeden önce evde bulunan yiyeceklerin fotoğrafı çekilerek gereksiz ürün alımı önlenebilir.
+T1-181: Yeşillikleri yıkayıp iyice kuruladıktan sonra nemli bir bez veya kağıt havluya sararak buzdolabının sebzelik gözünde saklayın.
+T1-182: Yemek servisi yaparken tabaklara az miktarda yemek koyun; doymayan kişilerin sonradan ekleme yapmasını sağlayarak tabakta artık kalmasını önleyin.
+T1-183: Bozulmaya yüz tutan meyveleri dilimleyip dondurun, sonra smoothie ya da tatlılarda kullanın.
+T1-184: Yakın zamanda tüketilmesi gereken yiyecekler için telefonlara günlük hatırlatmalar gönderilebilir.
+T1-185: Tek seferde tüketemeyeceğiniz ekmekleri dilimleyip buzdolabı poşetinde dondurun ve ihtiyaç duydukça kızartma makinesinde çözdürün.
+T1-186: Artan yemekleri tek porsiyonluk kaplara bölüp ertesi günün öğle yemeği olarak ayırın.
+T1-187: Sebze ve meyveleri yıkamadan saklayın, çünkü nem küflenme ve çürüme sürecini hızlandırarak gıdaların ömrünü kısaltır.
+T1-188: Marketlerde tek kişilik veya küçük ailelere uygun porsiyonlarda gıda ürünleri sunulabilir.
+T1-189: Son kullanma tarihi ile tavsiye edilen tüketim tarihi arasındaki farkı öğrenerek tarihi geçmiş ama hala taze olan kuru gıdaları çöpe atmayın.
+T1-190: Buzdolabının içine yerleştirilen bir kamera ile mevcut yiyecekler görüntülenerek unutulan ürünler kullanıcıya hatırlatılabilir.

@@ -1,0 +1,535 @@
+scale: katilim
+- Kesinlikle katılmıyorum
+- Katılmıyorum
+- Kısmen katılmıyorum
+- Kararsızım
+- Kısmen katılıyorum
+- Katılıyorum
+- Kesinlikle katılıyorum
+
+scale: ilgi
+- 1 (Problemle ilgisiz)
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7 (Doğrudan problemi hedefliyor)
+
+scale: kalite
+- 1 (Hiç etkili olmaz)
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7 (Çok etkili olur)
+
+scale: uygula
+- 1 (Gerçekleştirmesi çok zor)
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7 (Kolayca uygulanabilir)
+
+scale: somut
+- 1 (Genel ve soyut)
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7 (Somut ve ayrıntılı)
+
+scale: anlasilir
+- 1 (Çok zor anlaşılıyor)
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7 (Çok kolay anlaşılıyor)
+
+scale: ton
+- 1 (Olumsuz, uyarıcı veya cezalandırıcı)
+- 2
+- 3
+- 4 (Nötr)
+- 5
+- 6
+- 7 (Olumlu, teşvik edici)
+
+l: bilgi
+t: info
+q: <b>Öneri değerlendirme çalışması</b><br><br>Bu çalışmada günlük hayattan bazı problemler ve bu problemler için yazılmış çözüm önerileri göreceksiniz. Sizden önerileri ve öneri gruplarını değerlendirmenizi istiyoruz. Çalışma yaklaşık 20–25 dakika sürer. Katılım gönüllüdür, istediğiniz zaman ayrılabilirsiniz. Yanıtlarınız anonim olarak kaydedilir ve yalnızca bilimsel amaçla kullanılır.
+
+l: onam
+t: radio
+q: Çalışmaya katılmayı kabul ediyor musunuz?
+- Evet, katılmak istiyorum
+- Hayır
+
+l: uygunluk
+t: radio
+q: Daha önce bu araştırmanın ana deneyine katıldınız mı?
+- Hayır
+- Evet
+
+l: anadil
+t: radio
+q: Ana diliniz Türkçe mi?
+- Evet
+- Hayır
+
+l: yas
+t: textline
+q: Yaşınız:
+- {min=18,max=99}
+
+l: yonerge
+t: info
+q: Şimdi 8 sayfa göreceksiniz. Her sayfada bir problem ve bu problem için yazılmış <b>üç öneri</b> var. Önce üç öneriyi bir grup olarak, sonra her öneriyi tek tek değerlendirin. Doğru ya da yanlış cevap yoktur; ilk izleniminiz bizim için yeterli.
+
+l: olcutler
+t: info
+q: <b>Değerlendirme ölçütleri</b><br><br>Her öneriyi aşağıdaki ölçütlere göre 1–7 arasında puanlayacaksınız. Her ölçütü diğerlerinden bağımsız düşünün: örneğin bir öneri çok etkili ama uygulaması zor olabilir. Bu açıklamalar her sorunun altında da yer alıyor.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.<br><br><b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.<br><br><b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.<br><br><b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.<br><br><b>Bu öneri ne kadar kolay anlaşılıyor?</b><br>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.<br><br><b>Bu önerinin duygusal tonu nasıl?</b><br>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.
+
+random: begin
+page: begin
+
+l: s1_cesit
+t: scale katilim
+q: <b>Problem:</b> Bir evde, yenilebilir durumdaki yiyeceklerin unutulması veya zamanında tüketilmemesi nedeniyle çöpe atılması sorununu düşünün. İnsanların satın aldıkları yiyecekleri daha verimli kullanmasını ve gıda israfını azaltmasını sağlayacak çözümler üretin.<br><br><b>Öneri 1:</b> Evde hâlihazırda bulunan ürünleri dikkate alarak gereksiz satın almaları önleyen bir alışveriş listesi sistemi geliştirilebilir.<br><b>Öneri 2:</b> Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.<br><b>Öneri 3:</b> Market alışverişine çıkmadan önce buzdolabının fotoğrafını çekerek evde zaten var olan ürünleri tekrar satın almayı önleyin.<br><br><b>Bu üç öneriyi bir grup olarak düşünün.</b> Önerilerin iyi olup olmadığını değil, birbirine ne kadar benzediğini ya da birbirinden ne kadar farklı olduğunu değerlendirin. Her ifadeye ne ölçüde katıldığınızı işaretleyin:
+- Bu üç öneri birbirinden farklı çözüm yolları sunuyor.
+- Bu üç öneri temelde aynı fikrin çeşitlemeleri.
+- Bu üç öneri problemin farklı yönlerine odaklanıyor.
+- Dikkat kontrolü: bu satırda lütfen "Katılmıyorum" seçeneğini işaretleyin.
+
+l: s1_ilgi
+t: scale ilgi
+q: <b>Problem:</b> Bir evde, yenilebilir durumdaki yiyeceklerin unutulması veya zamanında tüketilmemesi nedeniyle çöpe atılması sorununu düşünün. İnsanların satın aldıkları yiyecekleri daha verimli kullanmasını ve gıda israfını azaltmasını sağlayacak çözümler üretin.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br><i>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.</i>
+- Evde hâlihazırda bulunan ürünleri dikkate alarak gereksiz satın almaları önleyen bir alışveriş listesi sistemi geliştirilebilir.
+- Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.
+- Market alışverişine çıkmadan önce buzdolabının fotoğrafını çekerek evde zaten var olan ürünleri tekrar satın almayı önleyin.
+
+l: s1_kalite
+t: scale kalite
+q: <b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br><i>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.</i>
+- Evde hâlihazırda bulunan ürünleri dikkate alarak gereksiz satın almaları önleyen bir alışveriş listesi sistemi geliştirilebilir.
+- Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.
+- Market alışverişine çıkmadan önce buzdolabının fotoğrafını çekerek evde zaten var olan ürünleri tekrar satın almayı önleyin.
+
+l: s1_uygula
+t: scale uygula
+q: <b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br><i>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.</i>
+- Evde hâlihazırda bulunan ürünleri dikkate alarak gereksiz satın almaları önleyen bir alışveriş listesi sistemi geliştirilebilir.
+- Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.
+- Market alışverişine çıkmadan önce buzdolabının fotoğrafını çekerek evde zaten var olan ürünleri tekrar satın almayı önleyin.
+
+l: s1_somut
+t: scale somut
+q: <b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br><i>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.</i>
+- Evde hâlihazırda bulunan ürünleri dikkate alarak gereksiz satın almaları önleyen bir alışveriş listesi sistemi geliştirilebilir.
+- Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.
+- Market alışverişine çıkmadan önce buzdolabının fotoğrafını çekerek evde zaten var olan ürünleri tekrar satın almayı önleyin.
+
+l: s1_anlasilir
+t: scale anlasilir
+q: <b>Bu öneri ne kadar kolay anlaşılıyor?</b><br><i>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.</i>
+- Evde hâlihazırda bulunan ürünleri dikkate alarak gereksiz satın almaları önleyen bir alışveriş listesi sistemi geliştirilebilir.
+- Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.
+- Market alışverişine çıkmadan önce buzdolabının fotoğrafını çekerek evde zaten var olan ürünleri tekrar satın almayı önleyin.
+
+l: s1_ton
+t: scale ton
+q: <b>Bu önerinin duygusal tonu nasıl?</b><br><i>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.</i>
+- Evde hâlihazırda bulunan ürünleri dikkate alarak gereksiz satın almaları önleyen bir alışveriş listesi sistemi geliştirilebilir.
+- Alışverişten önce dolabı, buzdolabını ve kileri kontrol edip yalnızca eksikleri içeren bir liste hazırlayın.
+- Market alışverişine çıkmadan önce buzdolabının fotoğrafını çekerek evde zaten var olan ürünleri tekrar satın almayı önleyin.
+
+page: end
+
+page: begin
+
+l: s2_cesit
+t: scale katilim
+q: <b>Problem:</b> Bir evde, yenilebilir durumdaki yiyeceklerin unutulması veya zamanında tüketilmemesi nedeniyle çöpe atılması sorununu düşünün. İnsanların satın aldıkları yiyecekleri daha verimli kullanmasını ve gıda israfını azaltmasını sağlayacak çözümler üretin.<br><br><b>Öneri 1:</b> Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.<br><b>Öneri 2:</b> Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.<br><b>Öneri 3:</b> Meyve ve sebzeleri birbirini olgunlaştırıp çürütmemeleri için etilen gazı yayanlar (elma, muz gibi) ve hassas olanlar şeklinde ayrı bölmelerde saklayın.<br><br><b>Bu üç öneriyi bir grup olarak düşünün.</b> Önerilerin iyi olup olmadığını değil, birbirine ne kadar benzediğini ya da birbirinden ne kadar farklı olduğunu değerlendirin. Her ifadeye ne ölçüde katıldığınızı işaretleyin:
+- Bu üç öneri birbirinden farklı çözüm yolları sunuyor.
+- Bu üç öneri temelde aynı fikrin çeşitlemeleri.
+- Bu üç öneri problemin farklı yönlerine odaklanıyor.
+
+l: s2_ilgi
+t: scale ilgi
+q: <b>Problem:</b> Bir evde, yenilebilir durumdaki yiyeceklerin unutulması veya zamanında tüketilmemesi nedeniyle çöpe atılması sorununu düşünün. İnsanların satın aldıkları yiyecekleri daha verimli kullanmasını ve gıda israfını azaltmasını sağlayacak çözümler üretin.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br><i>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.</i>
+- Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.
+- Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.
+- Meyve ve sebzeleri birbirini olgunlaştırıp çürütmemeleri için etilen gazı yayanlar (elma, muz gibi) ve hassas olanlar şeklinde ayrı bölmelerde saklayın.
+
+l: s2_kalite
+t: scale kalite
+q: <b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br><i>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.</i>
+- Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.
+- Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.
+- Meyve ve sebzeleri birbirini olgunlaştırıp çürütmemeleri için etilen gazı yayanlar (elma, muz gibi) ve hassas olanlar şeklinde ayrı bölmelerde saklayın.
+
+l: s2_uygula
+t: scale uygula
+q: <b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br><i>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.</i>
+- Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.
+- Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.
+- Meyve ve sebzeleri birbirini olgunlaştırıp çürütmemeleri için etilen gazı yayanlar (elma, muz gibi) ve hassas olanlar şeklinde ayrı bölmelerde saklayın.
+
+l: s2_somut
+t: scale somut
+q: <b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br><i>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.</i>
+- Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.
+- Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.
+- Meyve ve sebzeleri birbirini olgunlaştırıp çürütmemeleri için etilen gazı yayanlar (elma, muz gibi) ve hassas olanlar şeklinde ayrı bölmelerde saklayın.
+
+l: s2_anlasilir
+t: scale anlasilir
+q: <b>Bu öneri ne kadar kolay anlaşılıyor?</b><br><i>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.</i>
+- Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.
+- Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.
+- Meyve ve sebzeleri birbirini olgunlaştırıp çürütmemeleri için etilen gazı yayanlar (elma, muz gibi) ve hassas olanlar şeklinde ayrı bölmelerde saklayın.
+
+l: s2_ton
+t: scale ton
+q: <b>Bu önerinin duygusal tonu nasıl?</b><br><i>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.</i>
+- Evde yaşayan herkesin yiyeceklerin tüketildiğini veya bittiğini işaretleyebildiği ortak bir mobil liste oluşturulabilir.
+- Büyük boy indirimli paketler yerine gerçekten tüketebileceğiniz miktarda ürün satın alın.
+- Meyve ve sebzeleri birbirini olgunlaştırıp çürütmemeleri için etilen gazı yayanlar (elma, muz gibi) ve hassas olanlar şeklinde ayrı bölmelerde saklayın.
+
+page: end
+
+page: begin
+
+l: s3_cesit
+t: scale katilim
+q: <b>Problem:</b> Bir kişinin, sipariş ettiği paket teslim edilirken evde bulunmaması nedeniyle paketin geri dönmesi, gecikmesi veya kaybolması sorununu düşünün. Kişi evde olmasa da paketin güvenli ve kolay biçimde teslim edilmesini sağlayacak çözümler üretin.<br><br><b>Öneri 1:</b> Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.<br><b>Öneri 2:</b> Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.<br><b>Öneri 3:</b> Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.<br><br><b>Bu üç öneriyi bir grup olarak düşünün.</b> Önerilerin iyi olup olmadığını değil, birbirine ne kadar benzediğini ya da birbirinden ne kadar farklı olduğunu değerlendirin. Her ifadeye ne ölçüde katıldığınızı işaretleyin:
+- Bu üç öneri birbirinden farklı çözüm yolları sunuyor.
+- Bu üç öneri temelde aynı fikrin çeşitlemeleri.
+- Bu üç öneri problemin farklı yönlerine odaklanıyor.
+
+l: s3_ilgi
+t: scale ilgi
+q: <b>Problem:</b> Bir kişinin, sipariş ettiği paket teslim edilirken evde bulunmaması nedeniyle paketin geri dönmesi, gecikmesi veya kaybolması sorununu düşünün. Kişi evde olmasa da paketin güvenli ve kolay biçimde teslim edilmesini sağlayacak çözümler üretin.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br><i>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.</i>
+- Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+- Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.
+- Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.
+
+l: s3_kalite
+t: scale kalite
+q: <b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br><i>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.</i>
+- Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+- Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.
+- Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.
+
+l: s3_uygula
+t: scale uygula
+q: <b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br><i>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.</i>
+- Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+- Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.
+- Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.
+
+l: s3_somut
+t: scale somut
+q: <b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br><i>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.</i>
+- Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+- Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.
+- Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.
+
+l: s3_anlasilir
+t: scale anlasilir
+q: <b>Bu öneri ne kadar kolay anlaşılıyor?</b><br><i>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.</i>
+- Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+- Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.
+- Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.
+
+l: s3_ton
+t: scale ton
+q: <b>Bu önerinin duygusal tonu nasıl?</b><br><i>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.</i>
+- Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+- Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.
+- Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.
+
+page: end
+
+page: begin
+
+l: s4_cesit
+t: scale katilim
+q: <b>Problem:</b> Bir kişinin, sipariş ettiği paket teslim edilirken evde bulunmaması nedeniyle paketin geri dönmesi, gecikmesi veya kaybolması sorununu düşünün. Kişi evde olmasa da paketin güvenli ve kolay biçimde teslim edilmesini sağlayacak çözümler üretin.<br><br><b>Öneri 1:</b> Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.<br><b>Öneri 2:</b> Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.<br><b>Öneri 3:</b> Metro istasyonları, benzin istasyonları ve alışveriş merkezleri gibi sık kullanılan güzergahlara soğutmalı ve standart bölmeli ortak kargo otomatları yerleştirmek.<br><br><b>Bu üç öneriyi bir grup olarak düşünün.</b> Önerilerin iyi olup olmadığını değil, birbirine ne kadar benzediğini ya da birbirinden ne kadar farklı olduğunu değerlendirin. Her ifadeye ne ölçüde katıldığınızı işaretleyin:
+- Bu üç öneri birbirinden farklı çözüm yolları sunuyor.
+- Bu üç öneri temelde aynı fikrin çeşitlemeleri.
+- Bu üç öneri problemin farklı yönlerine odaklanıyor.
+
+l: s4_ilgi
+t: scale ilgi
+q: <b>Problem:</b> Bir kişinin, sipariş ettiği paket teslim edilirken evde bulunmaması nedeniyle paketin geri dönmesi, gecikmesi veya kaybolması sorununu düşünün. Kişi evde olmasa da paketin güvenli ve kolay biçimde teslim edilmesini sağlayacak çözümler üretin.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br><i>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.</i>
+- Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.
+- Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+- Metro istasyonları, benzin istasyonları ve alışveriş merkezleri gibi sık kullanılan güzergahlara soğutmalı ve standart bölmeli ortak kargo otomatları yerleştirmek.
+
+l: s4_kalite
+t: scale kalite
+q: <b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br><i>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.</i>
+- Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.
+- Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+- Metro istasyonları, benzin istasyonları ve alışveriş merkezleri gibi sık kullanılan güzergahlara soğutmalı ve standart bölmeli ortak kargo otomatları yerleştirmek.
+
+l: s4_uygula
+t: scale uygula
+q: <b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br><i>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.</i>
+- Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.
+- Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+- Metro istasyonları, benzin istasyonları ve alışveriş merkezleri gibi sık kullanılan güzergahlara soğutmalı ve standart bölmeli ortak kargo otomatları yerleştirmek.
+
+l: s4_somut
+t: scale somut
+q: <b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br><i>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.</i>
+- Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.
+- Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+- Metro istasyonları, benzin istasyonları ve alışveriş merkezleri gibi sık kullanılan güzergahlara soğutmalı ve standart bölmeli ortak kargo otomatları yerleştirmek.
+
+l: s4_anlasilir
+t: scale anlasilir
+q: <b>Bu öneri ne kadar kolay anlaşılıyor?</b><br><i>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.</i>
+- Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.
+- Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+- Metro istasyonları, benzin istasyonları ve alışveriş merkezleri gibi sık kullanılan güzergahlara soğutmalı ve standart bölmeli ortak kargo otomatları yerleştirmek.
+
+l: s4_ton
+t: scale ton
+q: <b>Bu önerinin duygusal tonu nasıl?</b><br><i>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.</i>
+- Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.
+- Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+- Metro istasyonları, benzin istasyonları ve alışveriş merkezleri gibi sık kullanılan güzergahlara soğutmalı ve standart bölmeli ortak kargo otomatları yerleştirmek.
+
+page: end
+
+page: begin
+
+l: s5_cesit
+t: scale katilim
+q: <b>Problem:</b> İnsanların bir hizmet noktasında işlemlerini yaptırmak için uzun süre sıra beklemek zorunda kalması sorununu düşünün. Personel sayısını veya hizmet kapasitesini artırmadan bekleme deneyimini daha iyi hale getirecek çözümler üretin.<br><br><b>Öneri 1:</b> Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.<br><b>Öneri 2:</b> Bekleme alanına yeterli ve rahat oturma yerleri koyun.<br><b>Öneri 3:</b> Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.<br><br><b>Bu üç öneriyi bir grup olarak düşünün.</b> Önerilerin iyi olup olmadığını değil, birbirine ne kadar benzediğini ya da birbirinden ne kadar farklı olduğunu değerlendirin. Her ifadeye ne ölçüde katıldığınızı işaretleyin:
+- Bu üç öneri birbirinden farklı çözüm yolları sunuyor.
+- Bu üç öneri temelde aynı fikrin çeşitlemeleri.
+- Bu üç öneri problemin farklı yönlerine odaklanıyor.
+- Dikkat kontrolü: bu satırda lütfen "Katılıyorum" seçeneğini işaretleyin.
+
+l: s5_ilgi
+t: scale ilgi
+q: <b>Problem:</b> İnsanların bir hizmet noktasında işlemlerini yaptırmak için uzun süre sıra beklemek zorunda kalması sorununu düşünün. Personel sayısını veya hizmet kapasitesini artırmadan bekleme deneyimini daha iyi hale getirecek çözümler üretin.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br><i>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.</i>
+- Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.
+- Bekleme alanına yeterli ve rahat oturma yerleri koyun.
+- Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.
+
+l: s5_kalite
+t: scale kalite
+q: <b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br><i>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.</i>
+- Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.
+- Bekleme alanına yeterli ve rahat oturma yerleri koyun.
+- Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.
+
+l: s5_uygula
+t: scale uygula
+q: <b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br><i>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.</i>
+- Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.
+- Bekleme alanına yeterli ve rahat oturma yerleri koyun.
+- Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.
+
+l: s5_somut
+t: scale somut
+q: <b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br><i>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.</i>
+- Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.
+- Bekleme alanına yeterli ve rahat oturma yerleri koyun.
+- Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.
+
+l: s5_anlasilir
+t: scale anlasilir
+q: <b>Bu öneri ne kadar kolay anlaşılıyor?</b><br><i>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.</i>
+- Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.
+- Bekleme alanına yeterli ve rahat oturma yerleri koyun.
+- Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.
+
+l: s5_ton
+t: scale ton
+q: <b>Bu önerinin duygusal tonu nasıl?</b><br><i>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.</i>
+- Bekleme alanlarının sıcaklığı ve havalandırması otomatik olarak düzenlenerek ortam konforu artırılabilir.
+- Bekleme alanına yeterli ve rahat oturma yerleri koyun.
+- Bekleme alanına canlı iç mekan bitkileri yerleştirerek ortamın havasını tazeleyin ve psikolojik olarak sakinleştirici bir atmosfer yaratın.
+
+page: end
+
+page: begin
+
+l: s6_cesit
+t: scale katilim
+q: <b>Problem:</b> İnsanların bir hizmet noktasında işlemlerini yaptırmak için uzun süre sıra beklemek zorunda kalması sorununu düşünün. Personel sayısını veya hizmet kapasitesini artırmadan bekleme deneyimini daha iyi hale getirecek çözümler üretin.<br><br><b>Öneri 1:</b> Ekranlarda kısa, eğitici ve eğlenceli içerikler yayınlanabilir.<br><b>Öneri 2:</b> Gelen kişiyi işlem türüne göre doğru sıraya yönlendiren bir ön yönlendirme ekranı veya tabelası koyun.<br><b>Öneri 3:</b> Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.<br><br><b>Bu üç öneriyi bir grup olarak düşünün.</b> Önerilerin iyi olup olmadığını değil, birbirine ne kadar benzediğini ya da birbirinden ne kadar farklı olduğunu değerlendirin. Her ifadeye ne ölçüde katıldığınızı işaretleyin:
+- Bu üç öneri birbirinden farklı çözüm yolları sunuyor.
+- Bu üç öneri temelde aynı fikrin çeşitlemeleri.
+- Bu üç öneri problemin farklı yönlerine odaklanıyor.
+
+l: s6_ilgi
+t: scale ilgi
+q: <b>Problem:</b> İnsanların bir hizmet noktasında işlemlerini yaptırmak için uzun süre sıra beklemek zorunda kalması sorununu düşünün. Personel sayısını veya hizmet kapasitesini artırmadan bekleme deneyimini daha iyi hale getirecek çözümler üretin.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br><i>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.</i>
+- Ekranlarda kısa, eğitici ve eğlenceli içerikler yayınlanabilir.
+- Gelen kişiyi işlem türüne göre doğru sıraya yönlendiren bir ön yönlendirme ekranı veya tabelası koyun.
+- Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.
+
+l: s6_kalite
+t: scale kalite
+q: <b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br><i>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.</i>
+- Ekranlarda kısa, eğitici ve eğlenceli içerikler yayınlanabilir.
+- Gelen kişiyi işlem türüne göre doğru sıraya yönlendiren bir ön yönlendirme ekranı veya tabelası koyun.
+- Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.
+
+l: s6_uygula
+t: scale uygula
+q: <b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br><i>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.</i>
+- Ekranlarda kısa, eğitici ve eğlenceli içerikler yayınlanabilir.
+- Gelen kişiyi işlem türüne göre doğru sıraya yönlendiren bir ön yönlendirme ekranı veya tabelası koyun.
+- Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.
+
+l: s6_somut
+t: scale somut
+q: <b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br><i>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.</i>
+- Ekranlarda kısa, eğitici ve eğlenceli içerikler yayınlanabilir.
+- Gelen kişiyi işlem türüne göre doğru sıraya yönlendiren bir ön yönlendirme ekranı veya tabelası koyun.
+- Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.
+
+l: s6_anlasilir
+t: scale anlasilir
+q: <b>Bu öneri ne kadar kolay anlaşılıyor?</b><br><i>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.</i>
+- Ekranlarda kısa, eğitici ve eğlenceli içerikler yayınlanabilir.
+- Gelen kişiyi işlem türüne göre doğru sıraya yönlendiren bir ön yönlendirme ekranı veya tabelası koyun.
+- Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.
+
+l: s6_ton
+t: scale ton
+q: <b>Bu önerinin duygusal tonu nasıl?</b><br><i>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.</i>
+- Ekranlarda kısa, eğitici ve eğlenceli içerikler yayınlanabilir.
+- Gelen kişiyi işlem türüne göre doğru sıraya yönlendiren bir ön yönlendirme ekranı veya tabelası koyun.
+- Bekleme alanında yerel sanatçıların eserlerini sergileyerek mekânı küçük bir sanat galerisine dönüştürün.
+
+page: end
+
+page: begin
+
+l: s7_cesit
+t: scale katilim
+q: <b>Problem:</b> Birçok kişinin aynı anda kullandığı kapalı bir ortak alanda konuşma, telefon ve diğer seslerin insanları rahatsız etmesi sorununu düşünün. Kimsenin alanı kullanmasını engellemeden gürültüyü azaltacak çözümler üretin.<br><br><b>Öneri 1:</b> Oturma düzeni değiştirilerek karşılıklı konuşan gruplar arasında daha fazla mesafe oluşturulabilir.<br><b>Öneri 2:</b> Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.<br><b>Öneri 3:</b> Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.<br><br><b>Bu üç öneriyi bir grup olarak düşünün.</b> Önerilerin iyi olup olmadığını değil, birbirine ne kadar benzediğini ya da birbirinden ne kadar farklı olduğunu değerlendirin. Her ifadeye ne ölçüde katıldığınızı işaretleyin:
+- Bu üç öneri birbirinden farklı çözüm yolları sunuyor.
+- Bu üç öneri temelde aynı fikrin çeşitlemeleri.
+- Bu üç öneri problemin farklı yönlerine odaklanıyor.
+
+l: s7_ilgi
+t: scale ilgi
+q: <b>Problem:</b> Birçok kişinin aynı anda kullandığı kapalı bir ortak alanda konuşma, telefon ve diğer seslerin insanları rahatsız etmesi sorununu düşünün. Kimsenin alanı kullanmasını engellemeden gürültüyü azaltacak çözümler üretin.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br><i>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.</i>
+- Oturma düzeni değiştirilerek karşılıklı konuşan gruplar arasında daha fazla mesafe oluşturulabilir.
+- Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.
+- Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.
+
+l: s7_kalite
+t: scale kalite
+q: <b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br><i>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.</i>
+- Oturma düzeni değiştirilerek karşılıklı konuşan gruplar arasında daha fazla mesafe oluşturulabilir.
+- Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.
+- Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.
+
+l: s7_uygula
+t: scale uygula
+q: <b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br><i>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.</i>
+- Oturma düzeni değiştirilerek karşılıklı konuşan gruplar arasında daha fazla mesafe oluşturulabilir.
+- Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.
+- Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.
+
+l: s7_somut
+t: scale somut
+q: <b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br><i>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.</i>
+- Oturma düzeni değiştirilerek karşılıklı konuşan gruplar arasında daha fazla mesafe oluşturulabilir.
+- Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.
+- Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.
+
+l: s7_anlasilir
+t: scale anlasilir
+q: <b>Bu öneri ne kadar kolay anlaşılıyor?</b><br><i>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.</i>
+- Oturma düzeni değiştirilerek karşılıklı konuşan gruplar arasında daha fazla mesafe oluşturulabilir.
+- Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.
+- Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.
+
+l: s7_ton
+t: scale ton
+q: <b>Bu önerinin duygusal tonu nasıl?</b><br><i>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.</i>
+- Oturma düzeni değiştirilerek karşılıklı konuşan gruplar arasında daha fazla mesafe oluşturulabilir.
+- Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.
+- Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.
+
+page: end
+
+page: begin
+
+l: s8_cesit
+t: scale katilim
+q: <b>Problem:</b> Birçok kişinin aynı anda kullandığı kapalı bir ortak alanda konuşma, telefon ve diğer seslerin insanları rahatsız etmesi sorununu düşünün. Kimsenin alanı kullanmasını engellemeden gürültüyü azaltacak çözümler üretin.<br><br><b>Öneri 1:</b> Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.<br><b>Öneri 2:</b> Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.<br><b>Öneri 3:</b> Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.<br><br><b>Bu üç öneriyi bir grup olarak düşünün.</b> Önerilerin iyi olup olmadığını değil, birbirine ne kadar benzediğini ya da birbirinden ne kadar farklı olduğunu değerlendirin. Her ifadeye ne ölçüde katıldığınızı işaretleyin:
+- Bu üç öneri birbirinden farklı çözüm yolları sunuyor.
+- Bu üç öneri temelde aynı fikrin çeşitlemeleri.
+- Bu üç öneri problemin farklı yönlerine odaklanıyor.
+
+l: s8_ilgi
+t: scale ilgi
+q: <b>Problem:</b> Birçok kişinin aynı anda kullandığı kapalı bir ortak alanda konuşma, telefon ve diğer seslerin insanları rahatsız etmesi sorununu düşünün. Kimsenin alanı kullanmasını engellemeden gürültüyü azaltacak çözümler üretin.<br><br><b>Bu öneri yukarıdaki problemi ne kadar doğrudan hedefliyor?</b><br><i>Önerinin iyi ya da kötü olduğunu değil, yalnızca bu problemle ne kadar ilgili olduğunu düşünün. Problemin tam kendisine yönelen bir öneri yüksek, konudan uzaklaşan ya da başka bir soruna çözüm getiren bir öneri düşük puan alır.</i>
+- Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.
+- Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.
+- Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.
+
+l: s8_kalite
+t: scale kalite
+q: <b>Bu öneri uygulanırsa problemi azaltmada ne kadar etkili olur?</b><br><i>Önerinin hayata geçirildiğini varsayın. Uygulamanın zor ya da kolay olmasını şimdilik bir kenara bırakın; yalnızca uygulandığında problemi ne ölçüde çözeceğini düşünün.</i>
+- Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.
+- Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.
+- Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.
+
+l: s8_uygula
+t: scale uygula
+q: <b>Bu öneriyi hayata geçirmek ne kadar kolay?</b><br><i>Gereken para, teknoloji, zaman ve çabayı düşünün. Sıradan bir kişi ya da kurumun bugün kolayca yapabileceği bir öneri yüksek, pahalı, karmaşık ya da henüz yaygın olmayan bir teknoloji gerektiren bir öneri düşük puan alır.</i>
+- Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.
+- Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.
+- Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.
+
+l: s8_somut
+t: scale somut
+q: <b>Bu öneride ne yapılacağı ne kadar somut ve ayrıntılı anlatılmış?</b><br><i>Okuyan kişinin tam olarak ne yapacağını anlayıp anlamadığını düşünün. "Daha dikkatli olun" gibi genel bir öneri düşük, "Odadan çıkarken ışıkları kapatın" gibi adımı açıkça söyleyen bir öneri yüksek puan alır.</i>
+- Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.
+- Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.
+- Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.
+
+l: s8_anlasilir
+t: scale anlasilir
+q: <b>Bu öneri ne kadar kolay anlaşılıyor?</b><br><i>Önerinin dilini düşünün: cümle yapısı, kelimeler, uzunluk. Bir kez okuyunca anlaşılıyorsa yüksek, tekrar okumanız gerekiyorsa ya da anlamı belirsizse düşük puan verin.</i>
+- Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.
+- Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.
+- Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.
+
+l: s8_ton
+t: scale ton
+q: <b>Bu önerinin duygusal tonu nasıl?</b><br><i>Önerinin içeriğini değil, nasıl söylendiğini düşünün. Uyaran, korkutan, suçlayan ya da ceza öneren bir dil olumsuz; duygu katmadan bilgi veren bir dil nötr; cesaretlendiren, teşvik eden ya da ödüllendiren bir dil olumlu sayılır.</i>
+- Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.
+- Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.
+- Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.
+
+page: end
+
+random: end
+
+l: yorum
+t: textbox
+o: free
+q: Eklemek istediğiniz bir şey var mı? (isteğe bağlı)
+
+l: tesekkur
+t: info
+q: Katılımınız için teşekkür ederiz.

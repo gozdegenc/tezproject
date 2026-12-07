@@ -1,0 +1,131 @@
+Aşağıda bir problem ve bu problem için yazılmış çözüm önerileri var. Her öneriyi beş boyutta 1–7 arasında puanla.
+
+1. ilgililik: Öneri bu problemi ne kadar doğrudan hedefliyor? (1 = problemle ilgisiz, 7 = doğrudan problemi hedefliyor)
+2. kalite: Uygulanırsa problemi azaltmada ne kadar etkili olur? (1 = hiç etkili olmaz, 7 = çok etkili olur)
+3. uygulanabilirlik: Gerçekleştirmek ne kadar kolay? Maliyet, teknoloji ve çaba açısından düşün. (1 = gerçekleştirmesi çok zor, 7 = kolayca uygulanabilir)
+4. somutluk: Ne yapılacağı ne kadar somut ve ayrıntılı tarif edilmiş? (1 = genel ve soyut, 7 = somut ve ayrıntılı)
+5. ton: Önerinin duygusal tonu nasıl? (1 = olumsuz, uyarıcı veya cezalandırıcı; 4 = nötr; 7 = olumlu, teşvik edici)
+
+Kurallar:
+- Her öneriyi diğerlerinden bağımsız puanla. Önerilerin sırası rastgeledir.
+- Her öneri için tek satır yaz: kod;ilgililik;kalite;uygulanabilirlik;somutluk;ton
+- Örnek satır: T1-007;6;5;4;5;4
+- Başka hiçbir açıklama yazma. Listedeki bütün önerileri puanla.
+
+Problem: Bir kişinin, sipariş ettiği paket teslim edilirken evde bulunmaması nedeniyle paketin geri dönmesi, gecikmesi veya kaybolması sorununu düşünün. Kişi evde olmasa da paketin güvenli ve kolay biçimde teslim edilmesini sağlayacak çözümler üretin.
+
+Öneriler (114 adet):
+T2-001: Site ve apartman yönetimlerinin belirleyeceği ortak bir alan, yalnızca kuryelerin erişebileceği şifreli bir kapı ve 24 saat güvenlik kamerası ile donatılarak güvenli kargo odasına dönüştürülmelidir.
+T2-002: Teslim edilemeyen paket hemen geri gönderilmesin, en yakın şubede belirli bir süre bekletilsin ve alıcıya haber verilsin.
+T2-003: Değerli paketler, ancak alıcının telefonuna gelen doğrulama kodu kuryeye söylendiğinde teslim edilsin.
+T2-004: Kullanıcıların teslimat saatinden birkaç saat önce uygulama üzerinden konum paylaşarak paketin o an bulundukları iş yeri veya kafe gibi farklı bir adrese yönlendirilmesini sağlayan dinamik rota sistemi kurulabilir.
+T2-005: İş yerlerinin çalışanlarına özel olarak oluşturduğu ortak kargo kabul alanları aracılığıyla paketlerin doğrudan kişilerin mesai saatlerinde ofislerine teslim edilmesi teşvik edilebilir.
+T2-006: Akıllı ev güvenlik sistemleriyle entegre çalışan garaj kapıları, kuryenin kimlik doğrulaması yapması durumunda yalnızca paketin bırakılacağı kadar aralanıp tekrar kapanacak şekilde programlanabilir.
+T2-007: Alıcıya teslimattan bir gün önce hatırlatma gönderilsin ve evde olup olmayacağını onaylaması istensin.
+T2-008: Site ve apartmanlara kurulacak otomatik robotik sistemler, kuryeden aldıkları paketleri kişiye özel kilitli bölmelere yerleştirebilir.
+T2-009: Site güvenliği veya danışma personeli, yetkilendirilmiş paketleri dijital kayıt sistemiyle teslim alabilir.
+T2-010: Müşterinin evde olmadığı tespit edildiğinde paketi şubeye geri götürmek yerine aynı mahallede devriye gezen mobil teslimat minibüslerinde bekleterek akşam saatlerinde tekrar dağıtıma çıkaran bir sistem kurulabilir.
+T2-011: Kurye ile alıcı arasında, teslimat anında hızlıca iletişim kurmayı sağlayan uygulama içi mesajlaşma ya da arama özelliği sunulsun.
+T2-012: Müşterilerin evde bulunabilecekleri saat aralıklarını seçebilecekleri bir sistem geliştirilebilir.
+T2-013: Sistem, kullanıcının izin verdiği uygunluk bilgilerine göre evde bulunma olasılığının yüksek olduğu teslimat saatlerini önerebilir.
+T2-014: Alıcı tatildeyken teslimatları belirli bir tarihe kadar bekletebilsin.
+T2-015: Otonom kara robotları, paketleri mahalledeki güvenli teslimat istasyonlarına taşıyabilir.
+T2-016: Apartmanların posta kutuları, standart zarfların yanı sıra orta boyutlu kargo paketlerini de alabilecek ve kurye kapattığında kilitlenecek şekilde geniş ve modüler olarak tasarlanmalıdır.
+T2-017: Şirketlerle anlaşma yapılarak çalışanların kişisel kargoları iş yerlerindeki güvenli teslimat alanlarında toplanabilir.
+T2-018: Belirli saatlerde mahalleye gelen kilitli mobil teslimat araçlarından paketler kişisel şifreyle alınabilir.
+T2-019: Sipariş sırasında alıcıya 30 dakikalık dar teslimat zaman aralıkları seçme imkânı sunan dinamik bir randevu sistemi kurmak.
+T2-020: Kargo şirketleri, abonelik modeliyle çalışan ve müşterinin belirlediği haftanın tek bir gününde tüm birikmiş paketleri toplu teslim eden "kargo günü" hizmeti sunabilir.
+T2-021: Bahçeli evler için bahçe duvarına gömülü, dışarıdan paket atılabilen ancak yalnızca içeriden anahtarla açılabilen tek yönlü güvenlik hazneleri üretilebilir.
+T2-022: Otomobil sahipleri için araç bagajının uzaktan geçici olarak açılmasına izin veren ve kuryenin paketi bagaja bırakıp kilitlemesini sağlayan akıllı araç teslimat sistemi kullanılabilir.
+T2-023: Teslimat, kişinin işyeri gibi o gün bulunacağı başka bir adrese anlık olarak yönlendirilebilsin.
+T2-024: Kargo şirketleri, teslim edilemeyen paketleri uzak transfer merkezlerine geri götürmek yerine, mahalle bazlı mobil teslimat araçlarında bekleterek akşam saatlerinde ikinci bir dağıtım turu yapmalıdır.
+T2-025: Alıcı, teslim edilemeyen paketini ertesi gün kargo şubesinden almak yerine yakınındaki bir teslim noktasına yönlendirilmesini isteyebilsin.
+T2-026: Kurye ile gerçek zamanlı mesajlaşarak teslimat sırasında ona özel talimat verin.
+T2-027: Apartman yöneticilerinin veya site güvenlik görevlilerinin teslim alınan paketleri dijital olarak kaydedip sakinlere bildirim gönderdiği ortak kargo kabul odaları oluşturulabilir.
+T2-028: Alıcının uygun olduğu saatler sistem tarafından öğrenilerek teslimat bu zaman dilimlerine planlanabilir.
+T2-029: Akıllı kapı kilidi olan evlerde kurye, kamera kaydı altında paketi yalnızca girişe bırakacak geçici bir erişim izni alsın.
+T2-030: Balkon veya teras gibi dışarıdan erişilemeyen yüksek noktalara paket bırakabilen otonom teslimat dronları kullanılarak hırsızlık riski ortadan kaldırılabilir.
+T2-031: Otonom teslimat robotları, paketleri alıcının belirlediği güvenli teslimat noktasına ulaştırabilir.
+T2-032: Kurye yola çıkmadan önce alıcıya bildirim gitsin ve alıcı uygulamadan teslimat gününü ya da adresini tek dokunuşla değiştirebilsin.
+T2-033: Kurye gelmeden önce kullanıcıya bildirim gönderilerek alternatif teslimat noktası seçmesi sağlanabilir.
+T2-034: Kapıya, kuryenin paketi yalnızca tek kullanımlık bir kodla açabildiği bir posta kutusu taktırın.
+T2-035: Akraba ya da arkadaşınızı, sizin yerinize paketi teslim alabilecek yetkili kişi olarak sisteme tanımlayın.
+T2-036: Evin dışına yerleştirilen güvenli bir kutu, alıcı tarafından telefon üzerinden açılarak paketin içine bırakılması sağlanabilir.
+T2-037: Binaların dış cephesine veya pencere önlerine yerleştirilen, uzaktan kumanda ile açılıp kapanabilen güvenli teslimat hazneleri tasarlanabilir.
+T2-038: Uygulamada kuryenin canlı konumu ve tahmini varış süresi gösterilsin; alıcı eve yetişip yetişemeyeceğini planlayabilsin.
+T2-039: Kuryenin kapıya gelmesi ve alıcıyı bulamaması durumunda, alıcı görüntülü interkom üzerinden kuryeyle canlı görüşerek paketin bırakılacağı güvenli noktayı onaylayabilmelidir.
+T2-040: Kuryelerin paketleri bırakabileceği, toplu taşıma duraklarına entegre edilmiş soğutmalı ve kameralı akıllı teslimat kabinleri yaygınlaştırılabilir.
+T2-041: Kuryenin teslimatı gerçekleştiremediği durumlarda paketi merkeze geri götürmek yerine, aynı bölgede akşam vardiyasında çalışan başka bir kuryeye devretmesini sağlamak.
+T2-042: Büyük sitelerde güvenlik görevlilerinin paketleri kayıt altına alarak teslim aldığı ortak bir kargo odası oluşturulsun.
+T2-043: Toplu taşıma istasyonlarında 7/24 açık teslimat dolapları kurulsun; insanlar paketlerini işe gidip gelirken alabilsin.
+T2-044: Gündüz evde bulunamayan kişiler için güvenli ve randevulu gece teslimat hizmeti sunulabilir.
+T2-045: Apartman girişine ya da bahçeye, şifreyle açılan akıllı bir teslimat kutusu koyun.
+T2-046: Paketin, bildirdiğiniz gizli bir noktaya bırakılıp kuryenin fotoğrafla teslimatı belgelemesini isteyin.
+T2-047: Kurye, paketi kullanıcının belirlediği güvenli noktaya bıraktığında fotoğraflı teslimat kanıtı oluşturabilir.
+T2-048: Kuryelerin tek kullanımlık dijital anahtarlarla sadece apartman dış kapısını veya belirlenen güvenli bölmeyi açabilmesini sağlayan akıllı kilit entegrasyonu geliştirilebilir.
+T2-049: Pencerelere veya balkon korkuluklarına takılabilen, kuryenin uzaktan kumanda veya şifreyle açıp paketi içine bıraktığı katlanabilir güvenlik sepetleri tasarlamak.
+T2-050: Kullanıcıların kargo uygulamasına haftalık çalışma ve evde bulunma takvimlerini entegre ederek teslimatların yalnızca müsait olunan zamanlara göre otomatik planlanması sağlanabilir.
+T2-051: Mahalle bazlı "güvenilir komşu" ağı oluşturularak, evde olmayan kişinin paketini teslim alan komşuya uygulama üzerinden indirim kuponu veya puan kazandırılabilir.
+T2-052: Alışveriş sitelerinde ödeme aşamasına "gece teslimatı" veya "hafta sonu teslimatı" gibi standart dışı zaman dilimi seçenekleri eklenebilir.
+T2-053: Market, eczane veya kırtasiye gibi işletmeler paket teslim alma noktası olarak kullanılabilir.
+T2-054: Paket iş yerine teslim edilsin ve şirketler çalışanlarına ait kargoları teslim alan bir posta odası kursun.
+T2-055: Kargo şirketinin ya da mahalledeki bir kargo noktasının otomatik teslimat dolaplarına teslimat seçeneği sunulsun; alıcı paketi kendisine gönderilen kodla dilediği saatte alsın.
+T2-056: Alıcının araç plakasını ve park konumunu sisteme tanımlayarak, kuryenin tek seferlik dijital erişim izniyle paketi doğrudan aracın bagajına bırakmasını sağlamak.
+T2-057: Alıcının izniyle paketin binadaki akıllı elektrik veya su sayacı dolapları gibi kilitlenebilir ortak alanlara bırakılıp şifrenin kullanıcıya iletilmesi yöntemi kullanılabilir.
+T2-058: İş yerlerinin giriş katlarına çalışanların şahsi kargolarını güvenli biçimde teslim alabilmesi için ortak kurumsal kargo teslim üniteleri kurulabilir.
+T2-059: Alıcı, sipariş sırasında evde olacağı iki saatlik bir teslimat aralığını seçebilsin.
+T2-060: Kurye adrese yaklaştığında müşteriye gönderilen bağlantı üzerinden paketin nereye bırakılacağı anlık olarak değiştirilebilir.
+T2-061: Kurye yola çıktığında alıcıya canlı konum takibi ve tahmini varış süresi bildirimi gönderilsin.
+T2-062: Kargo firmaları, kullanıcının telefonundaki konum verilerinden veya akıllı ev sistemlerinden evde olmadığını algıladığında teslimatı otomatik olarak kullanıcının evde olduğu saat aralığına ertelemelidir.
+T2-063: Kurye adreste kimseyi bulamazsa paket otomatik olarak en yakın teslimat dolabına götürülsün ve alıcıya kod gönderilsin.
+T2-064: Kullanıcı, kuryenin konumunu gerçek zamanlı izleyerek teslimat saatini önceden öğrenebilir.
+T2-065: Paket yoldayken uygulama üzerinden teslimat adresini anlık olarak değiştirme seçeneğini kullanın.
+T2-066: Alıcı, uygulama üzerinden güvendiği bir komşusunu yedek teslim alıcı olarak önceden kaydedebilsin.
+T2-067: Alıcının izniyle telefon konumu kullanılarak paket, ev yerine kişinin bulunduğu uygun adrese yönlendirilebilir.
+T2-068: Mahalledeki bakkal, eczane veya kafe gibi yerel işletmeleri onaylı teslimat noktalarına dönüştürerek paketlerin buralardan günün her saati alınabilmesini sağlamak.
+T2-069: Site ve apartman güvenlik görevlilerinin ya da kapıcıların paketleri kayıt altına alıp saklayacağı bir resepsiyon sistemi oluşturulsun.
+T2-070: Kullanıcı, aile üyelerinden veya arkadaşlarından birini uygulama üzerinden teslimat yetkilisi olarak tanımlayabilir.
+T2-071: Kişi uygulamada haftalık "evde olduğum saatler" takvimi oluştursun; sistem teslimatları buna göre planlasın.
+T2-072: Kişi "bugün evde değilim" butonuyla teslimatı tek tıkla başka bir güne erteleyebilsin.
+T2-073: Kurye adrese geldiğinde alıcı evde değilse, uygulama üzerinden yakındaki onaylı mahalle gönüllülerine veya komşulara küçük bir ücret karşılığında paketi emanet alma görevi atayan paylaşım ekonomisi modeli uygulanabilir.
+T2-074: Kargo şirketleri, gündüz evde bulunmayan müşterilere özel gece teslimatı seçeneği sunabilir.
+T2-075: Paket sahibine teslimat için tek kullanımlık bir doğrulama kodu gönderilsin; paket yalnızca bu kodu gösteren kişiye verilsin.
+T2-076: Apartmanlarda elektronik erişim kontrollü, kamera destekli ortak kargo teslimat odaları oluşturulabilir.
+T2-077: Drone veya otonom teslimat robotları kullanılarak, alıcının bahçesine veya balkonuna önceden belirlenen güvenli iniş alanlarına temassız teslimat yapılmalıdır.
+T2-078: Paketlere takip çipi ya da QR kodu eklensin; paketin her el değiştirmesi kaydedilsin ve kaybolma riski azalsın.
+T2-079: Bozulabilir ürünler için soğutmalı teslim dolapları kurularak gıda ve ilaç gibi paketlerin güvenle beklemesi sağlansın.
+T2-080: Mahalledeki bakkal, eczane ve kırtasiye gibi güvenilir yerel esnaflar, komisyon karşılığında mahalle sakinlerinin kargolarını teslim alan resmi teslimat noktalarına dönüştürülmelidir.
+T2-081: İlk teslimat başarısız olduğunda sistem, müşterinin uygunluk takvimine göre yeni bir teslimat zamanı oluşturabilir.
+T2-082: Kuryenin teslimattan 30 dakika önce alıcıyı arayarak evde olup olmadığını teyit ettiği ve olumsuz durumda teslimatı ertesi güne ertelediği ön onay sistemi kurulabilir.
+T2-083: Yapay zekâ kullanılarak müşterinin geçmiş teslimat tercihlerine göre evde bulunma olasılığının yüksek olduğu saatler önerilebilir.
+T2-084: Evde bulunulmayan saatlerde paketlerin otomatik olarak alıcının iş yerine gönderilmesi sağlanabilir.
+T2-085: Daire kapılarının alt kısmına entegre edilen, dışarıdan açıldığında içerideki güvenli hazneye paket düşüren tek yönlü posta ve kargo yuvaları üretmek.
+T2-086: Teslim edilemeyen paket depoya dönmek yerine alıcıya en yakın teslim noktasına bırakılsın ve alıcı bundan anında haberdar edilsin.
+T2-087: Bakkal, eczane veya kırtasiye gibi mahalle esnafı anlaşmalı teslim noktası olarak çalışsın ve paketleri ücret karşılığında saklasın.
+T2-088: Mahalledeki bakkal, eczane veya kafe gibi güvenilir yerel işletmelerin belirli bir komisyon karşılığında teslimat noktası olarak hizmet vermesi sağlanabilir.
+T2-089: Teslimat adresi, kargo yoldaysa bile uygulama üzerinden iş yeri ya da başka bir adres olarak değiştirilebilsin.
+T2-090: Kapı önüne kilitli ve hava koşullarına dayanıklı kişisel bir paket kutusu konulsun; kurye tek kullanımlık bir kodla bu kutuyu açabilsin.
+T2-091: Teslimat başarısız olursa kişiye otomatik bir mesajla yeni seçenekler sunulsun, paket hemen iade sürecine girmesin.
+T2-092: Alıcının onayıyla kurye, paketi kişinin o an bulunduğu konuma yönlendirebilir.
+T2-093: Alıcı, adres kaydına "arka kapıya bırakın" gibi kalıcı teslimat notları ekleyebilsin; kurye bu notları her seferinde görsün.
+T2-094: Alıcının izniyle paketlerin apartman görevlisine teslim edilmesini sağlayan dijital bir yetkilendirme sistemi oluşturulabilir.
+T2-095: Alıcı, mobil uygulamada belirlediği aile üyelerinden veya arkadaşlarından birini dijital doğrulama koduyla teslimat için yetkilendirebilir.
+T2-096: Mahalledeki marketler, eczaneler veya kırtasiyelerle anlaşmalı teslim noktaları kurulsun; paket, kişi uygun olduğunda oradan alınsın.
+T2-097: Apartman görevlilerinin veya site güvenliklerinin paketleri teslim alıp dijital bir sistem üzerinden daire sakinlerine zimmetleyeceği ortak teslimat uygulamaları kullanılabilir.
+T2-098: Değerli ürünlerde paket, alıcıya SMS ile iletilen tek kullanımlık doğrulama koduyla teslim edilsin, bu kod olmadan kimseye verilmesin.
+T2-099: E-ticaret platformları, kullanıcının farklı satıcılardan verdiği siparişleri tek bir merkezde birleştirerek tüm paketlerin haftanın belirli bir gününde tek seferde teslim edilmesini sağlamalıdır.
+T2-100: Alıcının önceki teslimat tercihleri ve evde bulunduğu saatler analiz edilerek en uygun teslimat zamanı otomatik olarak önerilsin.
+T2-101: Değerli paketler için teslimatı yalnızca kimlik ya da tek kullanımlık şifre doğrulamasıyla yapılacak şekilde ayarlayın.
+T2-102: Otonom teslimat robotları, paketleri apartmanlardaki güvenli teslimat bölmelerine bırakabilir.
+T2-103: Kurye geldiğinde kapıyı uzaktan açıp paketi içeri bırakmasını izlemenizi sağlayan akıllı kilit ve kamera sistemi kurun.
+T2-104: Apartman girişlerine veya site içlerine şifreyle açılan akıllı paket dolapları yerleştirilsin.
+T2-105: Kurye kapıya geldiğinde alıcının akıllı telefonuna bildirim göndererek, akıllı kapı kilidini veya garaj kapısını uzaktan tek seferlik açmasına olanak tanıyan sistemler entegre edilmelidir.
+T2-106: Belirli saatlerde mahalleleri ziyaret eden taşınabilir kargo dolapları sayesinde paketler alıcılara yakın noktalarda saklanabilir.
+T2-107: Apartman görevlilerinin paketleri dijital imza ve barkod okutma yöntemiyle teslim alıp, sakinlere anlık bildirim gönderdiği kurumsal bir uygulama sunmak.
+T2-108: Kurye teslimat bölgesine yaklaştığında alıcıya bildirim gönderip, evde değilse tek tuşla paketi o an bulunduğu iş yeri adresine yönlendirmesini sağlamak.
+T2-109: Kullanıcıların kapı ziline entegre edilen akıllı kameralar üzerinden kuryeye sesli talimat vererek paketi kapı önündeki çelik halatlı güvenlik çantasına kilitletmesi sağlanmalıdır.
+T2-110: Kurye adrese yaklaştığında alıcıya bildirim gönderip onay alarak paketi kullanıcının sistemde önceden tanımladığı güvenilir bir komşusuna teslim etme seçeneği sunulabilir.
+T2-111: Sık sipariş veren alıcılar için paketler birkaç gün biriktirilip alıcının seçtiği tek bir günde toplu teslim edilsin.
+T2-112: Teslimatı akşam saatlerinde ya da hafta sonu yapan kargo firmalarını tercih edin.
+T2-113: Kuryelerin belirli saatlerde mahallelere getirdiği taşınabilir kilitli kasalardan paketler şifreyle alınabilir.
+T2-114: Sistem, kullanıcının izin verdiği müsaitlik bilgilerini analiz ederek en uygun teslimat zamanını önerebilir.

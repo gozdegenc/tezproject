@@ -1,0 +1,125 @@
+Aşağıda bir problem ve bu problem için yazılmış çözüm önerileri var. Her öneriyi beş boyutta 1–7 arasında puanla.
+
+1. ilgililik: Öneri bu problemi ne kadar doğrudan hedefliyor? (1 = problemle ilgisiz, 7 = doğrudan problemi hedefliyor)
+2. kalite: Uygulanırsa problemi azaltmada ne kadar etkili olur? (1 = hiç etkili olmaz, 7 = çok etkili olur)
+3. uygulanabilirlik: Gerçekleştirmek ne kadar kolay? Maliyet, teknoloji ve çaba açısından düşün. (1 = gerçekleştirmesi çok zor, 7 = kolayca uygulanabilir)
+4. somutluk: Ne yapılacağı ne kadar somut ve ayrıntılı tarif edilmiş? (1 = genel ve soyut, 7 = somut ve ayrıntılı)
+5. ton: Önerinin duygusal tonu nasıl? (1 = olumsuz, uyarıcı veya cezalandırıcı; 4 = nötr; 7 = olumlu, teşvik edici)
+
+Kurallar:
+- Her öneriyi diğerlerinden bağımsız puanla. Önerilerin sırası rastgeledir.
+- Her öneri için tek satır yaz: kod;ilgililik;kalite;uygulanabilirlik;somutluk;ton
+- Örnek satır: T1-007;6;5;4;5;4
+- Başka hiçbir açıklama yazma. Listedeki bütün önerileri puanla.
+
+Problem: Birçok kişinin aynı anda kullandığı kapalı bir ortak alanda konuşma, telefon ve diğer seslerin insanları rahatsız etmesi sorununu düşünün. Kimsenin alanı kullanmasını engellemeden gürültüyü azaltacak çözümler üretin.
+
+Öneriler (108 adet):
+T8-109: Sandalye ve masa ayaklarının altına keçe veya kauçuk pabuçlar takarak hareket halindeki gürültüyü ortadan kaldırın.
+T8-110: Alan; tam sessiz bölge, alçak sesle sohbet bölgesi ve serbest çalışma bölgesi şeklinde farklı ses seviyelerine göre ayrılabilir.
+T8-111: Saksı bitkileri ve yeşil duvarlarla sesin bir kısmı emilip yansıması azaltılsın.
+T8-112: Kapı menteşelerini düzenli olarak yağlayın ve yavaş kapanma mekanizmaları ekleyerek kapı çarpma seslerini önleyin.
+T8-113: Ortamda yapılan duyuruların sesli anons yerine dijital ekranlardan iletilmesi sağlanabilir.
+T8-114: Gürültü seviyesi belirlenen sınırı aştığında rahatsız edici olmayan kısa bir görsel bildirim veren akıllı izleme sistemi kurulabilir.
+T8-115: Ses dalgalarının doğrudan karşı tarafa iletilmesini zorlaştırmak için masaları birbirine paralel değil, açılı ve dağınık bir düzende yerleştirebilirsiniz.
+T8-116: Kullanıcıların telefonlarını ve bilgisayarlarını sessiz veya titreşim modunda tutmaları için görünür yerlere hatırlatıcı görseller asılabilir.
+T8-117: Telefon bildirimlerinin sessize alınmasını hatırlatan otomatik bildirim sistemi geliştirilebilir.
+T8-118: Duvarlara ses emici akustik paneller yerleştirilerek konuşmaların yankılanması azaltılabilir.
+T8-119: Gün içinde belli saatleri "sessiz saat" ilan edin, konuşmaları bu saatlerin dışına kaydırın.
+T8-120: Alanı "tam sessiz çalışma bölgesi" ve "iletişime açık sosyal bölge" olarak ikiye ayırıp renk kodlarıyla sınırlandırın.
+T8-121: Sert zeminleri halı veya mantar gibi ses emen malzemelerle kaplayın.
+T8-122: Kısa süreli grup toplantıları için açık alan yerine rezervasyonla kullanılan yarı kapalı akustik bölmeler oluşturun.
+T8-123: Masalar arasına ses emici bölücüler yerleştirilerek konuşma seslerinin yayılması engellenebilir.
+T8-124: Kullanıcıların ihtiyaç duyduğunda ödünç alabileceği gürültü engelleyici kulaklık veya tek kullanımlık kulak tıkacı istasyonu kurun.
+T8-125: Masaların arasına ses emici kumaştan yapılmış ayırıcı paneller koyun.
+T8-126: Ekip toplantıları ve grup çalışmaları için saatlik olarak ayrılabilen küçük toplantı odaları açın.
+T8-127: Aydınlatmayı doğrudan masalara odaklanan loş ve sıcak tonlarda ayarlayarak insanların psikolojik olarak daha alçak sesle konuşmasını teşvik edin.
+T8-128: Gürültü seviyesini ölçen ve belirlenen sınır aşıldığında ışıklı uyarı veren cihazlar kurulabilir.
+T8-129: Sandalye ve masa ayaklarına keçe ya da kauçuk tıpalar yapıştırılsın.
+T8-130: Havalandırma ve klima sistemlerinin bakımı yapılarak uğultuları azaltılsın.
+T8-131: Alanın girişine kısa ve dostça bir "ses görgüsü" kuralları panosu asın.
+T8-132: Kapılara yavaş kapanma mekanizmaları takılarak ani çarpma sesleri önlenebilir.
+T8-133: Kullanıcıların rahatsız edici sesleri anonim olarak bildirebileceği dijital bir geri bildirim sistemi oluşturulabilir.
+T8-134: Ortamın belirli noktalarına ses seviyesini ölçen ve yükseldiğinde görsel uyarı veren cihazlar yerleştirilebilir.
+T8-135: Masaların arasına ses emici malzemeden yapılmış taşınabilir paravanlar koyun.
+T8-136: Alanın kurallarını kullanıcıların birlikte belirlemesini sağlayın ve ortak bir davranış sözleşmesi hazırlayın.
+T8-137: Mekana girişte tüm telefonların sessize veya titreşime alınmasını hatırlatan nazik görsel uyarı levhaları asabilirsiniz.
+T8-138: Alanı kullanan herkesin uyması gereken temel ses görgü kurallarını içeren kısa bir rehberi masa üstü QR kodlarıyla paylaşın.
+T8-139: Kullanıcılara kulaklıkla dinleme alışkanlığını hatırlatan bilgilendirme işaretleri yerleştirilebilir.
+T8-140: Gürültü sorununu anonim olarak bildirmeye yarayan bir QR kodlu geri bildirim sistemi kurulsun.
+T8-141: Ortak alanın farklı noktalarına konuşma sesini düşük tutmayı hatırlatan görsel uyarılar yerleştirilebilir.
+T8-142: Ortak alanda düzenli olarak sessiz kullanım farkındalığı oluşturan kısa bilgilendirme kampanyaları gerçekleştirilebilir.
+T8-143: Ortak alanın farklı bölümlerinde ses seviyesine göre gönüllü kullanım bölgeleri oluşturulabilir.
+T8-144: Zeminleri sert yüzeyler yerine ses yutucu kalın halı karoları veya mantar kaplamalarla kaplayarak ayak seslerini ve eşya sürtünmelerini engelleyin.
+T8-145: Konuşma gerektiren etkinlikler için ortak alanın belirli bölümleri ayrılabilir.
+T8-146: Hafif bir arka plan sesi (beyaz gürültü) yayan bir sistemle konuşmaların anlaşılırlığı azaltılsın.
+T8-147: Mekânın akustik özelliklerini analiz eden akıllı bir sistemle ses emici ekipmanların en etkili yerleşimi belirlenebilir.
+T8-148: Kullanıcıların sessiz ya da sesli alan tercihini önceden seçebileceği bir oturma yeri rezervasyon sistemi kurun.
+T8-149: Ortamdaki konuşma seslerini maskelemek için düşük seviyeli beyaz gürültü sistemi kurulabilir.
+T8-150: Oturma düzeni değiştirilerek karşılıklı konuşan grupların seslerinin diğer kullanıcılara doğrudan ulaşması azaltılabilir.
+T8-151: Sesin doğrudan yayılmasını önlemek için oturma düzeni, insanların birbirine sırtı dönük veya açılı oturacağı şekilde yeniden tasarlanabilir.
+T8-152: Masa grupları arasına taşınabilir akustik bölücüler yerleştirilebilir.
+T8-153: Ortak alanın farklı bölümlerine ses geçişini azaltan taşınabilir paravanlar yerleştirilebilir.
+T8-154: Alanın akustiğini yumuşatmak için tavanlara ses emici kumaş bulutlar veya sarkıt akustik elemanlar asılabilir.
+T8-155: Alan içinde telefonların sessiz veya titreşim modunda tutulmasını zorunlu kılan nazik hatırlatma tabelaları yerleştirin.
+T8-156: Alanı "tamamen sessiz bölge" ve "sohbet/iş birliği bölgesi" olarak renk kodlarıyla ikiye ayırabilirsiniz.
+T8-157: Ortama yerleştirilen akustik paravanlarla sesin uzak mesafelere yayılması sınırlandırılabilir.
+T8-158: Pencerelere ve geniş cam yüzeylere kalın, ses emici perdeler takın.
+T8-159: Video ve sesli içeriklerin hoparlörden dinlenmesini kesin olarak yasaklayıp kulaklık kullanımını zorunlu tutabilirsiniz.
+T8-160: Ses emici özelliği olan büyük saksı bitkileri ve yeşil duvarlar kullanın.
+T8-161: Alan "sessiz bölge" ve "konuşma serbest bölge" olarak ikiye ayrılsın.
+T8-162: Ortamdaki ses seviyesini ölçüp eşik aşıldığında renk değiştiren bir gösterge panosu kurulsun.
+T8-163: Masalar arasındaki mesafe artırılarak konuşmaların diğer kullanıcıları rahatsız etmesi azaltılabilir.
+T8-164: Kullanıcılara konuşma seslerini ayarlamalarını hatırlatan kısa ve nazik bilgilendirme mesajları gösterilebilir.
+T8-165: Masa düzenini, kişiler birbirine doğrudan bakıp konuşmayacak biçimde sırt sırta veya çapraz kurun.
+T8-166: Sert zeminleri halı veya ses yutan zemin kaplamalarıyla değiştirin.
+T8-167: Ortamın akustik özellikleri analiz edilerek sesin en fazla yankılandığı noktalara özel yalıtım malzemeleri uygulanabilir.
+T8-168: Uzun süreli telefon görüşmeleri ve çevrimiçi toplantılar için alanın köşelerine ses yalıtımlı tek kişilik telefon kabinleri ekleyin.
+T8-169: Alanın tavanına ve duvarlarına ses emici akustik paneller takılsın.
+T8-170: Arka planda düşük frekanslı ve sabit bir beyaz gürültü (white noise) sistemi çalıştırarak ani konuşma seslerini maskeleyin.
+T8-171: Sesin yoğunlaştığı noktalara taşınabilir akustik paravanlar yerleştirilebilir.
+T8-172: Kullanıcıların birbirini sözlü olarak uyarmasına gerek kalmaması için masa üzerindeki QR kodlar aracılığıyla sessiz uyarı bildirimi gönderilebilen bir sistem kurulabilir.
+T8-173: Telefonların sessiz veya titreşim modunda kullanılmasını teşvik eden bir uygulama başlatılabilir.
+T8-174: Ortak alanda telefon görüşmeleri sırasında kulaklık kullanımı teşvik edilebilir.
+T8-175: Kalabalık grupların ortak alanda konuşması yerine, kısa süreli toplantılar için rezervasyonsuz kullanılabilen küçük cam bölmeler oluşturulabilir.
+T8-176: Ortamda sürekli, düşük seviyeli beyaz gürültü çalarak konuşmaların anlaşılırlığını azaltın.
+T8-177: Kullanıcılara girişte tek kullanımlık kulak tıkaçları veya depozitolu aktif gürültü engelleyici kulaklıklar sunun.
+T8-178: Ortak alanın farklı noktalarına ses emici özellikte bitki panelleri yerleştirilebilir.
+T8-179: Telefon görüşmeleri için ses yalıtımlı küçük kabinler oluşturulabilir.
+T8-180: Gürültüyü yoğunlaştıran sert yüzeyler ses emici kumaş kaplamalarla desteklenebilir.
+T8-181: Sesin mekân içinde yayılmasını azaltmak için büyük yapraklı iç mekân bitkileriyle desteklenen akustik düzenlemeler yapılabilir.
+T8-182: Kullanıcılara ödünç verilebilecek kulaklıklar ve gürültü engelleyici kulak tıkaçları bulundurun.
+T8-183: Gürültü şikâyetlerinin isimsiz bildirilebileceği bir dijital form veya QR kod sistemi kurun.
+T8-184: Ortamın farklı noktalarına anlık desibel seviyesini ölçen ve sınır aşıldığında sarı/kırmızı ışık yakan görsel gürültü sensörleri yerleştirin.
+T8-185: Kapıların çarpma sesini önlemek amacıyla tüm giriş ve çıkış kapılarına hidrolik yavaşlatıcı mekanizmalar takılabilir.
+T8-186: Belirlenen ses eşiği aşıldığında renk değiştiren uyarı lambaları yerleştirilebilir.
+T8-187: İçerideki kapılara yavaş kapanmayı sağlayan hidrolik mekanizmalar ekleyerek çarpma seslerini önleyebilirsiniz.
+T8-188: Gürültü yoğunluğunu gösteren renkli göstergelerle kullanıcıların ses seviyelerini kendilerinin kontrol etmesi sağlanabilir.
+T8-189: Ortak alana ses seviyesini ölçen ve yükseldiğinde görsel uyarı veren dijital göstergeler yerleştirilebilir.
+T8-190: Masalara "Şu an odaklanıyorum" veya "Konuşmaya açığım" anlamına gelen renkli kartlar ya da ışıklar koyun.
+T8-191: Havalandırma sistemlerinde düşük sesli fanlar kullanılarak mekanik gürültü azaltılabilir.
+T8-192: Ortak alan içerisinde sessiz çalışma ve serbest konuşma bölgeleri oluşturulabilir.
+T8-193: Ortak alanda yüksek sesle video veya müzik dinlemek yerine kulaklık kullanımı teşvik edilebilir.
+T8-194: Kullanıcılara telefonlarını titreşim moduna almalarını hatırlatan görsel işaretler konulabilir.
+T8-195: Masaların arasına masa üstü akustik seperatörler koyarak yan yana oturan kişilerin birbirlerinin sesinden etkilenmesini azaltın.
+T8-196: Ortama hafif ve sabit bir beyaz gürültü (white noise) veya doğa sesi verilerek ani konuşma ve tıklama sesleri maskelenebilir.
+T8-197: Ses seviyesi belirli bir eşiği geçtiğinde renk değiştiren görsel desibel göstergeleri yerleştirin.
+T8-198: Yoğunluğu gösteren bir doluluk ekranı veya uygulamasıyla insanları daha sakin saatlere ya da bölgelere yönlendirin.
+T8-199: Telefonların sessiz veya titreşim modunda tutulmasını hatırlatan kısa ve kibar uyarılar asın.
+T8-200: Tavana akustik özellikli malzemeler uygulanarak sesin mekân içinde yansıması azaltılabilir.
+T8-201: Ortama ses emici özelliklere sahip kumaş kaplı mobilyalar yerleştirilebilir.
+T8-202: Çöp kutusu, kapı ve dolap kapaklarına yavaş kapanma (frenli) mekanizması ekleyerek çarpma gürültüsünü ortadan kaldırın.
+T8-203: Kapılara sessiz kapanma mekanizması, sandalye ayaklarına keçe takın.
+T8-204: Kullanıcıların kulaklıkla görüşme yapmaları teşvik edilerek telefon hoparlörlerinden yayılan sesler azaltılabilir.
+T8-205: Kullanıcıların birbirini uyarmak zorunda kalmadan rahatsızlıklarını bildirebilmeleri için masa numaraları üzerinden anonim bildirim gönderen bir mobil uygulama veya QR kod sistemi geliştirin.
+T8-206: Kullanıcıların kendi kulaklıklarını kullanmalarını teşvik etmek amacıyla girişte ücretsiz veya depozitolu gürültü engelleyici (ANC) kulaklık ödünç verme istasyonu kurun.
+T8-207: Giriş kapılarına ve duvarlara telefonların sessiz moda alınmasını ve kulaklık kullanılmasını hatırlatan nazik görsel uyarılar asın.
+T8-208: Çevrimiçi toplantılara katılanlar için yalnızca kulaklık ve mikrofon kullanımının zorunlu olduğu özel bir masa sırası belirlenebilir.
+T8-209: Telefon bildirimlerinin sessize alınmasını hatırlatan ve girişte görünen bir işaret koyun.
+T8-210: Gürültülü cihazların altına titreşim önleyici pedler yerleştirilebilir.
+T8-211: Konuşma gruplarının oluşmasını teşvik eden büyük ortak masalar yerine daha fazla tek kişilik çalışma istasyonu düzenleyebilirsiniz.
+T8-212: Masaların arasına ses emici kumaş kaplı seperatörler konulsun.
+T8-213: Ses dalgalarını kırmak ve yankıyı önlemek amacıyla açık raflı kitaplıkları alan bölücü olarak kullanın.
+T8-214: Telefonla konuşan kişilerin ses düzeylerini fark etmelerini sağlayan kişisel ses ölçüm uygulamaları kullanılabilir.
+T8-215: Gürültü şikâyetlerinin anonim olarak bildirilebileceği bir QR kod ya da öneri kutusu koyun.
+T8-216: Zeminde ses yalıtımı sağlayan halı veya kauçuk kaplamalar kullanılarak ayak sesleri azaltılabilir.
